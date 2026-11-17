@@ -1,0 +1,35 @@
+{
+  "name": "project-sentinel-dba-suite",
+  "version": "1.0.0",
+  "description": "AI-Assisted Database Administration and Audit Suite for Municipal Public Services System",
+  "private": true,
+  "workspaces": [
+    "app",
+    "server",
+    "etl"
+  ],
+  "scripts": {
+    "dev": "concurrently \"npm run dev --workspace=server\" \"npm run dev --workspace=app\"",
+    "dev:server": "npm run dev --workspace=server",
+    "dev:app": "npm run dev --workspace=app",
+    "build": "npm run build --workspace=server && npm run build --workspace=app",
+    "etl:generate": "npm run generate --workspace=etl",
+    "etl:import": "npm run import --workspace=etl",
+    "test": "npm run test --workspace=server",
+    "test:rbac": "npm run test:rbac --workspace=server"
+  },
+  "keywords": [
+    "database-administration",
+    "dba-suite",
+    "postgresql",
+    "supabase",
+    "rbac",
+    "audit-logging",
+    "municipal-services"
+  ],
+  "author": "COMP 018 Development Team",
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}

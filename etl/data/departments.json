@@ -1,0 +1,110 @@
+[
+  {
+    "department_id": "4cba932e-c78f-4e67-bfb9-de5edfc90893",
+    "department_code": "MAYOR",
+    "department_name": "Office of the Municipal Mayor",
+    "location": "2nd Floor, Municipal Hall",
+    "budget": 45000000,
+    "contact_email": "mayor@unisan.gov.ph",
+    "contact_phone": "+639171110001"
+  },
+  {
+    "department_id": "00691cfb-7f98-40ba-b1ee-06ebc3d4bf59",
+    "department_code": "BPLO",
+    "department_name": "Business Permits and Licensing Office",
+    "location": "Ground Floor, Annex A",
+    "budget": 12000000,
+    "contact_email": "bplo@unisan.gov.ph",
+    "contact_phone": "+639171110002"
+  },
+  {
+    "department_id": "2f89d89d-7e3d-4499-9b81-f74b4625dcd3",
+    "department_code": "TREAS",
+    "department_name": "Municipal Treasury Office",
+    "location": "Ground Floor, East Wing",
+    "budget": 18000000,
+    "contact_email": "treasury@unisan.gov.ph",
+    "contact_phone": "+639171110003"
+  },
+  {
+    "department_id": "2101ecf4-c930-43e7-a865-1bbc60cbcd42",
+    "department_code": "ENGR",
+    "department_name": "Municipal Engineering & Building Office",
+    "location": "Public Works Depot",
+    "budget": 35000000,
+    "contact_email": "engineering@unisan.gov.ph",
+    "contact_phone": "+639171110004"
+  },
+  {
+    "department_id": "f83d4f38-31f4-469a-ad22-cdddbe6bfbc5",
+    "department_code": "HEALTH",
+    "department_name": "Municipal Health Office & RHU",
+    "location": "Main Health Complex",
+    "budget": 28000000,
+    "contact_email": "health@unisan.gov.ph",
+    "contact_phone": "+639171110005"
+  },
+  {
+    "department_id": "59c30b08-4b13-47d8-a304-dfb01ac48606",
+    "department_code": "MDRRMO",
+    "department_name": "Disaster Risk Reduction & Management",
+    "location": "Emergency Operations Center",
+    "budget": 22000000,
+    "contact_email": "mdrrmo@unisan.gov.ph",
+    "contact_phone": "+639171110006"
+  },
+  {
+    "department_id": "d623a21a-c861-42e8-88cd-dfd4f9fd0940",
+    "department_code": "MSWDO",
+    "department_name": "Social Welfare & Development Office",
+    "location": "Community Center Bldg",
+    "budget": 15000000,
+    "contact_email": "socialwelfare@unisan.gov.ph",
+    "contact_phone": "+639171110007"
+  },
+  {
+    "department_id": "0b943fab-7936-449c-8d19-057caa17ad18",
+    "department_code": "MENRO",
+    "department_name": "Environment & Natural Resources",
+    "location": "Sanitation Complex",
+    "budget": 9500000,
+    "contact_email": "menro@unisan.gov.ph",
+    "contact_phone": "+639171110008"
+  },
+  {
+    "department_id": "3647102c-7503-42c5-bcc4-61c6490b25dc",
+    "department_code": "MPDO",
+    "department_name": "Planning & Development Office",
+    "location": "3rd Floor, Municipal Hall",
+    "budget": 8500000,
+    "contact_email": "planning@unisan.gov.ph",
+    "contact_phone": "+639171110009"
+  },
+  {
+    "department_id": "81ec0aae-b58a-4789-8513-270e6bc89a88",
+    "department_code": "AGRI",
+    "department_name": "Municipal Agriculture Services",
+    "location": "Farmers Demonstration Farm",
+    "budget": 14000000,
+    "contact_email": "agri@unisan.gov.ph",
+    "contact_phone": "+639171110010"
+  },
+  {
+    "department_id": "c37560f8-1c66-4f43-a92b-0a2bb350b997",
+    "department_code": "GSO",
+    "department_name": "General Services Office",
+    "location": "Central Logistics Depot",
+    "budget": 11000000,
+    "contact_email": "gso@unisan.gov.ph",
+    "contact_phone": "+639171110011"
+  },
+  {
+    "department_id": "bde9af49-b107-4df9-8757-dcd4140ed4ca",
+    "department_code": "POSO",
+    "department_name": "Public Order and Safety Office",
+    "location": "Civic Security Command",
+    "budget": 13500000,
+    "contact_email": "poso@unisan.gov.ph",
+    "contact_phone": "+639171110012"
+  }
+]

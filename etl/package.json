@@ -1,0 +1,22 @@
+{
+  "name": "@sentinel/etl",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "main": "dist/ingest_pipeline.js",
+  "scripts": {
+    "generate": "node --experimental-strip-types generate_synthetic.ts",
+    "import": "node --experimental-strip-types ingest_pipeline.ts",
+    "build": "tsc"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "pg": "^8.13.3"
+  },
+  "devDependencies": {
+    "@types/node": "^22.13.9",
+    "@types/pg": "^8.11.11",
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.3"
+  }
+}
