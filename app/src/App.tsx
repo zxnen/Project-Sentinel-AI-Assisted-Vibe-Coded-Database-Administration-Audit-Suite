@@ -9,7 +9,7 @@ import { RbacVerifierView } from './views/RbacVerifierView';
 import { AuditLogsView } from './views/AuditLogsView';
 import { HealthStatus, SessionInfo, StorageStatus } from './types';
 
-const API_URL = import.meta.env.VITE_API_URL || 'http://localhost:3001';
+const API_URL = import.meta.env.VITE_API_URL || '';
 
 export const App: React.FC = () => {
   const [currentTab, setCurrentTab] = useState<string>('overview');
