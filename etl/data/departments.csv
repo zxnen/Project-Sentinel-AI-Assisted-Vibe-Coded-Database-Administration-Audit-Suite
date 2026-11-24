@@ -1,0 +1,13 @@
+department_id,department_code,department_name,location,budget,contact_email,contact_phone
+4cba932e-c78f-4e67-bfb9-de5edfc90893,MAYOR,Office of the Municipal Mayor,"2nd Floor, Municipal Hall",45000000,mayor@unisan.gov.ph,+639171110001
+00691cfb-7f98-40ba-b1ee-06ebc3d4bf59,BPLO,Business Permits and Licensing Office,"Ground Floor, Annex A",12000000,bplo@unisan.gov.ph,+639171110002
+2f89d89d-7e3d-4499-9b81-f74b4625dcd3,TREAS,Municipal Treasury Office,"Ground Floor, East Wing",18000000,treasury@unisan.gov.ph,+639171110003
+2101ecf4-c930-43e7-a865-1bbc60cbcd42,ENGR,Municipal Engineering & Building Office,Public Works Depot,35000000,engineering@unisan.gov.ph,+639171110004
+f83d4f38-31f4-469a-ad22-cdddbe6bfbc5,HEALTH,Municipal Health Office & RHU,Main Health Complex,28000000,health@unisan.gov.ph,+639171110005
+59c30b08-4b13-47d8-a304-dfb01ac48606,MDRRMO,Disaster Risk Reduction & Management,Emergency Operations Center,22000000,mdrrmo@unisan.gov.ph,+639171110006
+d623a21a-c861-42e8-88cd-dfd4f9fd0940,MSWDO,Social Welfare & Development Office,Community Center Bldg,15000000,socialwelfare@unisan.gov.ph,+639171110007
+0b943fab-7936-449c-8d19-057caa17ad18,MENRO,Environment & Natural Resources,Sanitation Complex,9500000,menro@unisan.gov.ph,+639171110008
+3647102c-7503-42c5-bcc4-61c6490b25dc,MPDO,Planning & Development Office,"3rd Floor, Municipal Hall",8500000,planning@unisan.gov.ph,+639171110009
+81ec0aae-b58a-4789-8513-270e6bc89a88,AGRI,Municipal Agriculture Services,Farmers Demonstration Farm,14000000,agri@unisan.gov.ph,+639171110010
+c37560f8-1c66-4f43-a92b-0a2bb350b997,GSO,General Services Office,Central Logistics Depot,11000000,gso@unisan.gov.ph,+639171110011
+bde9af49-b107-4df9-8757-dcd4140ed4ca,POSO,Public Order and Safety Office,Civic Security Command,13500000,poso@unisan.gov.ph,+639171110012

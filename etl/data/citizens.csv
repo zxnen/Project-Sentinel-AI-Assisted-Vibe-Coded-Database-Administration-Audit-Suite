@@ -1,0 +1,1001 @@
+citizen_id,philsys_id,first_name,middle_name,last_name,date_of_birth,gender,civil_status,address_street,barangay,city_municipality,province,contact_number,email,is_registered_voter
+d23a68d2-d39e-4fd1-be6b-f27bab6c6925,PHL-000001-8884,Ana,Tolentino,Rivera,1980-03-11,FEMALE,SEPARATED,259 Luna Street,Bigaan,Unisan,Quezon,+639227960506,citizen.ana.rivera.1@mail.ph,true
+27e4fe4f-e06e-4d94-83aa-2a15a03021f2,PHL-000002-7736,Aileen,Castillo,Aquino,2002-04-12,MALE,SINGLE,893 Quezon Highway,Ibabang Yuni,Unisan,Quezon,+639569349536,citizen.aileen.aquino.2@mail.ph,true
+a4245bdf-5442-42be-b87a-4944218afe22,PHL-000003-8285,Imelda,Bautista,Mendoza,2003-08-17,FEMALE,MARRIED,770 Magsaysay Road,Santo Niño,Unisan,Quezon,+639272307741,citizen.imelda.mendoza.3@mail.ph,true
+04270115-dad2-47c7-a199-e84e208bbc96,PHL-000004-8866,Janice,Padilla,Alcantara,1980-06-12,MALE,WIDOWED,868 Rizal Street,Santo Niño,Unisan,Quezon,+639776961000,citizen.janice.alcantara.4@mail.ph,true
+7af3741a-194a-488a-ad03-e82ebf0c8745,PHL-000005-2133,Vicente,Gonzales,Torres,1978-03-16,FEMALE,SINGLE,97 Agoncillo Way,Malabanban,Unisan,Quezon,+639951043369,citizen.vicente.torres.5@mail.ph,true
+c309e648-3908-45ba-a6e6-7a084f25381a,PHL-000006-6459,Vicente,De Castro,Manalo,1965-07-22,MALE,SEPARATED,956 Bonifacio Boulevard,Kalilayan,Unisan,Quezon,+639279688045,citizen.vicente.manalo.6@mail.ph,true
+e714c3b0-b05f-42c2-8829-da4ac9d49dc4,PHL-000007-8544,Juan,Domingo,Mendoza,1983-12-17,FEMALE,MARRIED,837 Aquino Extension,Poblacion,Unisan,Quezon,+639353338639,citizen.juan.mendoza.7@mail.ph,true
+56034f0f-49aa-4e2d-98eb-474cdd6885f1,PHL-000008-9228,Patricia,Padilla,Mercado,1992-08-20,MALE,SINGLE,208 Luna Street,Muliguin,Unisan,Quezon,+639958536722,citizen.patricia.mercado.8@mail.ph,true
+889ac729-ca29-403f-ad46-f24d0cc71dc6,PHL-000009-2485,Kathryn,Villaruel,Mercado,1991-10-16,FEMALE,WIDOWED,829 Mabini Avenue,Ibabang Yuni,Unisan,Quezon,+639562110509,citizen.kathryn.mercado.9@mail.ph,true
+742f9411-d421-4cdd-aaed-c459ff98402b,PHL-000010-5213,Rodrigo,Corpuz,Villanueva,2005-11-06,MALE,SINGLE,357 San Pedro Street,Tubigan,Unisan,Quezon,+639778310894,citizen.rodrigo.villanueva.10@mail.ph,false
+1bb18646-5fa6-49ca-bf82-3dacb57d1235,PHL-000011-5126,Maria,Garcia,Ocampo,1986-04-03,FEMALE,WIDOWED,289 San Pedro Street,Ilayang Yuni,Unisan,Quezon,+639278788680,citizen.maria.ocampo.11@mail.ph,true
+366c723f-c218-46c9-ba2e-07bfe485b0b1,PHL-000012-5945,Francisco,Fernandez,Rivera,1982-07-18,MALE,SINGLE,740 Magsaysay Road,Muliguin,Unisan,Quezon,+639271554128,citizen.francisco.rivera.12@mail.ph,true
+3518ed9c-cdfd-49d8-a68f-b06f11f84845,PHL-000013-5284,Christine,Rivera,Sarmiento,2000-07-22,FEMALE,SEPARATED,785 Del Pilar Drive,San Isidro,Unisan,Quezon,+639182568612,citizen.christine.sarmiento.13@mail.ph,true
+e1888702-bb12-4cf2-b907-e1982c33b28e,PHL-000014-7051,Gerardo,Corpuz,Corpuz,1963-07-23,MALE,MARRIED,964 San Pedro Street,Bigaan,Unisan,Quezon,+639276291910,citizen.gerardo.corpuz.14@mail.ph,true
+a6d62553-b65f-49f0-97ad-5ed4a8b697f3,PHL-000015-5818,Carmela,Vergara,Santos,1985-04-04,FEMALE,SEPARATED,123 Bonifacio Boulevard,Malabanban,Unisan,Quezon,+639207957807,citizen.carmela.santos.15@mail.ph,true
+bb234f45-5874-4c76-819c-2222859ac377,PHL-000016-7532,Imelda,Torres,Alcantara,1962-01-11,MALE,SEPARATED,214 Malvar Street,Silangan,Unisan,Quezon,+639185172632,citizen.imelda.alcantara.16@mail.ph,true
+def609bc-2064-420f-b3a0-33c5bc7400af,PHL-000017-9369,Francisco,Bautista,Lopez,1999-08-13,FEMALE,MARRIED,674 Luna Street,Muliguin,Unisan,Quezon,+639176855454,citizen.francisco.lopez.17@mail.ph,true
+e5b3735f-93a7-4f23-8891-f88822a2e7a8,PHL-000018-9734,Christine,Villaruel,Ocampo,1968-04-20,MALE,SEPARATED,329 Rizal Street,Poblacion,Unisan,Quezon,+639208273850,citizen.christine.ocampo.18@mail.ph,true
+cb9fb947-7ced-4ff6-a424-2a70eb19193b,PHL-000019-3205,Rosanna,Bautista,Ramos,1999-09-02,FEMALE,WIDOWED,596 Bonifacio Boulevard,Malabanban,Unisan,Quezon,+639226872498,citizen.rosanna.ramos.19@mail.ph,true
+b532e234-2630-4167-95f6-a3271a2dc733,PHL-000020-4078,Enrique,Alcantara,Tolentino,1978-12-25,MALE,WIDOWED,772 Quezon Highway,Balanacan,Unisan,Quezon,+639951072233,citizen.enrique.tolentino.20@mail.ph,false
+dd11c02a-47ab-46ff-b3a4-52f49400beaf,PHL-000021-1531,Danilo,Morales,Mercado,1988-07-24,FEMALE,SINGLE,457 Mabini Avenue,Ibabang Yuni,Unisan,Quezon,+639205878913,citizen.danilo.mercado.21@mail.ph,true
+13aa304e-a365-4580-a632-bf643a4154a4,PHL-000022-6899,Janice,Mercado,Cruz,1998-09-09,MALE,MARRIED,679 Burgos Street,Santa Maria,Unisan,Quezon,+639473691795,citizen.janice.cruz.22@mail.ph,true
+24ae7c3b-e88e-4c99-b30a-9572f4adf797,PHL-000023-9560,Imelda,Torres,Aquino,1960-02-12,FEMALE,WIDOWED,622 Malvar Street,Punta,Unisan,Quezon,+639475940238,citizen.imelda.aquino.23@mail.ph,true
+7d96c15d-9461-485e-8792-395dba3d9bf8,PHL-000024-8126,Eduardo,Gonzales,Bautista,1966-08-16,MALE,WIDOWED,874 Burgos Street,Tubigan,Unisan,Quezon,+639182891832,citizen.eduardo.bautista.24@mail.ph,true
+d174fc9a-18ee-4e32-81eb-b92492d20e57,PHL-000025-9085,Salvador,Navarro,Castillo,1967-09-24,FEMALE,SINGLE,957 Quezon Highway,Tubigan,Unisan,Quezon,+639355493188,citizen.salvador.castillo.25@mail.ph,true
+1fe5ed81-d4a5-4334-a526-bb691a2478cb,PHL-000026-8869,Kathryn,Manalo,Domingo,2005-03-26,MALE,SEPARATED,916 Burgos Street,San Roque,Unisan,Quezon,+639182169828,citizen.kathryn.domingo.26@mail.ph,true
+650ee9f1-c26d-4ee1-9e5a-f07bfba9326b,PHL-000027-2577,Christine,Gonzales,Ramos,1971-11-07,FEMALE,WIDOWED,182 Luna Street,Pag-asa,Unisan,Quezon,+639352667615,citizen.christine.ramos.27@mail.ph,true
+0569a0b4-6c60-4d2a-af61-de23d5ade9b6,PHL-000028-6285,Enrique,Villanueva,Ocampo,1988-04-05,MALE,SINGLE,501 Mabini Avenue,Ilayang Yuni,Unisan,Quezon,+639275005700,citizen.enrique.ocampo.28@mail.ph,true
+21136a77-0ae9-4b37-bb90-ebf2c1d3208e,PHL-000029-2942,Antonio,Lopez,Gonzales,1967-06-18,FEMALE,SINGLE,37 Magsaysay Road,Malabanban,Unisan,Quezon,+639221334030,citizen.antonio.gonzales.29@mail.ph,true
+9a69240c-2ce8-459c-a19f-9535ccd7b38d,PHL-000030-7817,Gabriel,Gonzales,Padilla,1984-02-23,MALE,SEPARATED,726 Rizal Street,Alupay,Unisan,Quezon,+639353907217,citizen.gabriel.padilla.30@mail.ph,false
+6838dd3f-dd94-4d97-888b-74b193c11888,PHL-000031-7376,Juan,Padilla,Reyes,2001-11-02,FEMALE,WIDOWED,470 Aquino Extension,Mabini,Unisan,Quezon,+639224008670,citizen.juan.reyes.31@mail.ph,true
+d6c7a951-63c8-46cb-a374-45b38ee904b7,PHL-000032-3875,Carlos,Torres,Vergara,1996-07-27,MALE,MARRIED,479 San Pedro Street,Alupay,Unisan,Quezon,+639359111920,citizen.carlos.vergara.32@mail.ph,true
+4f7e5476-61c5-41ab-bbe8-5669af1b367c,PHL-000033-4867,Mark,Reyes,Villalon,1961-06-26,FEMALE,MARRIED,640 Rizal Street,Alupay,Unisan,Quezon,+639274928427,citizen.mark.villalon.33@mail.ph,true
+669b83e5-9a6c-42fb-96a5-aa893891b622,PHL-000034-9697,Jasmine,Rivera,Manalo,2004-10-24,MALE,MARRIED,456 Quezon Highway,San Isidro,Unisan,Quezon,+639183681244,citizen.jasmine.manalo.34@mail.ph,true
+4b35a538-7a39-40f3-95f0-8dba4a05c0f7,PHL-000035-3321,Bea,Navarro,Salazar,1987-07-25,FEMALE,SINGLE,849 Quezon Highway,Poblacion,Unisan,Quezon,+639183911554,citizen.bea.salazar.35@mail.ph,true
+e1cf1ffb-f653-4c75-b380-3d9265f40b13,PHL-000036-5592,Gabriel,Villanueva,Vergara,1960-04-18,MALE,WIDOWED,516 Del Pilar Drive,San Roque,Unisan,Quezon,+639357114365,citizen.gabriel.vergara.36@mail.ph,true
+d5ae9082-37c1-457d-bd58-9e493ce32894,PHL-000037-3758,Bea,Sarmiento,Padilla,1989-08-26,FEMALE,MARRIED,475 Del Pilar Drive,Muliguin,Unisan,Quezon,+639204145135,citizen.bea.padilla.37@mail.ph,true
+0e364cb6-4c87-4f9a-9e7a-ac23a659ae16,PHL-000038-5148,Francisco,Mendoza,Mercado,1960-09-04,MALE,SINGLE,90 Burgos Street,San Roque,Unisan,Quezon,+639205478708,citizen.francisco.mercado.38@mail.ph,true
+147a0a7b-fc33-410e-a787-ecba469daec5,PHL-000039-6170,Noel,Ramos,Fernandez,1996-05-22,FEMALE,MARRIED,910 Bonifacio Boulevard,San Roque,Unisan,Quezon,+639473751885,citizen.noel.fernandez.39@mail.ph,true
+f53334f4-d975-4e75-8074-593a69074992,PHL-000040-6078,Antonio,De Castro,Corpuz,1960-03-28,MALE,WIDOWED,769 Agoncillo Way,Punta,Unisan,Quezon,+639475204761,citizen.antonio.corpuz.40@mail.ph,false
+aa12ab77-9b6b-4fc4-ba7e-3aaeb398fabe,PHL-000041-3477,Carlos,Aquino,Rivera,1981-05-15,FEMALE,SEPARATED,887 Burgos Street,Punta,Unisan,Quezon,+639952123769,citizen.carlos.rivera.41@mail.ph,true
+d8675cbc-c960-4382-8fc5-39d002ef6ee4,PHL-000042-6435,Gabriel,Tolentino,Alcantara,1971-12-01,MALE,WIDOWED,456 Mabini Avenue,Punta,Unisan,Quezon,+639179241539,citizen.gabriel.alcantara.42@mail.ph,true
+4ac405c0-b928-4726-8f27-7ed6628bbad6,PHL-000043-9396,Vicente,Del Rosario,Santos,1983-03-10,FEMALE,MARRIED,123 Malvar Street,Ilayang Yuni,Unisan,Quezon,+639271422616,citizen.vicente.santos.43@mail.ph,true
+954acdca-8cc6-48d3-8e90-848ef71f78d2,PHL-000044-8562,Aileen,Villalon,Villaruel,1989-06-03,MALE,WIDOWED,256 Quezon Highway,Mabini,Unisan,Quezon,+639357002276,citizen.aileen.villaruel.44@mail.ph,true
+1ff24eea-a761-4e84-a0da-f0784cbc8b26,PHL-000045-9271,Gabriel,Mercado,De Castro,1986-10-27,FEMALE,SINGLE,895 Mabini Avenue,Kalilayan,Unisan,Quezon,+639355030491,citizen.gabriel.de.castro.45@mail.ph,true
+100828ce-b0ab-4d96-8b27-93755a481984,PHL-000046-2653,Bea,Lopez,Cruz,1997-07-27,MALE,WIDOWED,181 Aquino Extension,Muliguin,Unisan,Quezon,+639205905702,citizen.bea.cruz.46@mail.ph,true
+121d4724-0f6c-4c9d-8d49-4e551c5691ae,PHL-000047-1945,Mark,Sarmiento,Manalo,1988-12-12,FEMALE,WIDOWED,857 Luna Street,Kalilayan,Unisan,Quezon,+639222146248,citizen.mark.manalo.47@mail.ph,true
+86d3ed25-491c-4c73-9f40-d68fa8b800a3,PHL-000048-3622,Corazon,Garcia,Garcia,1981-10-02,MALE,SINGLE,775 San Pedro Street,Kalilayan,Unisan,Quezon,+639564683353,citizen.corazon.garcia.48@mail.ph,true
+e17ee75c-f5ed-48a1-bed5-e2183ca54748,PHL-000049-7269,Vicente,Villalon,Flores,1967-04-13,FEMALE,MARRIED,931 Rizal Street,Ibabang Yuni,Unisan,Quezon,+639174088069,citizen.vicente.flores.49@mail.ph,true
+5be09fa4-9f67-4729-b422-7c370f03cd3e,PHL-000050-1811,Noel,Fernandez,Aquino,1964-07-23,MALE,WIDOWED,130 Aquino Extension,Silangan,Unisan,Quezon,+639474619333,citizen.noel.aquino.50@mail.ph,false
+b043fd85-8a13-4e58-a0f5-4c641bc7c7c9,PHL-000051-9807,Rosanna,Cruz,Manalo,1979-08-09,FEMALE,WIDOWED,24 Luna Street,Mabini,Unisan,Quezon,+639182036865,citizen.rosanna.manalo.51@mail.ph,true
+8214e07a-2a5c-4dbb-8e13-f09116c9417b,PHL-000052-1526,Juan,Tolentino,Ocampo,1993-01-16,MALE,MARRIED,324 Bonifacio Boulevard,Muliguin,Unisan,Quezon,+639953862391,citizen.juan.ocampo.52@mail.ph,true
+2112fda5-b4ba-4cf1-9cd2-fe19722e3d49,PHL-000053-3597,Leandro,Reyes,Sarmiento,1981-03-22,FEMALE,WIDOWED,170 Aquino Extension,Muliguin,Unisan,Quezon,+639277482823,citizen.leandro.sarmiento.53@mail.ph,true
+a84c82cf-1a2f-4ca5-a05b-451b4e60efd5,PHL-000054-1145,Teresa,Manalo,Flores,1979-03-28,MALE,WIDOWED,977 Quezon Highway,Santo Niño,Unisan,Quezon,+639953811813,citizen.teresa.flores.54@mail.ph,true
+9ec9e872-d7f5-4c6d-bc75-6512f1479232,PHL-000055-7112,Leandro,De Castro,Villanueva,1993-02-21,FEMALE,SINGLE,373 Burgos Street,Poblacion,Unisan,Quezon,+639176482153,citizen.leandro.villanueva.55@mail.ph,true
+fdf25816-ea74-4db7-bd97-6c5df0a03736,PHL-000056-8140,Gabriel,Magtibay,De Castro,1998-05-12,MALE,SEPARATED,348 Bonifacio Boulevard,Kalilayan,Unisan,Quezon,+639478274767,citizen.gabriel.de.castro.56@mail.ph,true
+325f6804-71b9-466b-8c2b-54c2ce429711,PHL-000057-7703,Renato,Rivera,Morales,1995-10-25,FEMALE,SEPARATED,798 Luna Street,Bigaan,Unisan,Quezon,+639177360955,citizen.renato.morales.57@mail.ph,true
+0415e823-6fd7-4df3-96e5-0cde59b14a85,PHL-000058-1667,Eduardo,Gonzales,Mercado,1996-10-08,MALE,MARRIED,835 Quezon Highway,San Roque,Unisan,Quezon,+639189042382,citizen.eduardo.mercado.58@mail.ph,true
+d17d87e2-5a25-40ca-996b-2a755d5c2bd0,PHL-000059-6503,Eduardo,Flores,Padilla,1995-12-15,FEMALE,SEPARATED,113 San Pedro Street,San Isidro,Unisan,Quezon,+639472131736,citizen.eduardo.padilla.59@mail.ph,true
+919b23e1-0c2f-4af7-a04d-983898b0a55d,PHL-000060-2731,Marites,Cruz,Tolentino,1978-09-21,MALE,SEPARATED,179 San Pedro Street,Santo Niño,Unisan,Quezon,+639225637624,citizen.marites.tolentino.60@mail.ph,false
+79e1df8c-4f7a-402c-9c5b-3a96374bc8d0,PHL-000061-8550,Liza,Manalo,Villalon,1988-09-06,FEMALE,SINGLE,540 Del Pilar Drive,Tagumpay,Unisan,Quezon,+639478731419,citizen.liza.villalon.61@mail.ph,true
+5b003afa-621a-4315-ae9b-20238d35035a,PHL-000062-1820,Ramon,Fernandez,Cruz,1986-05-18,MALE,SINGLE,239 Mabini Avenue,Silangan,Unisan,Quezon,+639774509188,citizen.ramon.cruz.62@mail.ph,true
+bad2464f-404a-4354-9b0a-b0549867dc4a,PHL-000063-2694,Marites,Castillo,Bautista,1971-02-27,FEMALE,SINGLE,666 Burgos Street,San Roque,Unisan,Quezon,+639226007601,citizen.marites.bautista.63@mail.ph,true
+7614c658-d85e-47f2-b5b1-a84bf320d64c,PHL-000064-7808,Kathryn,Manalo,Torres,1969-03-13,MALE,WIDOWED,279 Agoncillo Way,Ilayang Yuni,Unisan,Quezon,+639183652751,citizen.kathryn.torres.64@mail.ph,true
+96fad527-6903-4859-a12b-f60b543fe890,PHL-000065-7576,Liza,Lopez,Alcantara,1970-10-15,FEMALE,MARRIED,497 Quezon Highway,Tagumpay,Unisan,Quezon,+639204313645,citizen.liza.alcantara.65@mail.ph,true
+a5c9c64b-6c40-49d8-8db6-4cfef71ec5f9,PHL-000066-1164,Janice,Aquino,Salazar,1988-05-21,MALE,WIDOWED,206 Quezon Highway,Santo Niño,Unisan,Quezon,+639951568554,citizen.janice.salazar.66@mail.ph,true
+62b56894-29fb-4c24-8135-d7cf283e6dca,PHL-000067-5794,Janice,Cruz,Padilla,2005-05-11,FEMALE,WIDOWED,272 Del Pilar Drive,San Isidro,Unisan,Quezon,+639472032473,citizen.janice.padilla.67@mail.ph,true
+0365b162-8208-4670-b9ef-844df202d11c,PHL-000068-7121,Alden,Torres,Flores,1963-04-10,MALE,SINGLE,430 Del Pilar Drive,Silangan,Unisan,Quezon,+639205815657,citizen.alden.flores.68@mail.ph,true
+e488fcf4-186f-4352-80a9-196921382cdd,PHL-000069-8051,Gabriel,Villanueva,Alcantara,1986-10-13,FEMALE,SINGLE,558 Magsaysay Road,Tubigan,Unisan,Quezon,+639229952989,citizen.gabriel.alcantara.69@mail.ph,true
+e2118748-7bde-4cef-9615-a0c3602d6b64,PHL-000070-7941,Juan,Garcia,Del Rosario,1999-05-23,MALE,SINGLE,51 Quezon Highway,Ilayang Yuni,Unisan,Quezon,+639471563426,citizen.juan.del.rosario.70@mail.ph,false
+0d0b6abc-6339-40f4-806a-939c8e7bc931,PHL-000071-6954,Alden,Corpuz,Alcantara,1998-10-08,FEMALE,MARRIED,549 Quezon Highway,San Roque,Unisan,Quezon,+639224715517,citizen.alden.alcantara.71@mail.ph,true
+7eb601ab-f20b-4ab9-baed-612f1ec003c9,PHL-000072-6174,Alden,Vergara,Castillo,1981-02-01,MALE,WIDOWED,681 Aquino Extension,San Roque,Unisan,Quezon,+639271024993,citizen.alden.castillo.72@mail.ph,true
+b2ac8ec0-68b7-4741-b8c8-fc89c12c35de,PHL-000073-4410,Leandro,Domingo,Del Rosario,2000-09-11,FEMALE,MARRIED,915 Del Pilar Drive,Bigaan,Unisan,Quezon,+639204598921,citizen.leandro.del.rosario.73@mail.ph,true
+984e7acc-c462-4ffc-86b9-45b7db496a35,PHL-000074-4777,Liza,Lopez,Fernandez,1974-10-02,MALE,SEPARATED,861 Malvar Street,Kalilayan,Unisan,Quezon,+639183132386,citizen.liza.fernandez.74@mail.ph,true
+1cc173f9-989a-4bab-85f5-0aa450d0e690,PHL-000075-4814,Carlos,Padilla,Magtibay,1991-07-01,FEMALE,SINGLE,246 Rizal Street,Ilayang Yuni,Unisan,Quezon,+639221739231,citizen.carlos.magtibay.75@mail.ph,true
+b2ac8d95-d9e6-4041-b3b4-588de808f49b,PHL-000076-5219,Carmela,Mendoza,Mercado,1988-02-26,MALE,MARRIED,315 Burgos Street,Pag-asa,Unisan,Quezon,+639271448016,citizen.carmela.mercado.76@mail.ph,true
+73fc763f-983d-4309-ae62-e0f204a3cbb1,PHL-000077-6505,Liza,Fernandez,Santos,1964-01-16,FEMALE,SEPARATED,127 Rizal Street,Malabanban,Unisan,Quezon,+639222709315,citizen.liza.santos.77@mail.ph,true
+b47ac28c-d21c-44fe-8596-1fbb48a1ddab,PHL-000078-6310,Rafael,Alcantara,Morales,1985-08-09,MALE,SEPARATED,973 Quezon Highway,Tubigan,Unisan,Quezon,+639171384698,citizen.rafael.morales.78@mail.ph,true
+f14d3f38-fa59-458f-8293-e41912cbd6a3,PHL-000079-8230,Noel,Corpuz,Cruz,1988-06-26,FEMALE,SEPARATED,846 Burgos Street,Bigaan,Unisan,Quezon,+639175629165,citizen.noel.cruz.79@mail.ph,true
+9beb2e2d-3a38-45f1-9a50-53bdbb266d02,PHL-000080-5788,Alden,Del Rosario,Villanueva,1972-09-08,MALE,WIDOWED,397 San Pedro Street,Ilayang Yuni,Unisan,Quezon,+639561727556,citizen.alden.villanueva.80@mail.ph,false
+dc3e7dd3-7e0f-4611-971d-b36315a87095,PHL-000081-5905,Gabriel,Navarro,Ramos,1977-02-20,FEMALE,MARRIED,757 Agoncillo Way,Tubigan,Unisan,Quezon,+639275718757,citizen.gabriel.ramos.81@mail.ph,true
+d4cca0b6-e5b2-420d-9477-ed9dcf3dea7f,PHL-000082-2278,Aileen,Fernandez,Del Rosario,1992-06-24,MALE,SINGLE,943 Bonifacio Boulevard,Silangan,Unisan,Quezon,+639271033735,citizen.aileen.del.rosario.82@mail.ph,true
+2d6f2218-4ed1-4fb7-b2d3-bc604d14a291,PHL-000083-7878,Carlos,Flores,Villanueva,1972-12-13,FEMALE,MARRIED,181 Luna Street,Alupay,Unisan,Quezon,+639353350455,citizen.carlos.villanueva.83@mail.ph,true
+1b2a4416-84b1-453f-8831-00945abe5579,PHL-000084-7147,Marites,Gonzales,De Castro,1966-06-12,MALE,SEPARATED,285 Magsaysay Road,Alupay,Unisan,Quezon,+639225712925,citizen.marites.de.castro.84@mail.ph,true
+285d9b3b-6eff-495b-829a-1376f1af75b8,PHL-000085-8352,Manuel,Del Rosario,Navarro,1980-05-09,FEMALE,SEPARATED,408 Agoncillo Way,Punta,Unisan,Quezon,+639202125468,citizen.manuel.navarro.85@mail.ph,true
+9162af4d-63e1-4d25-8188-8dfcfe492962,PHL-000086-5689,Gabriel,Domingo,Corpuz,1987-11-04,MALE,SINGLE,425 Malvar Street,Tagumpay,Unisan,Quezon,+639272295303,citizen.gabriel.corpuz.86@mail.ph,true
+dfabf648-f9eb-4451-b802-a0320438154a,PHL-000087-2563,Christine,Manalo,Corpuz,1981-05-24,FEMALE,MARRIED,425 San Pedro Street,Mabini,Unisan,Quezon,+639201901149,citizen.christine.corpuz.87@mail.ph,true
+7560f0de-b09d-4f8f-bcac-435adb564514,PHL-000088-6071,Bea,Cruz,Garcia,1966-03-19,MALE,SEPARATED,947 Mabini Avenue,Alupay,Unisan,Quezon,+639227891600,citizen.bea.garcia.88@mail.ph,true
+54fd30d0-e227-403d-b136-f59bf0e77e3b,PHL-000089-4443,Ana,Salazar,Alcantara,1977-06-14,FEMALE,MARRIED,122 Bonifacio Boulevard,Tubigan,Unisan,Quezon,+639564764557,citizen.ana.alcantara.89@mail.ph,true
+cc0cdb64-e50d-4bc6-b2fb-fe704389b36c,PHL-000090-8678,Vicente,Alcantara,Del Rosario,2005-06-23,MALE,MARRIED,225 Del Pilar Drive,Santa Maria,Unisan,Quezon,+639205496041,citizen.vicente.del.rosario.90@mail.ph,false
+6f37dbbb-af5d-4da3-9958-e3b9d6c79e23,PHL-000091-3249,Lourdes,Ramos,Bautista,1979-10-18,FEMALE,MARRIED,128 Mabini Avenue,Santo Niño,Unisan,Quezon,+639567340622,citizen.lourdes.bautista.91@mail.ph,true
+7edea1a2-ddc6-4476-b140-95fa9490ef0a,PHL-000092-8412,Jose,Cruz,Villalon,1988-03-15,MALE,WIDOWED,440 Del Pilar Drive,Santa Maria,Unisan,Quezon,+639223456271,citizen.jose.villalon.92@mail.ph,true
+7b5c9748-ede0-47af-8348-967714098cd1,PHL-000093-8178,Lourdes,Vergara,Reyes,1977-12-20,FEMALE,SINGLE,543 Agoncillo Way,Silangan,Unisan,Quezon,+639179365692,citizen.lourdes.reyes.93@mail.ph,true
+7244977f-5ad9-4b3a-b69c-0d01cadb6e4f,PHL-000094-8803,Ramon,Sarmiento,Ocampo,1965-05-11,MALE,SEPARATED,929 Magsaysay Road,Tagumpay,Unisan,Quezon,+639208580451,citizen.ramon.ocampo.94@mail.ph,true
+cae580db-ef5c-4ce9-aed0-b15f40d92df2,PHL-000095-6857,Liza,Mercado,Mercado,1993-05-10,FEMALE,SINGLE,262 Malvar Street,San Isidro,Unisan,Quezon,+639227551975,citizen.liza.mercado.95@mail.ph,true
+3770bc2b-0b19-46d9-a50f-e1eab7bdbbc7,PHL-000096-8202,Ana,Garcia,Villanueva,1991-05-07,MALE,WIDOWED,409 Aquino Extension,Kalilayan,Unisan,Quezon,+639564453495,citizen.ana.villanueva.96@mail.ph,true
+0b9d2524-ccd6-4f37-aaae-fe731730213c,PHL-000097-4084,Kathryn,Vergara,Villaruel,1998-08-01,FEMALE,MARRIED,913 San Pedro Street,Malabanban,Unisan,Quezon,+639182925422,citizen.kathryn.villaruel.97@mail.ph,true
+1f0e4cc5-d9ee-4cfd-bfd6-fe13c2c7bddc,PHL-000098-9581,Gerardo,Padilla,Domingo,1995-11-07,MALE,SEPARATED,403 San Pedro Street,Silangan,Unisan,Quezon,+639351814147,citizen.gerardo.domingo.98@mail.ph,true
+a94e98f1-cb78-4802-98d4-d4a463963337,PHL-000099-7221,Teresa,Navarro,Villaruel,1995-04-06,FEMALE,WIDOWED,74 San Pedro Street,Kalilayan,Unisan,Quezon,+639357305973,citizen.teresa.villaruel.99@mail.ph,true
+340fae05-5377-4437-971f-3d9ee6733cdc,PHL-000100-3788,Bea,Ramos,Rivera,1965-08-09,MALE,WIDOWED,635 Agoncillo Way,Tubigan,Unisan,Quezon,+639771062257,citizen.bea.rivera.100@mail.ph,false
+3d4fb87a-d3b7-4de2-9bb4-405f809d2f36,PHL-000101-2463,Bea,Cruz,Villaruel,1994-07-12,FEMALE,SEPARATED,644 San Pedro Street,Balanacan,Unisan,Quezon,+639476553360,citizen.bea.villaruel.101@mail.ph,true
+56dc6d63-50a6-4c38-8071-4d6ae8bdbe42,PHL-000102-3947,Eduardo,Mercado,Ocampo,1981-11-13,MALE,SINGLE,322 Aquino Extension,Santa Maria,Unisan,Quezon,+639473266287,citizen.eduardo.ocampo.102@mail.ph,true
+d10d6ea7-7e17-4df4-8656-4a72df167567,PHL-000103-3933,Maria,Aquino,De Castro,1979-03-22,FEMALE,MARRIED,510 Quezon Highway,Poblacion,Unisan,Quezon,+639955112023,citizen.maria.de.castro.103@mail.ph,true
+1b6cd8b8-09de-4615-881c-2b0c7fefc213,PHL-000104-9391,Francisco,Mercado,De Castro,1961-09-13,MALE,WIDOWED,504 San Pedro Street,Tagumpay,Unisan,Quezon,+639955242062,citizen.francisco.de.castro.104@mail.ph,true
+21898ac1-f55c-44bd-9df0-aad45229fb67,PHL-000105-4518,Patricia,Flores,Ocampo,1961-07-25,FEMALE,WIDOWED,215 Luna Street,Ibabang Yuni,Unisan,Quezon,+639181686564,citizen.patricia.ocampo.105@mail.ph,true
+6cc83827-2178-490c-90a8-b4f642e2032f,PHL-000106-2118,Aileen,Domingo,Tolentino,1977-01-21,MALE,SEPARATED,966 Magsaysay Road,Alupay,Unisan,Quezon,+639955812347,citizen.aileen.tolentino.106@mail.ph,true
+d20b98c7-970f-44b7-8b9e-4c1126c08bf3,PHL-000107-9094,Vicente,Santos,Lopez,1990-07-09,FEMALE,SEPARATED,791 Burgos Street,Alupay,Unisan,Quezon,+639272012525,citizen.vicente.lopez.107@mail.ph,true
+c018e09f-3cd1-4c92-9b27-433cd49d1688,PHL-000108-3252,Patricia,Castillo,Vergara,1960-05-03,MALE,SINGLE,460 Malvar Street,Bigaan,Unisan,Quezon,+639959346685,citizen.patricia.vergara.108@mail.ph,true
+2e995701-fe08-4e1c-b20f-b65336ccfc6c,PHL-000109-4967,Rowena,Santos,Gonzales,2004-04-01,FEMALE,MARRIED,712 Burgos Street,Santo Niño,Unisan,Quezon,+639176828233,citizen.rowena.gonzales.109@mail.ph,true
+161eb4a1-bf3c-411f-ab9d-f86f3b4f3ac1,PHL-000110-6692,Renato,Vergara,Corpuz,1990-05-28,MALE,WIDOWED,21 Aquino Extension,Ilayang Yuni,Unisan,Quezon,+639187718434,citizen.renato.corpuz.110@mail.ph,false
+25b13ee0-050a-4cf7-bbb2-7f460f14ab23,PHL-000111-3861,Lourdes,Mendoza,Tolentino,1983-07-21,FEMALE,MARRIED,267 Mabini Avenue,Punta,Unisan,Quezon,+639178939848,citizen.lourdes.tolentino.111@mail.ph,true
+77ca27ca-ec6f-4fa2-8c7e-986d88640fa2,PHL-000112-3340,Bea,Villalon,Castillo,1995-10-26,MALE,MARRIED,93 Quezon Highway,Ibabang Yuni,Unisan,Quezon,+639357100426,citizen.bea.castillo.112@mail.ph,true
+76e5a0d6-51ab-4c3e-a821-eb32cf76bf82,PHL-000113-9073,Noel,Garcia,Salazar,1979-10-13,FEMALE,WIDOWED,677 San Pedro Street,Kalilayan,Unisan,Quezon,+639959308019,citizen.noel.salazar.113@mail.ph,true
+90abae0e-3d73-434c-b93a-aaca56ca00c2,PHL-000114-4459,Liza,Sarmiento,Torres,2004-11-11,MALE,MARRIED,521 Mabini Avenue,Balanacan,Unisan,Quezon,+639188223724,citizen.liza.torres.114@mail.ph,true
+b2c8d30c-9699-42e9-8866-ea4aff3b5396,PHL-000115-4631,Lourdes,Villaruel,Rivera,1987-06-16,FEMALE,SEPARATED,891 Rizal Street,Ibabang Yuni,Unisan,Quezon,+639352261616,citizen.lourdes.rivera.115@mail.ph,true
+b3c51a83-765b-41a2-a0f8-aa7b7f0ad89b,PHL-000116-6909,Ramon,Gonzales,Castillo,1972-02-05,MALE,MARRIED,66 Malvar Street,Santa Maria,Unisan,Quezon,+639276633759,citizen.ramon.castillo.116@mail.ph,true
+ea543562-711b-41d0-a9ba-0e0d492bf260,PHL-000117-9985,Patricia,Magtibay,Torres,1986-04-10,FEMALE,SEPARATED,378 Bonifacio Boulevard,Kalilayan,Unisan,Quezon,+639182757224,citizen.patricia.torres.117@mail.ph,true
+58ca7c1a-3f3d-4eb7-9680-ca5c0872480c,PHL-000118-9798,Fernando,Del Rosario,Ocampo,1965-05-09,MALE,MARRIED,325 Bonifacio Boulevard,Balanacan,Unisan,Quezon,+639177452202,citizen.fernando.ocampo.118@mail.ph,true
+db5c28b5-83ef-463a-a037-03ce46604a58,PHL-000119-1477,Imelda,Villanueva,Gonzales,1981-05-06,FEMALE,SINGLE,476 Malvar Street,Ibabang Yuni,Unisan,Quezon,+639206833969,citizen.imelda.gonzales.119@mail.ph,true
+5f8588f2-8131-401d-8048-c8894815a33d,PHL-000120-5750,Carmela,Padilla,Villalon,1999-10-15,MALE,MARRIED,887 Malvar Street,San Roque,Unisan,Quezon,+639277900409,citizen.carmela.villalon.120@mail.ph,false
+a136ba4f-2ef6-404d-9670-87fd85123806,PHL-000121-4026,Juan,Mercado,Villaruel,1993-09-07,FEMALE,WIDOWED,664 Del Pilar Drive,Malabanban,Unisan,Quezon,+639953446429,citizen.juan.villaruel.121@mail.ph,true
+d73f1bbe-9c4e-417f-847c-39ceb025c0a7,PHL-000122-9553,Teresa,Navarro,Magtibay,2003-10-19,MALE,SINGLE,52 Bonifacio Boulevard,Bigaan,Unisan,Quezon,+639477551864,citizen.teresa.magtibay.122@mail.ph,true
+3ca341b0-4768-4364-a7da-5df7b7de42da,PHL-000123-1664,Gabriel,Salazar,Vergara,2000-09-18,FEMALE,MARRIED,440 Agoncillo Way,Ilayang Yuni,Unisan,Quezon,+639359874946,citizen.gabriel.vergara.123@mail.ph,true
+7a2a0e07-9e2d-4394-981d-d6b7c939141c,PHL-000124-1987,Gabriel,Torres,Navarro,1989-04-26,MALE,WIDOWED,202 Rizal Street,Muliguin,Unisan,Quezon,+639187557694,citizen.gabriel.navarro.124@mail.ph,true
+cba7c148-b214-48dd-bdd4-4756b4eb8d10,PHL-000125-3516,Renato,Garcia,Mendoza,1965-06-03,FEMALE,MARRIED,737 Burgos Street,Mabini,Unisan,Quezon,+639359514126,citizen.renato.mendoza.125@mail.ph,true
+8aafb474-09b9-47a4-bf55-3ae3718b764f,PHL-000126-3065,Lourdes,De Castro,Domingo,1993-12-14,MALE,SEPARATED,932 Magsaysay Road,Ilayang Yuni,Unisan,Quezon,+639959466330,citizen.lourdes.domingo.126@mail.ph,true
+8abc12b9-fee0-4915-8546-16b9943526e6,PHL-000127-3880,Carmela,Lopez,Castillo,1964-12-08,FEMALE,MARRIED,277 Magsaysay Road,Punta,Unisan,Quezon,+639187864126,citizen.carmela.castillo.127@mail.ph,true
+9966ac41-eb1a-4ecb-8849-2357aba258e8,PHL-000128-8256,Grace,Villaruel,Gonzales,1992-03-18,MALE,MARRIED,145 San Pedro Street,Poblacion,Unisan,Quezon,+639181958507,citizen.grace.gonzales.128@mail.ph,true
+74cb0e98-a45a-4edc-8639-cb3c898c7282,PHL-000129-1385,Bea,Sarmiento,Garcia,1976-07-25,FEMALE,WIDOWED,327 San Pedro Street,Silangan,Unisan,Quezon,+639176368829,citizen.bea.garcia.129@mail.ph,true
+12acd0d3-4480-4881-816f-cd46b480397a,PHL-000130-7614,Corazon,Torres,Villaruel,1989-05-09,MALE,SEPARATED,372 Mabini Avenue,Tubigan,Unisan,Quezon,+639276409922,citizen.corazon.villaruel.130@mail.ph,false
+e036368e-b882-41bd-990a-af8d93f820ae,PHL-000131-9301,Eduardo,Flores,Navarro,1961-02-21,FEMALE,WIDOWED,545 Rizal Street,Tubigan,Unisan,Quezon,+639187340582,citizen.eduardo.navarro.131@mail.ph,true
+2feef10e-bc93-43e2-a831-6ed7d21fc4ad,PHL-000132-9495,Corazon,Flores,De Castro,1992-04-26,MALE,WIDOWED,990 Magsaysay Road,Santo Niño,Unisan,Quezon,+639225867089,citizen.corazon.de.castro.132@mail.ph,true
+74d330ff-e340-4ed1-a24f-f3d67ac66536,PHL-000133-1095,Eduardo,Mercado,Gonzales,1980-08-05,FEMALE,SEPARATED,987 Aquino Extension,Mabini,Unisan,Quezon,+639203524285,citizen.eduardo.gonzales.133@mail.ph,true
+1651c7de-da47-403f-84ed-9808da84b9ea,PHL-000134-1827,Ramon,Navarro,Salazar,1994-05-05,MALE,WIDOWED,915 Mabini Avenue,Mabini,Unisan,Quezon,+639176866524,citizen.ramon.salazar.134@mail.ph,true
+29a61b6a-50a6-4a88-83a6-aac58393466f,PHL-000135-6780,Fernando,Rivera,Torres,1998-06-16,FEMALE,SINGLE,147 Bonifacio Boulevard,Balanacan,Unisan,Quezon,+639206808143,citizen.fernando.torres.135@mail.ph,true
+04ecab0e-8ce9-4488-b266-602e75eb7cae,PHL-000136-9656,Leandro,Gonzales,Salazar,1964-06-21,MALE,MARRIED,394 Magsaysay Road,Alupay,Unisan,Quezon,+639569221074,citizen.leandro.salazar.136@mail.ph,true
+7818e19e-7fb0-4078-a1a6-79c273388454,PHL-000137-1156,Maria,Salazar,Tolentino,1993-11-13,FEMALE,SEPARATED,30 San Pedro Street,Balanacan,Unisan,Quezon,+639952159574,citizen.maria.tolentino.137@mail.ph,true
+79a13cdf-e7af-460d-9d8c-650c5bd4197a,PHL-000138-7518,Aileen,Manalo,Ramos,1961-03-02,MALE,SEPARATED,263 Aquino Extension,Ibabang Yuni,Unisan,Quezon,+639478092422,citizen.aileen.ramos.138@mail.ph,true
+3df1881d-2aa5-415d-bb83-f421b43f2fd1,PHL-000139-3860,Janice,Rivera,De Castro,1986-07-23,FEMALE,SEPARATED,794 Magsaysay Road,Pag-asa,Unisan,Quezon,+639181469056,citizen.janice.de.castro.139@mail.ph,true
+af241e93-a962-4e45-bcc8-dcf1e2186fa2,PHL-000140-7131,Jose,Aquino,Ocampo,2002-12-16,MALE,WIDOWED,596 Malvar Street,Punta,Unisan,Quezon,+639777902599,citizen.jose.ocampo.140@mail.ph,false
+660713f3-1843-45cd-8c2a-edbda1e1f44d,PHL-000141-9147,Lourdes,Corpuz,Alcantara,1978-06-25,FEMALE,MARRIED,399 Malvar Street,Mabini,Unisan,Quezon,+639352580691,citizen.lourdes.alcantara.141@mail.ph,true
+7107a3c5-711a-4e93-9107-2a88ab393c8e,PHL-000142-2943,Lourdes,Reyes,Magtibay,1968-04-09,MALE,MARRIED,273 Quezon Highway,Balanacan,Unisan,Quezon,+639561853511,citizen.lourdes.magtibay.142@mail.ph,true
+731d1ce9-299d-4b85-99db-f9e462f35bbf,PHL-000143-2948,Grace,Del Rosario,Alcantara,1989-11-02,FEMALE,MARRIED,529 Rizal Street,San Isidro,Unisan,Quezon,+639225351060,citizen.grace.alcantara.143@mail.ph,true
+9c27043f-42cd-4404-842f-ebc16ac0056b,PHL-000144-3475,Rafael,Sarmiento,Garcia,1990-04-11,MALE,SEPARATED,17 Del Pilar Drive,Mabini,Unisan,Quezon,+639206805638,citizen.rafael.garcia.144@mail.ph,true
+65f73675-4a82-4644-98a9-568ad80ecddc,PHL-000145-3982,Rowena,Corpuz,Bautista,2005-09-26,FEMALE,WIDOWED,391 Aquino Extension,Silangan,Unisan,Quezon,+639225884542,citizen.rowena.bautista.145@mail.ph,true
+6ac3ed2b-1769-41b1-8511-ed30d8324f3a,PHL-000146-5617,Carlos,Salazar,Bautista,1985-04-08,MALE,MARRIED,718 Rizal Street,Ilayang Yuni,Unisan,Quezon,+639225946125,citizen.carlos.bautista.146@mail.ph,true
+c4f120fa-f691-4757-bdac-060bd254cf99,PHL-000147-6963,Salvador,Villaruel,Rivera,1976-10-10,FEMALE,SINGLE,911 Mabini Avenue,Balanacan,Unisan,Quezon,+639209398820,citizen.salvador.rivera.147@mail.ph,true
+1ac75e31-d652-4594-83c3-6cd73d6b524f,PHL-000148-3710,Patricia,Villaruel,Cruz,1999-11-15,MALE,SEPARATED,833 Bonifacio Boulevard,Bigaan,Unisan,Quezon,+639226182649,citizen.patricia.cruz.148@mail.ph,true
+6b1845eb-6bc3-4286-b874-16137e342d6b,PHL-000149-8388,Christine,Vergara,Gonzales,2004-08-13,FEMALE,WIDOWED,537 San Pedro Street,Kalilayan,Unisan,Quezon,+639476001038,citizen.christine.gonzales.149@mail.ph,true
+53e0eb3e-41a7-4222-9d20-b1104b91c7e1,PHL-000150-7018,Jasmine,Lopez,Mendoza,1977-11-01,MALE,SINGLE,15 Mabini Avenue,Kalilayan,Unisan,Quezon,+639224085264,citizen.jasmine.mendoza.150@mail.ph,false
+f3dd308c-59b3-4955-8a0c-99ebade9c50f,PHL-000151-3899,Corazon,Vergara,Torres,1965-05-22,FEMALE,WIDOWED,263 Burgos Street,Kalilayan,Unisan,Quezon,+639181089710,citizen.corazon.torres.151@mail.ph,true
+5a22698a-c7c0-43a1-922e-dd826332a24e,PHL-000152-3339,Alden,Torres,Gonzales,1964-10-13,MALE,SEPARATED,151 Agoncillo Way,Poblacion,Unisan,Quezon,+639357917044,citizen.alden.gonzales.152@mail.ph,true
+34ad5728-e9c4-47ee-b069-5e44c3450ae1,PHL-000153-9459,Enrique,Manalo,Sarmiento,1968-06-22,FEMALE,SINGLE,496 Burgos Street,Bigaan,Unisan,Quezon,+639174479803,citizen.enrique.sarmiento.153@mail.ph,true
+a8acd736-15fe-4ffc-8a0e-163c5257af50,PHL-000154-5789,Grace,Del Rosario,Corpuz,1969-06-14,MALE,MARRIED,171 Bonifacio Boulevard,Malabanban,Unisan,Quezon,+639189064852,citizen.grace.corpuz.154@mail.ph,true
+9d92987e-3e45-4c4e-8240-f0f0f620aa31,PHL-000155-3430,Rodrigo,Corpuz,Aquino,1995-01-06,FEMALE,SINGLE,584 Agoncillo Way,Kalilayan,Unisan,Quezon,+639954464780,citizen.rodrigo.aquino.155@mail.ph,true
+e336fff9-518c-4f28-a9a4-884f362f7674,PHL-000156-8272,Enrique,Sarmiento,Morales,1975-07-07,MALE,MARRIED,64 Luna Street,Bigaan,Unisan,Quezon,+639564251744,citizen.enrique.morales.156@mail.ph,true
+4995b69b-da11-4bcb-9abc-7fb2c8437421,PHL-000157-4480,Gerardo,Manalo,Villaruel,1986-02-21,FEMALE,MARRIED,669 Aquino Extension,Punta,Unisan,Quezon,+639204947513,citizen.gerardo.villaruel.157@mail.ph,true
+b2bc21cc-d19b-428d-9d66-06b0759b00c5,PHL-000158-3776,Carlos,Vergara,Gonzales,1971-04-21,MALE,SEPARATED,186 Rizal Street,San Roque,Unisan,Quezon,+639772120856,citizen.carlos.gonzales.158@mail.ph,true
+ea08ad6a-865e-46ad-a3af-d0339f8a4c9b,PHL-000159-7104,Antonio,Morales,Mercado,1996-07-06,FEMALE,MARRIED,237 Mabini Avenue,San Isidro,Unisan,Quezon,+639951415147,citizen.antonio.mercado.159@mail.ph,true
+a8fc8131-e91f-46b3-9851-4a5384f1823f,PHL-000160-2213,Bea,Ocampo,Reyes,1961-03-23,MALE,MARRIED,81 San Pedro Street,Balanacan,Unisan,Quezon,+639172671395,citizen.bea.reyes.160@mail.ph,false
+478eccd7-1974-4467-9e10-4fe986c72ee7,PHL-000161-8491,Aileen,Magtibay,Torres,1982-08-09,FEMALE,WIDOWED,12 Bonifacio Boulevard,Balanacan,Unisan,Quezon,+639477675016,citizen.aileen.torres.161@mail.ph,true
+6e795513-3c02-4d9e-8521-8a8eb54079be,PHL-000162-5452,Rowena,Villanueva,Corpuz,1970-06-22,MALE,SINGLE,830 Luna Street,Silangan,Unisan,Quezon,+639472901038,citizen.rowena.corpuz.162@mail.ph,true
+42226887-31ea-4bc0-86d9-2d6db4ca3970,PHL-000163-7315,Gabriel,Navarro,Garcia,2004-10-23,FEMALE,WIDOWED,513 Aquino Extension,Muliguin,Unisan,Quezon,+639177260267,citizen.gabriel.garcia.163@mail.ph,true
+909ca972-0e5a-4819-802b-9c5ab26781cb,PHL-000164-1632,Marites,Torres,Del Rosario,1974-03-02,MALE,SINGLE,79 Aquino Extension,Tagumpay,Unisan,Quezon,+639951768407,citizen.marites.del.rosario.164@mail.ph,true
+d62a0844-573c-43c6-af04-2e170a96ee93,PHL-000165-8639,Bea,Morales,Domingo,1990-06-25,FEMALE,WIDOWED,29 Aquino Extension,Muliguin,Unisan,Quezon,+639187744315,citizen.bea.domingo.165@mail.ph,true
+bde724f4-95a0-4fd5-933e-b176df1df332,PHL-000166-3555,Antonio,Alcantara,Aquino,1983-07-17,MALE,SEPARATED,513 Bonifacio Boulevard,Santa Maria,Unisan,Quezon,+639174455693,citizen.antonio.aquino.166@mail.ph,true
+83ce995e-b522-4ba1-b97d-a558e4fc6b55,PHL-000167-4712,Manuel,Torres,Sarmiento,1984-02-09,FEMALE,SEPARATED,687 Mabini Avenue,Alupay,Unisan,Quezon,+639771154339,citizen.manuel.sarmiento.167@mail.ph,true
+1a38888c-1e7f-45e2-807f-85b78442d106,PHL-000168-4081,Rafael,Padilla,Flores,2005-12-12,MALE,WIDOWED,502 Mabini Avenue,Tubigan,Unisan,Quezon,+639954482780,citizen.rafael.flores.168@mail.ph,true
+e4c7d348-5c91-4a10-bec0-b48ab11a0a74,PHL-000169-8744,Angel,Corpuz,Mercado,1990-10-04,FEMALE,SINGLE,233 Magsaysay Road,Poblacion,Unisan,Quezon,+639276697245,citizen.angel.mercado.169@mail.ph,true
+22490f09-c546-4ebb-9b0d-2ed6ec589df0,PHL-000170-8724,Gabriel,Rivera,Garcia,1994-09-22,MALE,WIDOWED,544 Burgos Street,Bigaan,Unisan,Quezon,+639175731011,citizen.gabriel.garcia.170@mail.ph,false
+651b5970-c9f4-4e60-8174-f5e0436be2aa,PHL-000171-3519,Grace,Reyes,Domingo,1974-03-13,FEMALE,SINGLE,245 Quezon Highway,Punta,Unisan,Quezon,+639566790686,citizen.grace.domingo.171@mail.ph,true
+4c9cc353-561a-45a1-8453-dabf83bf23bd,PHL-000172-4323,Janice,Garcia,Villanueva,1994-11-08,MALE,WIDOWED,604 Bonifacio Boulevard,Tagumpay,Unisan,Quezon,+639776252850,citizen.janice.villanueva.172@mail.ph,true
+e777e7a8-1a8c-4a16-83b7-b0b215767e46,PHL-000173-2265,Danilo,Domingo,Garcia,1971-06-20,FEMALE,SEPARATED,66 San Pedro Street,Tagumpay,Unisan,Quezon,+639171191105,citizen.danilo.garcia.173@mail.ph,true
+ec53e0db-97e9-4a93-9c55-5383b1ac6319,PHL-000174-8885,Gabriel,Flores,Tolentino,1983-07-11,MALE,MARRIED,585 Magsaysay Road,Muliguin,Unisan,Quezon,+639173799538,citizen.gabriel.tolentino.174@mail.ph,true
+87bc29ef-b91b-4c3f-9d56-ee46a6b2c343,PHL-000175-2508,Fernando,Villanueva,Lopez,1982-06-02,FEMALE,SINGLE,46 Aquino Extension,Pag-asa,Unisan,Quezon,+639478478431,citizen.fernando.lopez.175@mail.ph,true
+f35fece9-84eb-4462-9533-98c68b38cfc5,PHL-000176-4014,Juan,Mendoza,Gonzales,2003-12-03,MALE,WIDOWED,840 Magsaysay Road,Santo Niño,Unisan,Quezon,+639566322106,citizen.juan.gonzales.176@mail.ph,true
+57a6dd81-57a2-472a-be66-519b628f6542,PHL-000177-4514,Rodrigo,Corpuz,De Castro,1988-04-08,FEMALE,SEPARATED,765 Mabini Avenue,Malabanban,Unisan,Quezon,+639355248491,citizen.rodrigo.de.castro.177@mail.ph,true
+fc89624f-b5f6-41a7-8a14-a6b00fc83682,PHL-000178-7109,Leandro,Flores,Garcia,2000-12-08,MALE,SEPARATED,106 Mabini Avenue,Ibabang Yuni,Unisan,Quezon,+639475903926,citizen.leandro.garcia.178@mail.ph,true
+b38c8239-b394-4229-9d90-60b92a6d002b,PHL-000179-4928,Michelle,Villanueva,Fernandez,1985-09-01,FEMALE,WIDOWED,316 Agoncillo Way,Silangan,Unisan,Quezon,+639186844874,citizen.michelle.fernandez.179@mail.ph,true
+c5d8f5a6-a1d8-4864-817e-6deb5b8ca37e,PHL-000180-5145,Leandro,Navarro,Garcia,1987-10-06,MALE,SEPARATED,382 Rizal Street,San Isidro,Unisan,Quezon,+639568282823,citizen.leandro.garcia.180@mail.ph,false
+9e696cf7-d848-4582-a67a-080c89711c4b,PHL-000181-2427,Juan,Tolentino,Bautista,1980-02-03,FEMALE,WIDOWED,494 Magsaysay Road,San Isidro,Unisan,Quezon,+639955314920,citizen.juan.bautista.181@mail.ph,true
+c43ce3bc-edc8-4a08-aaea-0ff45949a21b,PHL-000182-9935,Patricia,Mercado,Vergara,1968-01-12,MALE,MARRIED,665 Malvar Street,Pag-asa,Unisan,Quezon,+639776878394,citizen.patricia.vergara.182@mail.ph,true
+528a578f-9409-468b-afed-7c48f6615c79,PHL-000183-4466,Corazon,Torres,Cruz,1966-04-02,FEMALE,WIDOWED,737 Del Pilar Drive,Santo Niño,Unisan,Quezon,+639176712072,citizen.corazon.cruz.183@mail.ph,true
+365ec836-d5fd-42f3-a592-08edd5ebc577,PHL-000184-3936,Grace,Villalon,Vergara,1995-08-18,MALE,MARRIED,249 Malvar Street,Poblacion,Unisan,Quezon,+639222885532,citizen.grace.vergara.184@mail.ph,true
+8203ac70-c741-407f-bd60-c8d2538b4411,PHL-000185-5148,Jose,Navarro,Ramos,1998-10-12,FEMALE,SINGLE,34 San Pedro Street,Balanacan,Unisan,Quezon,+639357891128,citizen.jose.ramos.185@mail.ph,true
+c143d4f0-8265-409c-bf40-669ca885280e,PHL-000186-9684,Eduardo,Torres,Castillo,1970-05-08,MALE,WIDOWED,743 Quezon Highway,Muliguin,Unisan,Quezon,+639774804132,citizen.eduardo.castillo.186@mail.ph,true
+f623c275-b417-4b6f-b6e9-e0af3e9f1ddb,PHL-000187-3346,Leandro,Mercado,Navarro,1979-08-22,FEMALE,SINGLE,13 Aquino Extension,Muliguin,Unisan,Quezon,+639209405787,citizen.leandro.navarro.187@mail.ph,true
+1bf499e0-ebfa-4107-9b99-1803ed580689,PHL-000188-5587,Leandro,Morales,Sarmiento,1989-07-28,MALE,MARRIED,32 Malvar Street,Tagumpay,Unisan,Quezon,+639953955258,citizen.leandro.sarmiento.188@mail.ph,true
+a324ee16-bcbc-46e7-a048-b43fcd7f44dd,PHL-000189-3759,Fernando,Domingo,Castillo,1976-07-13,FEMALE,SINGLE,765 Del Pilar Drive,Malabanban,Unisan,Quezon,+639187494541,citizen.fernando.castillo.189@mail.ph,true
+2cd6a651-c196-4b39-93be-64901053422a,PHL-000190-9993,Patricia,Villalon,Ramos,1960-08-10,MALE,MARRIED,103 Burgos Street,Tagumpay,Unisan,Quezon,+639188714381,citizen.patricia.ramos.190@mail.ph,false
+c2dd01c2-0e24-4559-b59f-13fe18329318,PHL-000191-9645,Rodrigo,Del Rosario,Flores,1992-12-25,FEMALE,SEPARATED,551 Burgos Street,Ibabang Yuni,Unisan,Quezon,+639279833964,citizen.rodrigo.flores.191@mail.ph,true
+15c2c0f0-077b-4b92-b0ab-4b756e5e81cb,PHL-000192-7880,Corazon,Padilla,Reyes,1998-09-11,MALE,WIDOWED,835 Magsaysay Road,Silangan,Unisan,Quezon,+639272334489,citizen.corazon.reyes.192@mail.ph,true
+bd4ffa03-8d69-455a-b560-4cafef96a36e,PHL-000193-4608,Bea,Garcia,Bautista,1971-08-07,FEMALE,SINGLE,773 Malvar Street,Mabini,Unisan,Quezon,+639209963698,citizen.bea.bautista.193@mail.ph,true
+1fbb43c5-2e8e-494e-8e13-5e9a17d2ea7a,PHL-000194-3829,Manuel,Domingo,Ramos,1976-10-08,MALE,MARRIED,382 Agoncillo Way,Ilayang Yuni,Unisan,Quezon,+639954304413,citizen.manuel.ramos.194@mail.ph,true
+a3c0b222-62a9-46c2-b842-f3553c80d089,PHL-000195-7001,Gabriel,Flores,Cruz,1997-12-16,FEMALE,WIDOWED,762 Agoncillo Way,Tubigan,Unisan,Quezon,+639278743578,citizen.gabriel.cruz.195@mail.ph,true
+12c89693-f666-4037-b1b9-4162fc2a7550,PHL-000196-6246,Liza,Torres,Morales,1988-01-24,MALE,SEPARATED,46 Rizal Street,Malabanban,Unisan,Quezon,+639188815817,citizen.liza.morales.196@mail.ph,true
+e4f1cea9-5d39-40ee-813b-5484a330007c,PHL-000197-4141,Aileen,Vergara,Manalo,1998-08-05,FEMALE,SEPARATED,159 Aquino Extension,Ibabang Yuni,Unisan,Quezon,+639354781599,citizen.aileen.manalo.197@mail.ph,true
+24a570a4-5160-4d28-b5ab-d81b290a0b89,PHL-000198-9450,Rosanna,Lopez,Gonzales,1996-11-21,MALE,MARRIED,324 Quezon Highway,Santa Maria,Unisan,Quezon,+639229387601,citizen.rosanna.gonzales.198@mail.ph,true
+2423715a-97bf-4182-a6f9-6c8f085dd90c,PHL-000199-1056,Danilo,Domingo,Salazar,1980-06-05,FEMALE,MARRIED,963 Quezon Highway,Kalilayan,Unisan,Quezon,+639777350290,citizen.danilo.salazar.199@mail.ph,true
+36758bab-ff19-4241-a538-c0bd60e8ed67,PHL-000200-8901,Enrique,Reyes,Reyes,1983-07-21,MALE,SINGLE,968 Burgos Street,Ibabang Yuni,Unisan,Quezon,+639173244631,citizen.enrique.reyes.200@mail.ph,false
+f32150ff-8bec-4c8c-bb4e-f188b604ba62,PHL-000201-3239,Rosanna,De Castro,Torres,2005-01-20,FEMALE,SEPARATED,417 Magsaysay Road,Tagumpay,Unisan,Quezon,+639173842267,citizen.rosanna.torres.201@mail.ph,true
+22937768-3bb1-498b-ab48-b994da35d527,PHL-000202-3231,Fernando,Garcia,Mercado,1979-07-23,MALE,SINGLE,216 Malvar Street,Muliguin,Unisan,Quezon,+639562188027,citizen.fernando.mercado.202@mail.ph,true
+a13b3e12-40b9-480a-8407-33b3582d7e44,PHL-000203-1208,Aileen,Cruz,Flores,1979-02-02,FEMALE,SINGLE,263 Burgos Street,Silangan,Unisan,Quezon,+639205248330,citizen.aileen.flores.203@mail.ph,true
+2ebc52c8-2b30-41a6-95a8-fabf150e1ba0,PHL-000204-1152,Grace,Domingo,Sarmiento,1975-02-18,MALE,WIDOWED,97 Agoncillo Way,Santa Maria,Unisan,Quezon,+639352232273,citizen.grace.sarmiento.204@mail.ph,true
+6a6bdf5d-9406-4abc-b324-59ecb6faeabf,PHL-000205-5335,Gerardo,Tolentino,Ocampo,1983-01-13,FEMALE,SEPARATED,264 Magsaysay Road,Mabini,Unisan,Quezon,+639958141027,citizen.gerardo.ocampo.205@mail.ph,true
+39ed520b-0b3d-4ce2-8f6f-9d8ae4638700,PHL-000206-5564,Eduardo,Cruz,Rivera,1960-04-12,MALE,MARRIED,449 Malvar Street,Malabanban,Unisan,Quezon,+639472207654,citizen.eduardo.rivera.206@mail.ph,true
+790b26be-6375-4d67-9e46-93d1269773ac,PHL-000207-8351,Vicente,Vergara,Reyes,2000-03-04,FEMALE,SEPARATED,561 Malvar Street,Alupay,Unisan,Quezon,+639359600679,citizen.vicente.reyes.207@mail.ph,true
+ecbef719-3a95-49b1-91a2-b87f0b65c80d,PHL-000208-8718,Dominic,Tolentino,Sarmiento,1988-12-15,MALE,SINGLE,906 Mabini Avenue,Pag-asa,Unisan,Quezon,+639271266793,citizen.dominic.sarmiento.208@mail.ph,true
+e8c9f898-badc-495b-808b-f1ed91b902d2,PHL-000209-3309,Fernando,Flores,Santos,1967-12-03,FEMALE,SINGLE,697 Bonifacio Boulevard,Pag-asa,Unisan,Quezon,+639355161611,citizen.fernando.santos.209@mail.ph,true
+392c1493-0dd6-41a6-8bee-bcdd48c6d3e5,PHL-000210-7236,Juan,De Castro,Castillo,2005-12-14,MALE,SEPARATED,209 Quezon Highway,Tagumpay,Unisan,Quezon,+639952714170,citizen.juan.castillo.210@mail.ph,false
+e84a1150-594e-4f37-af00-b22bb5a80dec,PHL-000211-7568,Marites,Ramos,Cruz,1995-01-06,FEMALE,MARRIED,575 Luna Street,Muliguin,Unisan,Quezon,+639352297275,citizen.marites.cruz.211@mail.ph,true
+5fbf9ddd-8fcc-4340-952b-5095100d2300,PHL-000212-3263,Leandro,Tolentino,Sarmiento,1970-08-15,MALE,SINGLE,761 Mabini Avenue,Santa Maria,Unisan,Quezon,+639187571287,citizen.leandro.sarmiento.212@mail.ph,true
+3110d34c-22e4-41ed-8994-bef1ed88c01e,PHL-000213-1672,Gerardo,Sarmiento,Alcantara,1960-08-15,FEMALE,SINGLE,729 Burgos Street,Silangan,Unisan,Quezon,+639208733038,citizen.gerardo.alcantara.213@mail.ph,true
+0e342bc0-5c5b-4bae-941c-8101bdef5017,PHL-000214-9768,Bea,Vergara,Torres,1979-07-11,MALE,SINGLE,733 Magsaysay Road,Muliguin,Unisan,Quezon,+639174484103,citizen.bea.torres.214@mail.ph,true
+0af6dea7-088d-47f9-86ba-606ce4befd87,PHL-000215-7799,Lourdes,Bautista,Gonzales,1973-08-11,FEMALE,MARRIED,50 San Pedro Street,Ibabang Yuni,Unisan,Quezon,+639776561667,citizen.lourdes.gonzales.215@mail.ph,true
+1af2d55a-dc2b-4681-b98a-79ff9dae96c3,PHL-000216-3363,Maria,Lopez,Mendoza,1974-03-18,MALE,SEPARATED,116 Magsaysay Road,Bigaan,Unisan,Quezon,+639188927989,citizen.maria.mendoza.216@mail.ph,true
+b091cf50-3c87-4cb9-a2e6-296c95e8a5f5,PHL-000217-3354,Ramon,Magtibay,Gonzales,1998-09-02,FEMALE,SINGLE,711 Luna Street,Santo Niño,Unisan,Quezon,+639273848856,citizen.ramon.gonzales.217@mail.ph,true
+dfd5fec6-3372-4597-961f-b0ffe27769c1,PHL-000218-9126,Marites,Cruz,Magtibay,1979-03-07,MALE,SEPARATED,622 Magsaysay Road,Mabini,Unisan,Quezon,+639175137313,citizen.marites.magtibay.218@mail.ph,true
+594112e1-9289-44e9-ac3f-f6733fd2ebe9,PHL-000219-6805,Maria,Garcia,Padilla,1986-02-05,FEMALE,WIDOWED,924 Mabini Avenue,San Isidro,Unisan,Quezon,+639774546926,citizen.maria.padilla.219@mail.ph,true
+55a5ab01-08c6-484d-9774-5d7211a549dc,PHL-000220-7891,Dominic,Villanueva,Del Rosario,2004-01-13,MALE,MARRIED,330 Malvar Street,Punta,Unisan,Quezon,+639954235384,citizen.dominic.del.rosario.220@mail.ph,false
+23e41168-a56e-454d-be70-fb02c1d5bf32,PHL-000221-1794,Eduardo,Magtibay,Villanueva,1967-03-07,FEMALE,MARRIED,309 Malvar Street,Ibabang Yuni,Unisan,Quezon,+639224440289,citizen.eduardo.villanueva.221@mail.ph,true
+1ec51d75-92e5-41b6-9a08-27a5b6aaf840,PHL-000222-7040,Gabriel,Sarmiento,Flores,1974-09-14,MALE,SINGLE,999 Del Pilar Drive,Muliguin,Unisan,Quezon,+639355031709,citizen.gabriel.flores.222@mail.ph,true
+c32713a2-6a93-41ca-89e8-3f103e42233d,PHL-000223-2800,Michelle,Gonzales,Castillo,1974-12-08,FEMALE,SINGLE,932 Quezon Highway,Bigaan,Unisan,Quezon,+639278160790,citizen.michelle.castillo.223@mail.ph,true
+41845831-e1dc-40b7-b407-a205ccc3c764,PHL-000224-6346,Teresa,Gonzales,Corpuz,2003-11-17,MALE,SINGLE,336 Mabini Avenue,San Isidro,Unisan,Quezon,+639204174057,citizen.teresa.corpuz.224@mail.ph,true
+7f2a0fe7-ff75-4922-8622-a8b471700a79,PHL-000225-9693,Patricia,Tolentino,Sarmiento,1974-03-18,FEMALE,MARRIED,407 Aquino Extension,Kalilayan,Unisan,Quezon,+639177569019,citizen.patricia.sarmiento.225@mail.ph,true
+8cb853a9-746d-419e-9976-3e5b944aa157,PHL-000226-6804,Jose,Vergara,Magtibay,1962-05-16,MALE,WIDOWED,803 Magsaysay Road,San Isidro,Unisan,Quezon,+639957881148,citizen.jose.magtibay.226@mail.ph,true
+3884ae65-f1af-4939-b1b3-330bd738fb95,PHL-000227-2763,Francisco,Cruz,Magtibay,1960-04-25,FEMALE,SINGLE,907 Mabini Avenue,Kalilayan,Unisan,Quezon,+639183779274,citizen.francisco.magtibay.227@mail.ph,true
+a52559ac-fce6-49bd-88dc-299f5145eba6,PHL-000228-3849,Salvador,Bautista,Reyes,2001-07-08,MALE,MARRIED,102 Del Pilar Drive,Muliguin,Unisan,Quezon,+639206308577,citizen.salvador.reyes.228@mail.ph,true
+8ed61012-01d4-432a-a896-d30e4d9a32a5,PHL-000229-9425,Teresa,De Castro,Mendoza,1993-02-02,FEMALE,WIDOWED,961 San Pedro Street,Pag-asa,Unisan,Quezon,+639351573252,citizen.teresa.mendoza.229@mail.ph,true
+f55e2799-d965-4767-9fac-f992255188e9,PHL-000230-4468,Jasmine,Cruz,Mercado,1979-01-09,MALE,SEPARATED,289 Luna Street,San Roque,Unisan,Quezon,+639208070890,citizen.jasmine.mercado.230@mail.ph,false
+f042b732-9dcf-42b2-9bce-ea5ffb386b92,PHL-000231-4037,Grace,Vergara,Torres,1961-07-23,FEMALE,SEPARATED,986 Mabini Avenue,Punta,Unisan,Quezon,+639353141400,citizen.grace.torres.231@mail.ph,true
+11165f00-b9d3-4343-a2d7-d3d47a55fa26,PHL-000232-3070,Gabriel,Mercado,Mercado,1963-09-13,MALE,MARRIED,454 Mabini Avenue,Santo Niño,Unisan,Quezon,+639272261450,citizen.gabriel.mercado.232@mail.ph,true
+5ed065a9-a64b-414a-b0de-daf6ba27f960,PHL-000233-9697,Salvador,Reyes,Castillo,1983-02-08,FEMALE,SINGLE,512 Luna Street,Poblacion,Unisan,Quezon,+639176202182,citizen.salvador.castillo.233@mail.ph,true
+796424a8-c265-4f70-a241-a1cc0ce41eb1,PHL-000234-7293,Vicente,Lopez,Corpuz,1996-01-17,MALE,MARRIED,132 San Pedro Street,Santa Maria,Unisan,Quezon,+639358006936,citizen.vicente.corpuz.234@mail.ph,true
+dfd8fedb-75bd-463e-9938-37a8eac066d0,PHL-000235-6888,Alden,Morales,Villanueva,1968-05-23,FEMALE,MARRIED,299 Agoncillo Way,Ibabang Yuni,Unisan,Quezon,+639772019001,citizen.alden.villanueva.235@mail.ph,true
+ec938cab-d502-4544-9602-be3a42e7d7ee,PHL-000236-3993,Maria,Magtibay,Manalo,1978-05-14,MALE,MARRIED,230 Agoncillo Way,Silangan,Unisan,Quezon,+639205235852,citizen.maria.manalo.236@mail.ph,true
+d221d1b2-9feb-453c-b1da-2bcfb73bb003,PHL-000237-2600,Enrique,Castillo,Villanueva,1973-07-25,FEMALE,SINGLE,89 Magsaysay Road,Santa Maria,Unisan,Quezon,+639353497219,citizen.enrique.villanueva.237@mail.ph,true
+afca4fa3-3b75-4e5b-82fd-bb7cdd9d1528,PHL-000238-5297,Patricia,Del Rosario,Garcia,1964-05-21,MALE,SEPARATED,668 Quezon Highway,San Roque,Unisan,Quezon,+639206166637,citizen.patricia.garcia.238@mail.ph,true
+38cde116-2aa6-43af-a48c-f8b52d414534,PHL-000239-9526,Dominic,Rivera,Domingo,1978-06-25,FEMALE,WIDOWED,738 Malvar Street,Pag-asa,Unisan,Quezon,+639272200325,citizen.dominic.domingo.239@mail.ph,true
+0818f491-c242-4c62-83f3-8dc929ca7474,PHL-000240-3836,Antonio,Aquino,Domingo,1979-08-14,MALE,WIDOWED,859 San Pedro Street,San Roque,Unisan,Quezon,+639184132507,citizen.antonio.domingo.240@mail.ph,false
+07cc606c-f1ec-4350-a27a-8d6dd8c127dc,PHL-000241-8596,Kathryn,Castillo,Salazar,1973-12-27,FEMALE,MARRIED,608 Burgos Street,Tagumpay,Unisan,Quezon,+639951835686,citizen.kathryn.salazar.241@mail.ph,true
+1a321213-d400-4b98-8a9a-35867a609e12,PHL-000242-7423,Janice,Villaruel,Flores,1997-03-21,MALE,SINGLE,787 Magsaysay Road,Kalilayan,Unisan,Quezon,+639275775434,citizen.janice.flores.242@mail.ph,true
+c7e04b91-045d-4888-809b-9ffff54b719f,PHL-000243-6011,Imelda,Flores,Aquino,1992-05-15,FEMALE,SEPARATED,492 San Pedro Street,Muliguin,Unisan,Quezon,+639561487332,citizen.imelda.aquino.243@mail.ph,true
+315e716f-802e-49ae-9390-9f5fe17d8d11,PHL-000244-8070,Vicente,Villanueva,Castillo,1961-07-10,MALE,MARRIED,615 Bonifacio Boulevard,Ibabang Yuni,Unisan,Quezon,+639562717728,citizen.vicente.castillo.244@mail.ph,true
+6fcfb8f5-0f5d-4b57-8bef-784b6ad0aad5,PHL-000245-9951,Christine,Ramos,Rivera,1981-01-22,FEMALE,MARRIED,963 Malvar Street,Silangan,Unisan,Quezon,+639204890655,citizen.christine.rivera.245@mail.ph,true
+e2fd912d-df6c-4c74-9ed0-16f8c5510e7d,PHL-000246-2526,Dominic,Vergara,Reyes,2001-09-19,MALE,SINGLE,176 Luna Street,Ilayang Yuni,Unisan,Quezon,+639277811447,citizen.dominic.reyes.246@mail.ph,true
+a2783941-ae74-4af4-8beb-c7df739280c4,PHL-000247-8817,Marites,Torres,Morales,1973-12-08,FEMALE,SINGLE,216 Del Pilar Drive,Tubigan,Unisan,Quezon,+639774674606,citizen.marites.morales.247@mail.ph,true
+5461f862-dddf-4ae8-bed3-183a51b466ae,PHL-000248-8990,Rodrigo,Domingo,Ocampo,1984-03-24,MALE,SEPARATED,444 Bonifacio Boulevard,Tubigan,Unisan,Quezon,+639951527834,citizen.rodrigo.ocampo.248@mail.ph,true
+ea787388-5ab9-4df9-8285-8092d152d76e,PHL-000249-3609,Christine,Ocampo,Mendoza,1963-08-01,FEMALE,WIDOWED,665 Quezon Highway,Tagumpay,Unisan,Quezon,+639205634150,citizen.christine.mendoza.249@mail.ph,true
+ef4dea6c-ef9d-4ee7-a3a6-7360f442a8fe,PHL-000250-9055,Leandro,Cruz,Gonzales,1983-01-13,MALE,MARRIED,315 Quezon Highway,Balanacan,Unisan,Quezon,+639478706162,citizen.leandro.gonzales.250@mail.ph,false
+3082fcec-2d3e-426d-9e8a-2b0b8051665e,PHL-000251-9579,Antonio,Flores,Castillo,1975-02-11,FEMALE,MARRIED,939 Bonifacio Boulevard,Balanacan,Unisan,Quezon,+639185380621,citizen.antonio.castillo.251@mail.ph,true
+05d09579-8119-46b2-8a73-044a8098089d,PHL-000252-7802,Gabriel,Castillo,Gonzales,1990-06-21,MALE,MARRIED,695 Burgos Street,Santa Maria,Unisan,Quezon,+639953731985,citizen.gabriel.gonzales.252@mail.ph,true
+f0fc7df8-31a6-46fc-af11-5385e760b9ca,PHL-000253-6890,Corazon,Alcantara,Navarro,1970-05-17,FEMALE,WIDOWED,755 Magsaysay Road,Tubigan,Unisan,Quezon,+639569340782,citizen.corazon.navarro.253@mail.ph,true
+cf4e584f-1b50-42bc-80ee-b2e4d5c03cbd,PHL-000254-6095,Rowena,Garcia,Villalon,1973-10-18,MALE,WIDOWED,824 Malvar Street,Punta,Unisan,Quezon,+639473787352,citizen.rowena.villalon.254@mail.ph,true
+ab3e29f5-e0fd-4bc5-8946-9aeac5a22683,PHL-000255-3226,Gerardo,Manalo,Del Rosario,1991-04-04,FEMALE,WIDOWED,433 Del Pilar Drive,Silangan,Unisan,Quezon,+639174937239,citizen.gerardo.del.rosario.255@mail.ph,true
+08fd896a-ff0c-47a5-b656-224245ca2e25,PHL-000256-5252,Renato,Magtibay,Corpuz,1963-12-17,MALE,MARRIED,295 Mabini Avenue,Bigaan,Unisan,Quezon,+639228362469,citizen.renato.corpuz.256@mail.ph,true
+d59c9b87-5c2f-4f9f-a570-0c4db3d1b63a,PHL-000257-7636,Eduardo,Villalon,Corpuz,1984-10-01,FEMALE,SINGLE,287 Mabini Avenue,San Roque,Unisan,Quezon,+639176932111,citizen.eduardo.corpuz.257@mail.ph,true
+60682459-e0ee-4a2f-949c-0a81975674e3,PHL-000258-8560,Renato,Castillo,Salazar,2002-01-15,MALE,WIDOWED,795 Quezon Highway,Malabanban,Unisan,Quezon,+639566219421,citizen.renato.salazar.258@mail.ph,true
+ac34ba0c-72fa-4705-a1b6-d6d0a720cee2,PHL-000259-6994,Grace,Gonzales,Navarro,1986-03-16,FEMALE,SEPARATED,466 Rizal Street,Kalilayan,Unisan,Quezon,+639187066981,citizen.grace.navarro.259@mail.ph,true
+c95ea47d-1385-46e7-8ca8-a94e3641f206,PHL-000260-5591,Manuel,Tolentino,Villanueva,1981-02-10,MALE,SINGLE,980 Del Pilar Drive,Santo Niño,Unisan,Quezon,+639477812935,citizen.manuel.villanueva.260@mail.ph,false
+73968e2a-83b2-4dd6-8978-fc7d74096032,PHL-000261-2585,Rodrigo,Alcantara,Padilla,1994-09-02,FEMALE,SEPARATED,119 San Pedro Street,Tubigan,Unisan,Quezon,+639203292907,citizen.rodrigo.padilla.261@mail.ph,true
+fd333a99-0f52-4cd5-a777-af91e0c04054,PHL-000262-4885,Aileen,Tolentino,Ocampo,1988-01-01,MALE,MARRIED,594 Malvar Street,Santo Niño,Unisan,Quezon,+639229247345,citizen.aileen.ocampo.262@mail.ph,true
+ac845974-aaa6-4cd5-acb7-71a5a3470632,PHL-000263-7423,Dominic,Magtibay,Ramos,1961-05-19,FEMALE,SEPARATED,127 Mabini Avenue,Malabanban,Unisan,Quezon,+639778160492,citizen.dominic.ramos.263@mail.ph,true
+17c10e77-87d6-40f4-8220-59857cd70797,PHL-000264-1610,Christine,Reyes,Ramos,1977-09-13,MALE,WIDOWED,877 Bonifacio Boulevard,Poblacion,Unisan,Quezon,+639174888639,citizen.christine.ramos.264@mail.ph,true
+d71c8467-ec72-4db0-b9c3-e3f38ea55c50,PHL-000265-1422,Corazon,Flores,Mendoza,1988-04-07,FEMALE,MARRIED,130 Magsaysay Road,Malabanban,Unisan,Quezon,+639175961487,citizen.corazon.mendoza.265@mail.ph,true
+cdc635e6-3149-4542-9858-9f13cc7e2f06,PHL-000266-2961,Leandro,Vergara,Domingo,2004-10-11,MALE,SEPARATED,487 Aquino Extension,Tubigan,Unisan,Quezon,+639205818456,citizen.leandro.domingo.266@mail.ph,true
+772e339e-b710-4f3e-8d87-c5a29189eb32,PHL-000267-3174,Jose,Magtibay,Villanueva,1979-05-05,FEMALE,MARRIED,56 Malvar Street,Alupay,Unisan,Quezon,+639276246818,citizen.jose.villanueva.267@mail.ph,true
+7a4d2859-c3bd-4820-b65c-1c8ff38f7ee1,PHL-000268-1405,Corazon,Villalon,Reyes,1973-07-08,MALE,SEPARATED,310 Rizal Street,San Roque,Unisan,Quezon,+639565051773,citizen.corazon.reyes.268@mail.ph,true
+fc47dd90-fc8b-4be2-a4aa-7c58823a8126,PHL-000269-7083,Salvador,Sarmiento,Mendoza,1986-10-12,FEMALE,MARRIED,860 Burgos Street,Ilayang Yuni,Unisan,Quezon,+639771590430,citizen.salvador.mendoza.269@mail.ph,true
+bf2da668-32a0-410d-acf6-c9a86902ecfd,PHL-000270-1874,Renato,Padilla,Ocampo,1972-11-19,MALE,WIDOWED,98 Bonifacio Boulevard,Alupay,Unisan,Quezon,+639476856557,citizen.renato.ocampo.270@mail.ph,false
+87db17ae-9a3e-4350-a251-90cad10228b6,PHL-000271-3741,Michelle,Gonzales,Reyes,1998-08-17,FEMALE,SINGLE,888 San Pedro Street,Ilayang Yuni,Unisan,Quezon,+639223795892,citizen.michelle.reyes.271@mail.ph,true
+86056d04-832b-4020-8fd5-e71069b12381,PHL-000272-1899,Noel,Torres,Mendoza,1993-01-21,MALE,WIDOWED,649 San Pedro Street,San Isidro,Unisan,Quezon,+639204353947,citizen.noel.mendoza.272@mail.ph,true
+cdad3d09-e9ee-46b6-b4ae-81d34961d8d5,PHL-000273-2418,Imelda,Mercado,Tolentino,1993-11-27,FEMALE,SINGLE,683 Magsaysay Road,Bigaan,Unisan,Quezon,+639222059643,citizen.imelda.tolentino.273@mail.ph,true
+e23cbb9d-fcd9-4433-88b9-0921cd167b37,PHL-000274-2478,Antonio,Fernandez,Castillo,2001-09-16,MALE,SINGLE,722 Quezon Highway,Tubigan,Unisan,Quezon,+639178795857,citizen.antonio.castillo.274@mail.ph,true
+b4a3d9a3-4124-4994-a780-f0aae7aefece,PHL-000275-9681,Janice,De Castro,Reyes,1966-11-12,FEMALE,SINGLE,611 Malvar Street,Bigaan,Unisan,Quezon,+639229336766,citizen.janice.reyes.275@mail.ph,true
+4771819f-2b66-401a-b21a-1222dfd8ec6a,PHL-000276-8296,Rodrigo,Tolentino,Mendoza,1995-05-22,MALE,WIDOWED,687 Magsaysay Road,Santo Niño,Unisan,Quezon,+639562239457,citizen.rodrigo.mendoza.276@mail.ph,true
+6fb0475f-b0ce-4e6b-9de8-f6c3f3a63ac1,PHL-000277-8204,Fernando,De Castro,Salazar,1967-01-01,FEMALE,SINGLE,583 Del Pilar Drive,Mabini,Unisan,Quezon,+639356632495,citizen.fernando.salazar.277@mail.ph,true
+d6494bde-b3b8-473a-96fd-889f0121a7f9,PHL-000278-3424,Marites,Lopez,Cruz,1993-11-28,MALE,WIDOWED,894 San Pedro Street,Santo Niño,Unisan,Quezon,+639566297059,citizen.marites.cruz.278@mail.ph,true
+24fcd3bd-4a7f-4ae3-a8ea-95ba5bcfe337,PHL-000279-7473,Carmela,Fernandez,Navarro,1978-05-07,FEMALE,MARRIED,312 Mabini Avenue,Silangan,Unisan,Quezon,+639176138433,citizen.carmela.navarro.279@mail.ph,true
+90bc80a3-b6ef-457f-92ea-9d2b9b36ba16,PHL-000280-8804,Maria,Flores,Vergara,1986-03-18,MALE,WIDOWED,826 Magsaysay Road,Mabini,Unisan,Quezon,+639478816812,citizen.maria.vergara.280@mail.ph,false
+88c6545d-6696-4439-8b87-ff61a4919070,PHL-000281-2200,Gerardo,Flores,Bautista,1965-05-17,FEMALE,SINGLE,144 Aquino Extension,Pag-asa,Unisan,Quezon,+639476658104,citizen.gerardo.bautista.281@mail.ph,true
+a2cc0697-0af2-4706-b968-2f08ca70e8f2,PHL-000282-9966,Rowena,Lopez,Aquino,1991-06-27,MALE,SEPARATED,194 Luna Street,Ilayang Yuni,Unisan,Quezon,+639773856155,citizen.rowena.aquino.282@mail.ph,true
+83c91c72-ad23-4851-850b-56ab2a394da4,PHL-000283-7999,Bea,Garcia,Mendoza,2000-05-28,FEMALE,SEPARATED,186 San Pedro Street,Poblacion,Unisan,Quezon,+639353318277,citizen.bea.mendoza.283@mail.ph,true
+a7984ce0-4456-49b6-b868-302930851782,PHL-000284-1763,Rafael,Sarmiento,Tolentino,1966-04-12,MALE,SINGLE,419 Rizal Street,Kalilayan,Unisan,Quezon,+639221591530,citizen.rafael.tolentino.284@mail.ph,true
+04aad620-f53d-49e0-87e0-4d0ea48cee96,PHL-000285-6833,Carlos,Tolentino,Navarro,1984-03-28,FEMALE,MARRIED,736 Bonifacio Boulevard,Malabanban,Unisan,Quezon,+639474611270,citizen.carlos.navarro.285@mail.ph,true
+b4f9edda-4212-41e8-8cc5-a93ad750dc00,PHL-000286-7491,Patricia,Villalon,Villaruel,1980-12-06,MALE,MARRIED,26 Agoncillo Way,Malabanban,Unisan,Quezon,+639778344732,citizen.patricia.villaruel.286@mail.ph,true
+6c91a6ab-33bb-423f-9316-a8fd7906052b,PHL-000287-7416,Grace,Lopez,Garcia,1963-07-23,FEMALE,WIDOWED,172 Luna Street,Punta,Unisan,Quezon,+639352282880,citizen.grace.garcia.287@mail.ph,true
+1465bff7-017f-4592-b2af-41f56cb4aec2,PHL-000288-3629,Patricia,Garcia,Tolentino,1982-09-13,MALE,WIDOWED,862 Quezon Highway,Malabanban,Unisan,Quezon,+639957862827,citizen.patricia.tolentino.288@mail.ph,true
+9e94967d-87ce-4cda-a082-d17671b09cba,PHL-000289-9508,Imelda,Morales,Mercado,1980-08-28,FEMALE,SINGLE,77 Aquino Extension,San Roque,Unisan,Quezon,+639478667816,citizen.imelda.mercado.289@mail.ph,true
+7f8fc0b6-6d7c-4886-94f4-481b0f36c6ba,PHL-000290-3359,Alden,Reyes,Santos,1985-10-15,MALE,MARRIED,390 Magsaysay Road,Poblacion,Unisan,Quezon,+639173710298,citizen.alden.santos.290@mail.ph,false
+f9e98258-f3b6-4281-8342-31e9be1ef49f,PHL-000291-6320,Jose,Del Rosario,Lopez,1961-03-17,FEMALE,WIDOWED,560 Magsaysay Road,Malabanban,Unisan,Quezon,+639201476009,citizen.jose.lopez.291@mail.ph,true
+3be976d6-6b99-4258-9540-de2eeed16a48,PHL-000292-4593,Patricia,Castillo,Fernandez,1992-08-01,MALE,SEPARATED,559 Malvar Street,Pag-asa,Unisan,Quezon,+639774854284,citizen.patricia.fernandez.292@mail.ph,true
+26d47111-2de5-49bc-9ea4-5d5083c66d92,PHL-000293-5361,Teresa,Castillo,Alcantara,1972-05-28,FEMALE,MARRIED,124 San Pedro Street,Bigaan,Unisan,Quezon,+639952017782,citizen.teresa.alcantara.293@mail.ph,true
+b2ad58d3-693e-4693-87de-71c90bd30f54,PHL-000294-8841,Noel,Vergara,Fernandez,1964-05-06,MALE,SEPARATED,582 San Pedro Street,Mabini,Unisan,Quezon,+639774440019,citizen.noel.fernandez.294@mail.ph,true
+f0bafe0c-5cd1-4858-a863-c5ae816e260c,PHL-000295-9706,Renato,Villaruel,Sarmiento,1974-09-10,FEMALE,SINGLE,209 Del Pilar Drive,Balanacan,Unisan,Quezon,+639279195380,citizen.renato.sarmiento.295@mail.ph,true
+5101ee00-3e22-47f0-a737-93249522c52f,PHL-000296-4787,Leandro,Reyes,Mendoza,1966-02-26,MALE,WIDOWED,805 Malvar Street,Balanacan,Unisan,Quezon,+639564291542,citizen.leandro.mendoza.296@mail.ph,true
+997e4edf-af56-495c-95a8-3aa73a46ec12,PHL-000297-7310,Grace,Castillo,Ocampo,1965-04-28,FEMALE,WIDOWED,711 Bonifacio Boulevard,Malabanban,Unisan,Quezon,+639563341068,citizen.grace.ocampo.297@mail.ph,true
+dada18ac-8b10-4bf6-8e32-36af3db04bf5,PHL-000298-2859,Ramon,Rivera,Mendoza,1961-09-28,MALE,SINGLE,803 Del Pilar Drive,Bigaan,Unisan,Quezon,+639177011822,citizen.ramon.mendoza.298@mail.ph,true
+05848f54-30df-446a-9f14-e3e824c10782,PHL-000299-8537,Danilo,Lopez,Mendoza,1960-06-18,FEMALE,SEPARATED,218 Mabini Avenue,Malabanban,Unisan,Quezon,+639229696192,citizen.danilo.mendoza.299@mail.ph,true
+3d910d25-8392-40f5-9fa7-e938fe920bbb,PHL-000300-6401,Teresa,Sarmiento,Sarmiento,2002-05-07,MALE,SEPARATED,488 Rizal Street,Muliguin,Unisan,Quezon,+639174062537,citizen.teresa.sarmiento.300@mail.ph,false
+9632692c-3942-4cc0-b8d0-07608e63d839,PHL-000301-9149,Lourdes,Santos,Vergara,1981-05-14,FEMALE,SINGLE,946 Aquino Extension,San Isidro,Unisan,Quezon,+639277012668,citizen.lourdes.vergara.301@mail.ph,true
+d76645cd-692d-4efa-ba8f-bd1688d3b679,PHL-000302-4516,Rosanna,Magtibay,Ramos,1980-04-16,MALE,MARRIED,796 Bonifacio Boulevard,Santo Niño,Unisan,Quezon,+639471956118,citizen.rosanna.ramos.302@mail.ph,true
+c5307609-1969-423f-91f5-8c40b3e8c99d,PHL-000303-9351,Imelda,Villanueva,Mercado,1997-03-07,FEMALE,MARRIED,761 Malvar Street,San Roque,Unisan,Quezon,+639772973655,citizen.imelda.mercado.303@mail.ph,true
+f327050b-a06c-4e5d-acc9-4bff3889ce58,PHL-000304-8441,Maria,Gonzales,Domingo,1965-05-28,MALE,SINGLE,489 Aquino Extension,Ilayang Yuni,Unisan,Quezon,+639183087219,citizen.maria.domingo.304@mail.ph,true
+5ec41818-6605-4645-b20e-f6e9abf65540,PHL-000305-2839,Rosanna,Magtibay,Magtibay,1964-10-14,FEMALE,MARRIED,327 Rizal Street,Ilayang Yuni,Unisan,Quezon,+639225875752,citizen.rosanna.magtibay.305@mail.ph,true
+b3e4e527-ae71-4d6a-bb99-a7776a6cbd7f,PHL-000306-4805,Aileen,Corpuz,Villalon,1972-07-16,MALE,MARRIED,516 Agoncillo Way,Poblacion,Unisan,Quezon,+639352474391,citizen.aileen.villalon.306@mail.ph,true
+156963c8-f473-4e79-9d8d-9af09359ac40,PHL-000307-8868,Liza,Morales,Lopez,1962-01-01,FEMALE,SINGLE,563 Malvar Street,Poblacion,Unisan,Quezon,+639775741425,citizen.liza.lopez.307@mail.ph,true
+663534de-74b7-4750-96a9-9739a6431f1a,PHL-000308-5836,Ramon,Flores,Rivera,2004-07-21,MALE,SEPARATED,811 Mabini Avenue,Alupay,Unisan,Quezon,+639777413716,citizen.ramon.rivera.308@mail.ph,true
+4c4f3a8c-760b-42ec-9cdc-2866b2be722b,PHL-000309-3820,Gerardo,Garcia,Del Rosario,1985-12-21,FEMALE,SEPARATED,445 Quezon Highway,Tagumpay,Unisan,Quezon,+639771206901,citizen.gerardo.del.rosario.309@mail.ph,true
+0211c81c-6992-41ba-a22c-230bfd060504,PHL-000310-3077,Carmela,Tolentino,Sarmiento,1964-04-17,MALE,SEPARATED,547 Malvar Street,Silangan,Unisan,Quezon,+639566841454,citizen.carmela.sarmiento.310@mail.ph,false
+f8615e59-d396-48c2-98db-98271c7cb997,PHL-000311-6750,Imelda,Lopez,Magtibay,1998-02-18,FEMALE,WIDOWED,492 Mabini Avenue,Mabini,Unisan,Quezon,+639569202695,citizen.imelda.magtibay.311@mail.ph,true
+192afde9-b9c7-4731-8537-ec8aceef65fb,PHL-000312-3879,Imelda,Fernandez,Del Rosario,1983-02-28,MALE,SEPARATED,334 Aquino Extension,Pag-asa,Unisan,Quezon,+639206691294,citizen.imelda.del.rosario.312@mail.ph,true
+858d24a8-e9a9-48a2-aa44-8470c1d902c9,PHL-000313-9750,Maria,Sarmiento,Reyes,1995-04-24,FEMALE,SINGLE,663 Bonifacio Boulevard,Balanacan,Unisan,Quezon,+639952128838,citizen.maria.reyes.313@mail.ph,true
+6b033b28-7fd4-47ab-b549-8941ef934dac,PHL-000314-9962,Fernando,Torres,Manalo,1963-08-20,MALE,SINGLE,377 Quezon Highway,Poblacion,Unisan,Quezon,+639275955240,citizen.fernando.manalo.314@mail.ph,true
+ffa4d945-943f-49ba-ad7e-cf75e83fe933,PHL-000315-8375,Leandro,Rivera,Castillo,1983-03-01,FEMALE,SEPARATED,174 Bonifacio Boulevard,Pag-asa,Unisan,Quezon,+639561584095,citizen.leandro.castillo.315@mail.ph,true
+4f5a4ff5-09e0-414b-a5d3-5d65cd3e4281,PHL-000316-9902,Maria,Domingo,Gonzales,1999-05-11,MALE,SEPARATED,204 Aquino Extension,Santa Maria,Unisan,Quezon,+639564822527,citizen.maria.gonzales.316@mail.ph,true
+a094bcb9-0ab2-490a-9bed-0ec3842d8051,PHL-000317-5883,Patricia,Vergara,Villalon,1981-06-08,FEMALE,SINGLE,277 San Pedro Street,Pag-asa,Unisan,Quezon,+639955760936,citizen.patricia.villalon.317@mail.ph,true
+60f5304c-5664-4ba6-8ef2-1920c2bf65dd,PHL-000318-8695,Teresa,Mendoza,Gonzales,1978-10-26,MALE,SEPARATED,194 Aquino Extension,San Roque,Unisan,Quezon,+639177101490,citizen.teresa.gonzales.318@mail.ph,true
+db0aa747-94ed-4c54-bfbe-ffcd26a203b4,PHL-000319-1388,Manuel,Reyes,Lopez,1984-12-25,FEMALE,SEPARATED,55 Del Pilar Drive,Bigaan,Unisan,Quezon,+639182528439,citizen.manuel.lopez.319@mail.ph,true
+bdf91f1c-12b9-447a-889c-d980665750d4,PHL-000320-2916,Noel,Salazar,De Castro,1994-03-21,MALE,SEPARATED,197 Malvar Street,Alupay,Unisan,Quezon,+639224076585,citizen.noel.de.castro.320@mail.ph,false
+a4a81ea7-ba02-452e-a7da-7d580d933226,PHL-000321-2607,Mark,Reyes,De Castro,1973-04-28,FEMALE,WIDOWED,122 Magsaysay Road,Santo Niño,Unisan,Quezon,+639475516524,citizen.mark.de.castro.321@mail.ph,true
+4ddc9339-e7c0-4f19-9b4f-0c0861b8229c,PHL-000322-9559,Vicente,Flores,Sarmiento,1973-07-01,MALE,SINGLE,790 Del Pilar Drive,Silangan,Unisan,Quezon,+639172410215,citizen.vicente.sarmiento.322@mail.ph,true
+0fab87dc-d93a-4068-a2d6-426ba5efce63,PHL-000323-1886,Fernando,De Castro,Cruz,1971-06-07,FEMALE,SEPARATED,519 Burgos Street,Poblacion,Unisan,Quezon,+639209484543,citizen.fernando.cruz.323@mail.ph,true
+9891f520-443e-4aec-b6d0-d572484d23ae,PHL-000324-7574,Carmela,Reyes,Corpuz,2003-11-16,MALE,WIDOWED,101 Burgos Street,Tubigan,Unisan,Quezon,+639272463403,citizen.carmela.corpuz.324@mail.ph,true
+707f06ce-1a63-4c85-8feb-6f1b57268ae3,PHL-000325-9393,Antonio,Manalo,Aquino,1999-09-20,FEMALE,WIDOWED,546 Mabini Avenue,Poblacion,Unisan,Quezon,+639273913099,citizen.antonio.aquino.325@mail.ph,true
+2c062728-81e2-47f5-8732-d00633b2c7f4,PHL-000326-1331,Manuel,Vergara,Lopez,1999-10-17,MALE,WIDOWED,231 San Pedro Street,Ilayang Yuni,Unisan,Quezon,+639773049077,citizen.manuel.lopez.326@mail.ph,true
+cfcc73f9-7b38-47d5-a6de-323cd8da51d4,PHL-000327-8854,Imelda,Gonzales,Del Rosario,1971-07-19,FEMALE,MARRIED,382 Agoncillo Way,Mabini,Unisan,Quezon,+639568888127,citizen.imelda.del.rosario.327@mail.ph,true
+f01c8d30-8e50-4370-89b2-10bddea2daa6,PHL-000328-7785,Bea,Ocampo,Rivera,1966-08-16,MALE,MARRIED,814 Aquino Extension,Muliguin,Unisan,Quezon,+639273366194,citizen.bea.rivera.328@mail.ph,true
+35188406-9044-4eac-8481-9a48810a3ce2,PHL-000329-4644,Rafael,Corpuz,Corpuz,1983-06-24,FEMALE,MARRIED,545 Bonifacio Boulevard,San Isidro,Unisan,Quezon,+639357955072,citizen.rafael.corpuz.329@mail.ph,true
+232f1a40-05c0-4671-b62d-e4dee41b9c52,PHL-000330-3254,Rowena,Domingo,Gonzales,1967-03-17,MALE,MARRIED,85 Del Pilar Drive,San Isidro,Unisan,Quezon,+639359906193,citizen.rowena.gonzales.330@mail.ph,false
+56514965-11c4-4905-9b09-9afeb445c280,PHL-000331-5807,Gabriel,Alcantara,Rivera,1967-12-22,FEMALE,SEPARATED,228 Magsaysay Road,Mabini,Unisan,Quezon,+639778021554,citizen.gabriel.rivera.331@mail.ph,true
+e5fcef74-749c-47dd-99a5-52371cf63e7c,PHL-000332-3732,Maria,Castillo,Fernandez,1963-08-02,MALE,SINGLE,780 Bonifacio Boulevard,Silangan,Unisan,Quezon,+639779253167,citizen.maria.fernandez.332@mail.ph,true
+df36d6e7-f9fd-44db-b064-4724abe38fa3,PHL-000333-7537,Grace,Lopez,Ramos,1976-03-03,FEMALE,SINGLE,118 Aquino Extension,Santa Maria,Unisan,Quezon,+639224870423,citizen.grace.ramos.333@mail.ph,true
+962a1e93-918c-499c-8682-f2098ce1f7c4,PHL-000334-9468,Jasmine,Ramos,Torres,1996-05-28,MALE,MARRIED,76 Aquino Extension,San Roque,Unisan,Quezon,+639177327012,citizen.jasmine.torres.334@mail.ph,true
+20611b66-d6bc-4cae-a1bf-37707c4f680d,PHL-000335-1305,Leandro,Padilla,De Castro,1984-08-28,FEMALE,WIDOWED,673 Luna Street,Mabini,Unisan,Quezon,+639474148405,citizen.leandro.de.castro.335@mail.ph,true
+a3d5a7a5-c351-4fe4-8319-010f93770c2c,PHL-000336-9081,Aileen,Navarro,Ramos,1975-01-08,MALE,SEPARATED,989 Luna Street,San Isidro,Unisan,Quezon,+639171876216,citizen.aileen.ramos.336@mail.ph,true
+018e9241-3001-4370-a1ab-3f237ab431e6,PHL-000337-1040,Alden,Gonzales,Villalon,1968-02-17,FEMALE,SEPARATED,54 Agoncillo Way,Balanacan,Unisan,Quezon,+639273708001,citizen.alden.villalon.337@mail.ph,true
+376d0a4f-0b04-4113-8ef4-8e4f8fb6ac57,PHL-000338-7313,Gerardo,Salazar,Gonzales,1963-11-13,MALE,MARRIED,659 Quezon Highway,Bigaan,Unisan,Quezon,+639222290398,citizen.gerardo.gonzales.338@mail.ph,true
+a12b851f-1650-4353-9a03-695125b13782,PHL-000339-2894,Salvador,Corpuz,Ramos,1969-08-27,FEMALE,SEPARATED,199 Malvar Street,Santo Niño,Unisan,Quezon,+639955047630,citizen.salvador.ramos.339@mail.ph,true
+e1f0064f-06f6-4e7b-a2ae-57c5e4855a8b,PHL-000340-4485,Juan,Mendoza,Alcantara,1995-09-18,MALE,MARRIED,978 Burgos Street,Pag-asa,Unisan,Quezon,+639188457406,citizen.juan.alcantara.340@mail.ph,false
+d39350d2-e920-4008-a30d-ced794cf3f98,PHL-000341-3301,Angel,Manalo,Domingo,1993-09-13,FEMALE,SEPARATED,19 Quezon Highway,Poblacion,Unisan,Quezon,+639185905157,citizen.angel.domingo.341@mail.ph,true
+70379360-bd93-4b2e-86f2-047dd4682e00,PHL-000342-6087,Gerardo,Santos,Navarro,1961-09-11,MALE,MARRIED,723 Burgos Street,Malabanban,Unisan,Quezon,+639208465888,citizen.gerardo.navarro.342@mail.ph,true
+c08ca2ab-4ca9-46e9-8295-75edfd387e4b,PHL-000343-1919,Fernando,Garcia,Cruz,1962-10-15,FEMALE,WIDOWED,720 Rizal Street,Malabanban,Unisan,Quezon,+639228746663,citizen.fernando.cruz.343@mail.ph,true
+111ae810-cc40-4150-a7fb-7a09cb1f7969,PHL-000344-7605,Gabriel,Magtibay,Ocampo,1976-04-17,MALE,SINGLE,821 Aquino Extension,Santo Niño,Unisan,Quezon,+639471281262,citizen.gabriel.ocampo.344@mail.ph,true
+feb8a1b1-dd27-496e-acfb-336995ee5eb0,PHL-000345-2622,Maria,Manalo,Flores,1961-12-11,FEMALE,WIDOWED,580 Rizal Street,Ibabang Yuni,Unisan,Quezon,+639228910727,citizen.maria.flores.345@mail.ph,true
+849d429a-e67b-48cb-b5ee-aec813238819,PHL-000346-4905,Teresa,Castillo,Magtibay,1984-03-15,MALE,SEPARATED,354 San Pedro Street,Santo Niño,Unisan,Quezon,+639189426438,citizen.teresa.magtibay.346@mail.ph,true
+7435af47-1f9c-4bef-bed8-a435d161432e,PHL-000347-6127,Teresa,Gonzales,Rivera,1991-08-05,FEMALE,MARRIED,126 Agoncillo Way,Ibabang Yuni,Unisan,Quezon,+639275677351,citizen.teresa.rivera.347@mail.ph,true
+946a8c81-2703-421b-9bb6-856dd1588f0b,PHL-000348-9091,Lourdes,Manalo,Santos,1976-06-08,MALE,SINGLE,97 Aquino Extension,Ibabang Yuni,Unisan,Quezon,+639275659068,citizen.lourdes.santos.348@mail.ph,true
+77bd71e7-7278-4709-a742-c4920438f53a,PHL-000349-3853,Corazon,Magtibay,Lopez,1985-02-25,FEMALE,WIDOWED,801 Luna Street,Tagumpay,Unisan,Quezon,+639472455126,citizen.corazon.lopez.349@mail.ph,true
+d567221a-e0c0-4447-94fb-380e09cd4428,PHL-000350-8789,Fernando,Fernandez,Santos,1985-12-28,MALE,SEPARATED,947 Bonifacio Boulevard,Kalilayan,Unisan,Quezon,+639222111740,citizen.fernando.santos.350@mail.ph,false
+9a1a25f4-ec2a-4a44-8d7a-a91157c7f887,PHL-000351-1621,Rosanna,Domingo,Ocampo,1966-02-25,FEMALE,WIDOWED,232 Quezon Highway,Punta,Unisan,Quezon,+639201035450,citizen.rosanna.ocampo.351@mail.ph,true
+d9174241-81a4-40bc-b4af-4da835749e7d,PHL-000352-4429,Enrique,Tolentino,Reyes,1967-02-13,MALE,SEPARATED,700 Quezon Highway,Muliguin,Unisan,Quezon,+639276159934,citizen.enrique.reyes.352@mail.ph,true
+c54a9b76-13c7-4340-8217-02572f40b20e,PHL-000353-3033,Patricia,Torres,Corpuz,2000-07-16,FEMALE,SEPARATED,236 Aquino Extension,Silangan,Unisan,Quezon,+639186007630,citizen.patricia.corpuz.353@mail.ph,true
+c67108de-8612-4e6f-a73a-f80f00cf2117,PHL-000354-8658,Marites,Reyes,Aquino,1992-08-27,MALE,MARRIED,685 Malvar Street,Poblacion,Unisan,Quezon,+639475263657,citizen.marites.aquino.354@mail.ph,true
+5c9fd308-6181-4f8a-947c-6664fa238c39,PHL-000355-4342,Liza,Rivera,Aquino,1993-12-01,FEMALE,SEPARATED,10 Burgos Street,Alupay,Unisan,Quezon,+639188371719,citizen.liza.aquino.355@mail.ph,true
+6a24a6e1-21cd-4f8b-95b9-6a3143a9e0da,PHL-000356-8549,Kathryn,Villaruel,Flores,1991-09-14,MALE,SEPARATED,508 Aquino Extension,Kalilayan,Unisan,Quezon,+639476437240,citizen.kathryn.flores.356@mail.ph,true
+94020895-3e7f-4654-9fa7-f1e5fc5d1f99,PHL-000357-2653,Aileen,Bautista,Del Rosario,1998-12-10,FEMALE,WIDOWED,778 Malvar Street,Poblacion,Unisan,Quezon,+639565302574,citizen.aileen.del.rosario.357@mail.ph,true
+d122cdd9-d1b2-4338-970f-08702fe57c9b,PHL-000358-6770,Antonio,Salazar,Domingo,1990-12-21,MALE,MARRIED,777 Aquino Extension,Balanacan,Unisan,Quezon,+639563163620,citizen.antonio.domingo.358@mail.ph,true
+541c59ba-10a9-48b0-93c0-428f3fa9ab01,PHL-000359-8079,Aileen,Corpuz,Corpuz,1983-08-25,FEMALE,SEPARATED,180 Burgos Street,Ilayang Yuni,Unisan,Quezon,+639568860620,citizen.aileen.corpuz.359@mail.ph,true
+32d2dcd8-4e44-4fa8-8beb-e2603eb9b885,PHL-000360-6936,Fernando,Torres,Aquino,1965-08-19,MALE,MARRIED,257 Magsaysay Road,Punta,Unisan,Quezon,+639229735653,citizen.fernando.aquino.360@mail.ph,false
+80c41888-8721-44e7-9090-93f2fe5a5070,PHL-000361-4621,Carmela,Del Rosario,Flores,1971-10-23,FEMALE,MARRIED,613 Del Pilar Drive,Kalilayan,Unisan,Quezon,+639568079897,citizen.carmela.flores.361@mail.ph,true
+ebf047b4-1034-43b8-9637-2ce0e94619aa,PHL-000362-4811,Carmela,Salazar,Padilla,1973-04-19,MALE,SINGLE,81 Luna Street,Santo Niño,Unisan,Quezon,+639353262407,citizen.carmela.padilla.362@mail.ph,true
+4b84d184-c25f-497c-ae8f-f07a6201e1de,PHL-000363-3807,Manuel,Cruz,Navarro,1992-04-27,FEMALE,WIDOWED,138 San Pedro Street,San Isidro,Unisan,Quezon,+639564042887,citizen.manuel.navarro.363@mail.ph,true
+ca73d01b-cd26-427e-93d5-96637d838617,PHL-000364-4842,Marites,Rivera,Rivera,1983-08-27,MALE,MARRIED,105 Burgos Street,Mabini,Unisan,Quezon,+639959405873,citizen.marites.rivera.364@mail.ph,true
+a3c98dbd-5488-40ca-9d23-1526813f0d82,PHL-000365-6662,Jasmine,Fernandez,Aquino,1995-08-14,FEMALE,MARRIED,513 Aquino Extension,Tubigan,Unisan,Quezon,+639201846436,citizen.jasmine.aquino.365@mail.ph,true
+57afa76a-65f4-48ae-aba9-e8708de21af5,PHL-000366-9278,Juan,Torres,Ocampo,1962-10-20,MALE,SINGLE,288 Magsaysay Road,Malabanban,Unisan,Quezon,+639181011386,citizen.juan.ocampo.366@mail.ph,true
+83842090-e721-4c68-bdf9-50101588e059,PHL-000367-4551,Noel,Ocampo,Magtibay,1985-12-16,FEMALE,MARRIED,356 Burgos Street,Pag-asa,Unisan,Quezon,+639774244498,citizen.noel.magtibay.367@mail.ph,true
+0a7ee4be-c056-42ce-b8d7-d24105959e21,PHL-000368-3454,Christine,Morales,Salazar,1966-11-22,MALE,WIDOWED,46 Rizal Street,Mabini,Unisan,Quezon,+639776863255,citizen.christine.salazar.368@mail.ph,true
+464c6a7f-ceae-48d2-82f0-f3819cfabac9,PHL-000369-4851,Ana,Cruz,Del Rosario,1978-07-03,FEMALE,MARRIED,541 Mabini Avenue,Pag-asa,Unisan,Quezon,+639183647092,citizen.ana.del.rosario.369@mail.ph,true
+0009c6ae-3e4b-46bd-8a67-d3496d7cb200,PHL-000370-7027,Dominic,Morales,Aquino,1993-07-16,MALE,WIDOWED,461 Burgos Street,San Roque,Unisan,Quezon,+639951572682,citizen.dominic.aquino.370@mail.ph,false
+df57cc8c-eeda-4ea9-843b-a77203e7a284,PHL-000371-6635,Enrique,Castillo,Villaruel,2005-02-06,FEMALE,SINGLE,969 Quezon Highway,Ilayang Yuni,Unisan,Quezon,+639474849765,citizen.enrique.villaruel.371@mail.ph,true
+07706bde-3fbb-441d-bd07-315953fcddba,PHL-000372-4166,Rodrigo,Castillo,Del Rosario,1987-10-19,MALE,WIDOWED,964 Luna Street,Kalilayan,Unisan,Quezon,+639184274641,citizen.rodrigo.del.rosario.372@mail.ph,true
+411210fa-9811-45f0-bde9-d519bd601cc7,PHL-000373-8920,Grace,Castillo,Aquino,1963-05-12,FEMALE,SEPARATED,832 Quezon Highway,Pag-asa,Unisan,Quezon,+639278307797,citizen.grace.aquino.373@mail.ph,true
+2877d958-ef0d-41f1-a44b-889ae1b32c3b,PHL-000374-4076,Manuel,Manalo,Del Rosario,1968-08-13,MALE,SEPARATED,147 Quezon Highway,Muliguin,Unisan,Quezon,+639472570257,citizen.manuel.del.rosario.374@mail.ph,true
+17cac6f9-dfc1-48b8-a3bb-49fd59f2b709,PHL-000375-8310,Maria,Lopez,Sarmiento,1986-01-10,FEMALE,MARRIED,248 Aquino Extension,Malabanban,Unisan,Quezon,+639186239900,citizen.maria.sarmiento.375@mail.ph,true
+0fb59201-b82c-4b3b-b616-e30a3eedf418,PHL-000376-8917,Danilo,Lopez,Villaruel,1989-09-24,MALE,MARRIED,183 Luna Street,Balanacan,Unisan,Quezon,+639353078809,citizen.danilo.villaruel.376@mail.ph,true
+61136fd2-7e57-4a28-a074-54d298dfd4ee,PHL-000377-2858,Jose,Aquino,Corpuz,1979-02-07,FEMALE,SINGLE,782 Del Pilar Drive,Poblacion,Unisan,Quezon,+639272289273,citizen.jose.corpuz.377@mail.ph,true
+a9ba7e32-b652-4464-bd43-0464bbf0c972,PHL-000378-3327,Danilo,Villalon,Mercado,1964-05-26,MALE,SEPARATED,38 Magsaysay Road,Malabanban,Unisan,Quezon,+639959234283,citizen.danilo.mercado.378@mail.ph,true
+77ec38e2-6d29-4c02-9e9b-caab5db3623d,PHL-000379-5775,Teresa,Ocampo,Reyes,1973-05-22,FEMALE,WIDOWED,862 Aquino Extension,San Isidro,Unisan,Quezon,+639567090694,citizen.teresa.reyes.379@mail.ph,true
+6a4627c6-31d1-4282-a807-c075a68afab6,PHL-000380-9388,Liza,Castillo,Morales,1994-12-16,MALE,MARRIED,632 Malvar Street,Balanacan,Unisan,Quezon,+639177664286,citizen.liza.morales.380@mail.ph,false
+bd5df9fd-fda8-4177-b820-f0abb2914f1c,PHL-000381-7807,Gabriel,Fernandez,Reyes,1989-09-23,FEMALE,MARRIED,545 Mabini Avenue,Punta,Unisan,Quezon,+639205269168,citizen.gabriel.reyes.381@mail.ph,true
+ad4bb890-419e-4cd3-bca2-9d53c642d80b,PHL-000382-9327,Carlos,Manalo,De Castro,1980-01-23,MALE,MARRIED,296 Del Pilar Drive,Silangan,Unisan,Quezon,+639476832198,citizen.carlos.de.castro.382@mail.ph,true
+0bc07a64-1457-43d0-9b63-c8dc4a2d84ce,PHL-000383-9987,Carmela,Manalo,Morales,2005-11-28,FEMALE,MARRIED,136 San Pedro Street,Mabini,Unisan,Quezon,+639184969234,citizen.carmela.morales.383@mail.ph,true
+6f04dcae-52e3-4caa-b557-dc6dcbcdd1e1,PHL-000384-6203,Gerardo,Alcantara,Cruz,1969-04-11,MALE,MARRIED,63 Malvar Street,Bigaan,Unisan,Quezon,+639779421901,citizen.gerardo.cruz.384@mail.ph,true
+99ca12b6-3ca4-463c-932d-6f3cf86e8c2e,PHL-000385-3070,Lourdes,Salazar,Ramos,1966-11-12,FEMALE,SEPARATED,546 Burgos Street,Punta,Unisan,Quezon,+639272016896,citizen.lourdes.ramos.385@mail.ph,true
+ebe42770-979c-4fbc-aa5d-c570a3f0d6de,PHL-000386-8248,Rowena,Salazar,Sarmiento,1971-11-22,MALE,WIDOWED,450 Malvar Street,Ilayang Yuni,Unisan,Quezon,+639178966311,citizen.rowena.sarmiento.386@mail.ph,true
+310d4323-4ccc-4a7e-91b7-478fb9a476c5,PHL-000387-1274,Janice,Aquino,Navarro,1975-07-20,FEMALE,SEPARATED,951 Luna Street,San Isidro,Unisan,Quezon,+639178450147,citizen.janice.navarro.387@mail.ph,true
+61f71204-58fa-4ef2-b22d-cdf10cd4f12f,PHL-000388-2656,Rodrigo,Magtibay,Aquino,1974-09-01,MALE,MARRIED,790 Rizal Street,Alupay,Unisan,Quezon,+639229313440,citizen.rodrigo.aquino.388@mail.ph,true
+90067c49-bce5-437d-9489-eeb1bb3380fc,PHL-000389-4276,Liza,Mendoza,Salazar,1981-05-22,FEMALE,MARRIED,286 Burgos Street,Tagumpay,Unisan,Quezon,+639185455308,citizen.liza.salazar.389@mail.ph,true
+ae577ec3-04e9-48c2-9ab5-78bfa72c8fe8,PHL-000390-4705,Gerardo,Reyes,Cruz,1982-12-10,MALE,SEPARATED,200 San Pedro Street,Ibabang Yuni,Unisan,Quezon,+639206598266,citizen.gerardo.cruz.390@mail.ph,false
+e57cf60c-7c4d-41ff-80c8-8100de8f4454,PHL-000391-2793,Christine,Gonzales,Santos,1981-06-01,FEMALE,WIDOWED,664 Agoncillo Way,Santa Maria,Unisan,Quezon,+639475623914,citizen.christine.santos.391@mail.ph,true
+c04ef67c-48d2-41e4-b898-2893f8f390d9,PHL-000392-1284,Gabriel,Ocampo,Garcia,1993-09-09,MALE,SEPARATED,614 Burgos Street,Balanacan,Unisan,Quezon,+639279304700,citizen.gabriel.garcia.392@mail.ph,true
+a8aaf5ff-9b65-4bf7-9e35-35da7d9b8096,PHL-000393-1556,Leandro,Magtibay,Aquino,1965-11-21,FEMALE,WIDOWED,782 Mabini Avenue,Santo Niño,Unisan,Quezon,+639224397741,citizen.leandro.aquino.393@mail.ph,true
+bca118b6-32fe-4093-9505-aa17be6c1b6c,PHL-000394-3927,Rowena,Santos,Villaruel,1971-12-24,MALE,MARRIED,700 Del Pilar Drive,Kalilayan,Unisan,Quezon,+639777398375,citizen.rowena.villaruel.394@mail.ph,true
+74d316f7-a51d-45c3-bc2e-fa1df7d813a3,PHL-000395-7534,Grace,Villalon,Padilla,1978-01-08,FEMALE,MARRIED,972 Rizal Street,Tagumpay,Unisan,Quezon,+639569856924,citizen.grace.padilla.395@mail.ph,true
+b64b9d35-a532-479c-a101-bd9b8aefaf94,PHL-000396-4794,Liza,Alcantara,Cruz,2000-09-13,MALE,SINGLE,807 Mabini Avenue,Santa Maria,Unisan,Quezon,+639958028281,citizen.liza.cruz.396@mail.ph,true
+addfb916-eb42-45ba-8117-d5db1859d182,PHL-000397-7584,Francisco,Fernandez,Villalon,1986-03-18,FEMALE,SINGLE,41 Aquino Extension,Bigaan,Unisan,Quezon,+639277801716,citizen.francisco.villalon.397@mail.ph,true
+482dd457-02d4-4b22-a668-7c363e5aed54,PHL-000398-5788,Marites,Villalon,Bautista,1983-01-21,MALE,WIDOWED,389 Luna Street,Punta,Unisan,Quezon,+639206631308,citizen.marites.bautista.398@mail.ph,true
+3a0ea7f8-421e-4325-9f1e-172941653dee,PHL-000399-1370,Antonio,Flores,Navarro,2005-02-24,FEMALE,WIDOWED,460 Rizal Street,Pag-asa,Unisan,Quezon,+639209634724,citizen.antonio.navarro.399@mail.ph,true
+33a6c687-c0e2-4a9e-9161-59a2046ab40f,PHL-000400-4201,Enrique,Castillo,Aquino,1998-10-11,MALE,MARRIED,745 San Pedro Street,Santo Niño,Unisan,Quezon,+639228377388,citizen.enrique.aquino.400@mail.ph,false
+edc60827-77c4-4ad5-8cdd-a6ab76c9e533,PHL-000401-6844,Janice,Ocampo,Corpuz,1976-08-07,FEMALE,MARRIED,904 San Pedro Street,Muliguin,Unisan,Quezon,+639951648561,citizen.janice.corpuz.401@mail.ph,true
+d716101e-3a90-41ea-8e85-d51c284b8609,PHL-000402-1650,Angel,Morales,Sarmiento,1984-10-08,MALE,SEPARATED,915 Quezon Highway,Muliguin,Unisan,Quezon,+639183730259,citizen.angel.sarmiento.402@mail.ph,true
+065ff44b-3f70-4af6-be83-61fc3e46e6c7,PHL-000403-8986,Aileen,Villanueva,Ramos,1979-08-09,FEMALE,WIDOWED,899 Magsaysay Road,Tubigan,Unisan,Quezon,+639474017089,citizen.aileen.ramos.403@mail.ph,true
+80a8395e-b557-4848-a7a3-37ef198cb023,PHL-000404-4743,Antonio,Reyes,Villanueva,1979-04-03,MALE,MARRIED,472 San Pedro Street,Santo Niño,Unisan,Quezon,+639567745096,citizen.antonio.villanueva.404@mail.ph,true
+b5796e86-2ad5-40b0-a529-a74c9238625d,PHL-000405-7231,Renato,Fernandez,Villanueva,1961-09-28,FEMALE,SINGLE,164 Burgos Street,Malabanban,Unisan,Quezon,+639953439410,citizen.renato.villanueva.405@mail.ph,true
+03c1c955-7a1e-4160-93d6-9af58c1fc47a,PHL-000406-9029,Grace,Aquino,Villaruel,1975-12-15,MALE,WIDOWED,508 Burgos Street,Punta,Unisan,Quezon,+639777180926,citizen.grace.villaruel.406@mail.ph,true
+496bdb3b-a9a0-4dbe-9c32-a57ce6af62df,PHL-000407-5411,Leandro,Vergara,De Castro,1960-08-25,FEMALE,WIDOWED,284 Agoncillo Way,Ilayang Yuni,Unisan,Quezon,+639352008465,citizen.leandro.de.castro.407@mail.ph,true
+698a2ee7-e6db-4b20-b153-a0ddee7a42bf,PHL-000408-3576,Noel,Garcia,Villaruel,1962-02-17,MALE,WIDOWED,990 Burgos Street,Punta,Unisan,Quezon,+639357119726,citizen.noel.villaruel.408@mail.ph,true
+47c42048-4fba-44d8-a09b-657beebf7fdf,PHL-000409-8818,Juan,De Castro,Rivera,1966-09-10,FEMALE,SEPARATED,57 Rizal Street,Tagumpay,Unisan,Quezon,+639271654754,citizen.juan.rivera.409@mail.ph,true
+3db44536-36ac-4aab-b3a7-8e5bf15172a4,PHL-000410-3365,Ana,Fernandez,Morales,1973-01-17,MALE,SEPARATED,658 Del Pilar Drive,Muliguin,Unisan,Quezon,+639272998744,citizen.ana.morales.410@mail.ph,false
+1ef1d08a-ff92-448a-8e16-45b485135cf9,PHL-000411-4097,Liza,Mercado,Villalon,1971-09-06,FEMALE,MARRIED,882 Mabini Avenue,Muliguin,Unisan,Quezon,+639772402403,citizen.liza.villalon.411@mail.ph,true
+3db372b9-b60e-4bae-8537-fe1ce15f6386,PHL-000412-3998,Jasmine,Lopez,Santos,1962-09-06,MALE,SINGLE,959 Agoncillo Way,San Roque,Unisan,Quezon,+639351791668,citizen.jasmine.santos.412@mail.ph,true
+6d7b6761-21c9-4a27-8042-e7551470c5ea,PHL-000413-3334,Janice,Corpuz,Bautista,1973-08-25,FEMALE,SINGLE,226 Mabini Avenue,Bigaan,Unisan,Quezon,+639957817919,citizen.janice.bautista.413@mail.ph,true
+14d8edac-7acb-4d05-94ba-5b6c45656d80,PHL-000414-7116,Eduardo,Mendoza,Del Rosario,1966-02-22,MALE,WIDOWED,173 Quezon Highway,Kalilayan,Unisan,Quezon,+639359171647,citizen.eduardo.del.rosario.414@mail.ph,true
+92124db2-b47d-4ec7-9aae-9edfded74100,PHL-000415-5143,Teresa,Mercado,Domingo,1988-01-16,FEMALE,WIDOWED,845 Aquino Extension,Punta,Unisan,Quezon,+639208944505,citizen.teresa.domingo.415@mail.ph,true
+cd75ca92-86e0-4f11-bcb1-d9bf1fa662ff,PHL-000416-5471,Kathryn,Alcantara,Manalo,1984-09-27,MALE,MARRIED,921 Rizal Street,Punta,Unisan,Quezon,+639227697240,citizen.kathryn.manalo.416@mail.ph,true
+1a078242-fd82-4971-b992-0c44704fdcf3,PHL-000417-4500,Vicente,De Castro,Lopez,1967-12-12,FEMALE,WIDOWED,900 Bonifacio Boulevard,Ibabang Yuni,Unisan,Quezon,+639953135321,citizen.vicente.lopez.417@mail.ph,true
+c669c1cc-7a5f-40ad-8b0d-7f51c6584481,PHL-000418-9694,Gabriel,De Castro,Rivera,1966-03-28,MALE,WIDOWED,701 Burgos Street,Kalilayan,Unisan,Quezon,+639277750268,citizen.gabriel.rivera.418@mail.ph,true
+77c009cf-d9ce-4d08-b591-98e7d7692ef2,PHL-000419-8150,Angel,Magtibay,Ramos,1971-03-09,FEMALE,MARRIED,486 Aquino Extension,Tubigan,Unisan,Quezon,+639178183265,citizen.angel.ramos.419@mail.ph,true
+0c293086-dc23-4700-a938-2ad72dfed7c1,PHL-000420-6165,Juan,Manalo,Aquino,1986-12-14,MALE,MARRIED,875 Burgos Street,Poblacion,Unisan,Quezon,+639176950373,citizen.juan.aquino.420@mail.ph,false
+121f8b8f-7ce2-48c2-9a7a-4d13312053e2,PHL-000421-7942,Carmela,Sarmiento,Garcia,2002-01-01,FEMALE,SINGLE,632 San Pedro Street,Tagumpay,Unisan,Quezon,+639273772752,citizen.carmela.garcia.421@mail.ph,true
+90dfc8ba-3aa1-4b34-a9b0-eb013b4c76bf,PHL-000422-1368,Kathryn,Fernandez,Tolentino,1993-10-27,MALE,WIDOWED,77 Aquino Extension,Punta,Unisan,Quezon,+639278824322,citizen.kathryn.tolentino.422@mail.ph,true
+71696711-0b80-44d9-86ab-1310029943e2,PHL-000423-2155,Corazon,Salazar,Gonzales,1991-09-28,FEMALE,SINGLE,279 Luna Street,Tagumpay,Unisan,Quezon,+639353645398,citizen.corazon.gonzales.423@mail.ph,true
+64a9276c-132b-4c75-97e8-98c9b32c0d50,PHL-000424-8297,Grace,Sarmiento,Aquino,1989-04-25,MALE,SEPARATED,421 Malvar Street,Silangan,Unisan,Quezon,+639276371074,citizen.grace.aquino.424@mail.ph,true
+20d40e6f-7ad4-402b-bc5f-ea499d989b96,PHL-000425-6290,Patricia,Manalo,Villaruel,1968-12-03,FEMALE,SINGLE,238 Malvar Street,San Isidro,Unisan,Quezon,+639176983761,citizen.patricia.villaruel.425@mail.ph,true
+5229935b-7042-47cc-a780-94133f68bd3b,PHL-000426-3942,Liza,Reyes,Morales,1999-05-28,MALE,SINGLE,567 Agoncillo Way,San Roque,Unisan,Quezon,+639225434975,citizen.liza.morales.426@mail.ph,true
+7643dd78-4d3d-4b64-90bd-a25558ad3607,PHL-000427-1483,Noel,Castillo,Sarmiento,1967-01-04,FEMALE,WIDOWED,480 Del Pilar Drive,Mabini,Unisan,Quezon,+639952822909,citizen.noel.sarmiento.427@mail.ph,true
+5f2d8a54-2ff6-40ee-b91c-4ee8331c8cd0,PHL-000428-3969,Eduardo,Cruz,Ocampo,1986-11-13,MALE,SINGLE,809 Malvar Street,Pag-asa,Unisan,Quezon,+639351590924,citizen.eduardo.ocampo.428@mail.ph,true
+fc03b1a1-6770-451c-8b88-afef0074aca8,PHL-000429-4712,Alden,De Castro,Corpuz,1963-12-05,FEMALE,WIDOWED,697 Mabini Avenue,Mabini,Unisan,Quezon,+639951436873,citizen.alden.corpuz.429@mail.ph,true
+e2de4b7a-a693-41ef-ba5d-301d24212ea5,PHL-000430-7111,Ramon,Magtibay,Villanueva,2005-11-23,MALE,SEPARATED,247 San Pedro Street,Silangan,Unisan,Quezon,+639189759157,citizen.ramon.villanueva.430@mail.ph,false
+43c2001b-ada7-4d4d-a2da-c8a6bfaec6f4,PHL-000431-8477,Corazon,Castillo,Salazar,1996-10-10,FEMALE,SEPARATED,107 Mabini Avenue,Mabini,Unisan,Quezon,+639207188272,citizen.corazon.salazar.431@mail.ph,true
+462528c9-becc-4bda-8eb5-498df68f14fe,PHL-000432-7229,Maria,Manalo,Magtibay,1971-07-05,MALE,SINGLE,524 Burgos Street,Kalilayan,Unisan,Quezon,+639205082976,citizen.maria.magtibay.432@mail.ph,true
+70820dff-81e6-4af3-9d0e-08fd693e19f1,PHL-000433-7938,Renato,Lopez,Padilla,1989-10-01,FEMALE,MARRIED,814 Del Pilar Drive,Poblacion,Unisan,Quezon,+639474909690,citizen.renato.padilla.433@mail.ph,true
+8e9fa42d-26b6-47e4-983e-217935efce9a,PHL-000434-4660,Corazon,Torres,Corpuz,1998-07-10,MALE,MARRIED,378 Aquino Extension,Muliguin,Unisan,Quezon,+639351005811,citizen.corazon.corpuz.434@mail.ph,true
+11ed974b-3686-406c-ad06-e0e297a5014f,PHL-000435-2882,Aileen,Ocampo,Tolentino,1995-04-02,FEMALE,SINGLE,941 Bonifacio Boulevard,San Roque,Unisan,Quezon,+639778794702,citizen.aileen.tolentino.435@mail.ph,true
+cb81dbb9-f228-4bfb-a7c3-38eea741eec3,PHL-000436-7839,Carlos,Ramos,Ramos,1964-04-23,MALE,WIDOWED,474 Quezon Highway,Tagumpay,Unisan,Quezon,+639951958140,citizen.carlos.ramos.436@mail.ph,true
+c3414161-53d4-4434-b29a-d58388ef2aa5,PHL-000437-4160,Rosanna,Sarmiento,Fernandez,1973-05-05,FEMALE,SINGLE,704 Del Pilar Drive,Malabanban,Unisan,Quezon,+639273776731,citizen.rosanna.fernandez.437@mail.ph,true
+6767f444-1568-46c1-a551-7b0f2d6d7fbc,PHL-000438-5449,Corazon,Reyes,Manalo,1969-05-21,MALE,SEPARATED,281 Bonifacio Boulevard,Silangan,Unisan,Quezon,+639201178121,citizen.corazon.manalo.438@mail.ph,true
+07d529a3-daa7-4ae0-9b6a-ba09a3fd1120,PHL-000439-9710,Renato,Ramos,Padilla,1968-02-09,FEMALE,SEPARATED,335 Agoncillo Way,Santo Niño,Unisan,Quezon,+639564118690,citizen.renato.padilla.439@mail.ph,true
+686e3a33-8f63-47c7-82fd-eceef9a111b6,PHL-000440-2329,Aileen,Bautista,Aquino,1974-07-19,MALE,SINGLE,745 Malvar Street,Alupay,Unisan,Quezon,+639773313719,citizen.aileen.aquino.440@mail.ph,false
+70bab02b-38bb-4e23-8489-419c0f75a2d5,PHL-000441-4359,Jasmine,Manalo,Villanueva,2001-12-20,FEMALE,MARRIED,600 Magsaysay Road,Ilayang Yuni,Unisan,Quezon,+639272481194,citizen.jasmine.villanueva.441@mail.ph,true
+91f4038f-612a-41d6-aabf-1ffe809e4a0a,PHL-000442-6780,Leandro,Vergara,De Castro,1991-12-10,MALE,SEPARATED,307 Aquino Extension,Kalilayan,Unisan,Quezon,+639474056450,citizen.leandro.de.castro.442@mail.ph,true
+92c8c41a-646f-4771-ae92-82243e1c518d,PHL-000443-8057,Antonio,Bautista,Gonzales,1967-09-16,FEMALE,WIDOWED,569 Burgos Street,Ibabang Yuni,Unisan,Quezon,+639182736619,citizen.antonio.gonzales.443@mail.ph,true
+dd7ca56b-a615-4ed8-9062-499614661b49,PHL-000444-7837,Fernando,Villanueva,Villanueva,1966-12-13,MALE,WIDOWED,388 Luna Street,Santo Niño,Unisan,Quezon,+639278381385,citizen.fernando.villanueva.444@mail.ph,true
+67b356c3-dd67-4ff8-b6e5-19dbef1a3ecc,PHL-000445-8414,Liza,Vergara,Salazar,1989-09-12,FEMALE,MARRIED,59 Luna Street,Bigaan,Unisan,Quezon,+639208863760,citizen.liza.salazar.445@mail.ph,true
+244e43dd-24c0-4b06-815b-74886211ee78,PHL-000446-6535,Renato,Alcantara,Mercado,1985-12-17,MALE,WIDOWED,88 Aquino Extension,Bigaan,Unisan,Quezon,+639772337785,citizen.renato.mercado.446@mail.ph,true
+11914c8e-a34b-4c80-99b4-806506271638,PHL-000447-6732,Teresa,Padilla,Padilla,1973-02-07,FEMALE,MARRIED,379 San Pedro Street,Balanacan,Unisan,Quezon,+639471861375,citizen.teresa.padilla.447@mail.ph,true
+666b3910-f48f-40e7-9138-a075489da446,PHL-000448-3057,Carlos,Fernandez,Flores,1985-03-11,MALE,WIDOWED,15 Del Pilar Drive,Balanacan,Unisan,Quezon,+639224654699,citizen.carlos.flores.448@mail.ph,true
+56e0d233-32e4-4cae-9e31-d1c574148ab1,PHL-000449-1501,Rowena,Magtibay,Aquino,1964-04-19,FEMALE,SINGLE,197 Malvar Street,Santa Maria,Unisan,Quezon,+639775388422,citizen.rowena.aquino.449@mail.ph,true
+7d2f57ae-ba4f-46f0-892c-40d14560b161,PHL-000450-1099,Corazon,Castillo,Fernandez,1971-08-11,MALE,SEPARATED,404 Bonifacio Boulevard,Tagumpay,Unisan,Quezon,+639567408015,citizen.corazon.fernandez.450@mail.ph,false
+352ffa9e-9fbd-4686-951f-8a6442b412a3,PHL-000451-4694,Janice,Manalo,Tolentino,1962-11-01,FEMALE,SEPARATED,557 Rizal Street,Malabanban,Unisan,Quezon,+639178058041,citizen.janice.tolentino.451@mail.ph,true
+1a4923bc-ba46-4cd6-9757-306723a0fbfa,PHL-000452-4072,Jose,Flores,Fernandez,1985-10-04,MALE,WIDOWED,426 Del Pilar Drive,Mabini,Unisan,Quezon,+639205278283,citizen.jose.fernandez.452@mail.ph,true
+b1678f23-0245-4834-979f-2a5d5e3d4a21,PHL-000453-9200,Alden,Villanueva,Tolentino,1975-04-23,FEMALE,SEPARATED,257 Burgos Street,Pag-asa,Unisan,Quezon,+639186279320,citizen.alden.tolentino.453@mail.ph,true
+ba9ca7cf-b9f8-4189-a17e-286e4ae755cd,PHL-000454-5725,Grace,Lopez,Vergara,1967-02-28,MALE,SEPARATED,235 Malvar Street,Alupay,Unisan,Quezon,+639353266127,citizen.grace.vergara.454@mail.ph,true
+36ff0770-ebd1-43e2-823d-28077576648c,PHL-000455-1857,Noel,Villaruel,Villalon,1995-10-05,FEMALE,WIDOWED,550 Mabini Avenue,Balanacan,Unisan,Quezon,+639179702048,citizen.noel.villalon.455@mail.ph,true
+21c87b84-1d42-416f-bc6e-c5f289604baa,PHL-000456-7080,Lourdes,Villanueva,Cruz,1995-08-17,MALE,SEPARATED,927 Burgos Street,Kalilayan,Unisan,Quezon,+639473569094,citizen.lourdes.cruz.456@mail.ph,true
+d855891d-6e02-4de1-977b-55cd3c1cd866,PHL-000457-3663,Juan,De Castro,Salazar,1974-08-03,FEMALE,WIDOWED,559 Magsaysay Road,Santa Maria,Unisan,Quezon,+639206199690,citizen.juan.salazar.457@mail.ph,true
+4d171a2b-332f-4a3f-9456-15bd40280483,PHL-000458-2953,Corazon,Fernandez,De Castro,1976-06-16,MALE,WIDOWED,729 Del Pilar Drive,Ibabang Yuni,Unisan,Quezon,+639226772881,citizen.corazon.de.castro.458@mail.ph,true
+86b1f3d1-013c-414b-8130-a8f3a1996549,PHL-000459-8509,Lourdes,Manalo,Rivera,1971-09-15,FEMALE,WIDOWED,500 Mabini Avenue,Ibabang Yuni,Unisan,Quezon,+639956962964,citizen.lourdes.rivera.459@mail.ph,true
+54d992f1-12d8-45f0-99af-9503cda69a22,PHL-000460-2158,Rowena,Flores,Manalo,1973-11-12,MALE,WIDOWED,806 Luna Street,Kalilayan,Unisan,Quezon,+639279169559,citizen.rowena.manalo.460@mail.ph,false
+9b0c7134-d8f7-485a-bafb-e5354d7e8d11,PHL-000461-9649,Imelda,Domingo,Morales,2000-06-18,FEMALE,WIDOWED,806 Rizal Street,Muliguin,Unisan,Quezon,+639223884469,citizen.imelda.morales.461@mail.ph,true
+bd30b94e-2d92-403d-805c-90b5bdbf6578,PHL-000462-2137,Manuel,Alcantara,Rivera,1984-09-23,MALE,SINGLE,904 Bonifacio Boulevard,Kalilayan,Unisan,Quezon,+639357601110,citizen.manuel.rivera.462@mail.ph,true
+22521a94-394d-402f-8d50-616770b6f91d,PHL-000463-2426,Angel,Gonzales,Castillo,1980-02-03,FEMALE,MARRIED,900 Magsaysay Road,Poblacion,Unisan,Quezon,+639779872571,citizen.angel.castillo.463@mail.ph,true
+8eb21e0f-3b56-451d-8639-3efc3fbc96f5,PHL-000464-6438,Lourdes,Domingo,Rivera,1960-01-19,MALE,WIDOWED,416 Rizal Street,Poblacion,Unisan,Quezon,+639279300863,citizen.lourdes.rivera.464@mail.ph,true
+547ccc9c-66f5-4ae3-b100-38c240d13df7,PHL-000465-1662,Imelda,Magtibay,Santos,1967-05-26,FEMALE,WIDOWED,358 Bonifacio Boulevard,Alupay,Unisan,Quezon,+639174571730,citizen.imelda.santos.465@mail.ph,true
+290f0e42-49b0-4b79-b1aa-de3cce83d472,PHL-000466-1100,Ramon,Sarmiento,Morales,1960-02-19,MALE,SEPARATED,606 Burgos Street,Punta,Unisan,Quezon,+639279899311,citizen.ramon.morales.466@mail.ph,true
+a0710dc9-eac5-4fb9-bc4a-6c40bf456158,PHL-000467-8141,Gerardo,Del Rosario,Corpuz,1972-11-11,FEMALE,MARRIED,802 Magsaysay Road,Bigaan,Unisan,Quezon,+639224271903,citizen.gerardo.corpuz.467@mail.ph,true
+688ec94a-6aa0-4c35-b032-9d59cec9859e,PHL-000468-7650,Ana,De Castro,Bautista,1981-05-02,MALE,WIDOWED,963 Malvar Street,Malabanban,Unisan,Quezon,+639772516980,citizen.ana.bautista.468@mail.ph,true
+3c8791b7-26c7-4759-8bf5-17c77f039c8f,PHL-000469-6304,Fernando,Ocampo,Padilla,1966-08-05,FEMALE,SEPARATED,950 Del Pilar Drive,Malabanban,Unisan,Quezon,+639569133912,citizen.fernando.padilla.469@mail.ph,true
+37b677e9-b8de-4a9f-80f3-e70f52055c2b,PHL-000470-2570,Corazon,Tolentino,Lopez,1980-03-23,MALE,WIDOWED,901 Magsaysay Road,Ilayang Yuni,Unisan,Quezon,+639569147268,citizen.corazon.lopez.470@mail.ph,false
+e6dbfd12-462d-43d2-a9ec-09697838a556,PHL-000471-5446,Carmela,Cruz,Flores,1993-05-22,FEMALE,SEPARATED,233 Mabini Avenue,Malabanban,Unisan,Quezon,+639955793416,citizen.carmela.flores.471@mail.ph,true
+8433d7ea-d729-4d18-ac81-abe8f253085b,PHL-000472-9820,Corazon,Morales,Bautista,1980-02-12,MALE,WIDOWED,508 Aquino Extension,Ilayang Yuni,Unisan,Quezon,+639205175701,citizen.corazon.bautista.472@mail.ph,true
+1b39a335-17c9-4b38-9aaa-abfb7d8e82d0,PHL-000473-4855,Danilo,Villalon,Flores,1976-09-10,FEMALE,SEPARATED,151 Agoncillo Way,Silangan,Unisan,Quezon,+639184054146,citizen.danilo.flores.473@mail.ph,true
+ba4feacf-3fa0-48f2-b88a-38fc9199d8b0,PHL-000474-4255,Imelda,Castillo,Mendoza,1961-02-21,MALE,MARRIED,630 Quezon Highway,Pag-asa,Unisan,Quezon,+639474522086,citizen.imelda.mendoza.474@mail.ph,true
+969b9020-fda6-4e2b-90c4-109e96d78a98,PHL-000475-7844,Janice,Castillo,Gonzales,1965-09-13,FEMALE,SINGLE,990 Quezon Highway,Pag-asa,Unisan,Quezon,+639564980834,citizen.janice.gonzales.475@mail.ph,true
+f68814d4-6c6d-4449-9fc9-73be52a3f8c3,PHL-000476-3950,Noel,Salazar,Ramos,1980-05-13,MALE,WIDOWED,814 Aquino Extension,Punta,Unisan,Quezon,+639202702081,citizen.noel.ramos.476@mail.ph,true
+22192761-8abf-4727-ab06-fbf7e97343d1,PHL-000477-8983,Marites,Alcantara,Castillo,1987-12-27,FEMALE,WIDOWED,807 Bonifacio Boulevard,Alupay,Unisan,Quezon,+639471615657,citizen.marites.castillo.477@mail.ph,true
+3becd52b-d15c-47e5-9190-f76a016efb67,PHL-000478-2534,Gabriel,Domingo,Ocampo,1983-08-19,MALE,SEPARATED,337 Quezon Highway,Poblacion,Unisan,Quezon,+639205807364,citizen.gabriel.ocampo.478@mail.ph,true
+52f612a1-bcbc-4c87-8c2a-16ba0149e947,PHL-000479-9636,Manuel,Vergara,Navarro,1980-03-04,FEMALE,MARRIED,123 Luna Street,Poblacion,Unisan,Quezon,+639777677497,citizen.manuel.navarro.479@mail.ph,true
+d8f713cc-6936-4683-b3c6-53283a829b96,PHL-000480-7570,Fernando,Morales,Torres,1971-04-24,MALE,WIDOWED,605 Luna Street,San Roque,Unisan,Quezon,+639174793836,citizen.fernando.torres.480@mail.ph,false
+fff6744f-0e9c-4fe1-a35e-2cda0172e008,PHL-000481-9906,Rafael,Sarmiento,Manalo,1994-04-18,FEMALE,WIDOWED,925 Mabini Avenue,Muliguin,Unisan,Quezon,+639954619167,citizen.rafael.manalo.481@mail.ph,true
+07206074-d53c-4d63-aca3-fd798c2d573a,PHL-000482-9204,Teresa,Gonzales,Garcia,1965-05-12,MALE,MARRIED,184 Magsaysay Road,Kalilayan,Unisan,Quezon,+639228085659,citizen.teresa.garcia.482@mail.ph,true
+1f32aa72-e629-4fc3-a138-1d1b721aa5ed,PHL-000483-1868,Rodrigo,Reyes,Mercado,1994-11-10,FEMALE,WIDOWED,246 Bonifacio Boulevard,Tubigan,Unisan,Quezon,+639188103505,citizen.rodrigo.mercado.483@mail.ph,true
+177ed1ad-eac8-431a-8195-7832646ca9b5,PHL-000484-6681,Fernando,Vergara,Vergara,2000-12-16,MALE,WIDOWED,380 Burgos Street,Santa Maria,Unisan,Quezon,+639563528022,citizen.fernando.vergara.484@mail.ph,true
+105f2635-9747-457e-b52d-186ee55800f0,PHL-000485-2658,Grace,Mendoza,Alcantara,1963-08-07,FEMALE,MARRIED,543 Bonifacio Boulevard,Ibabang Yuni,Unisan,Quezon,+639206798386,citizen.grace.alcantara.485@mail.ph,true
+ff4fe5a7-22bb-493d-81e5-7ab4a26f9dd5,PHL-000486-3427,Francisco,Castillo,Ramos,1979-12-26,MALE,WIDOWED,184 Burgos Street,Ibabang Yuni,Unisan,Quezon,+639171662907,citizen.francisco.ramos.486@mail.ph,true
+f4da46f2-e7dc-40a4-a148-e62fc4e61e6f,PHL-000487-7706,Janice,Ocampo,Tolentino,1974-05-23,FEMALE,MARRIED,640 Magsaysay Road,Poblacion,Unisan,Quezon,+639955514115,citizen.janice.tolentino.487@mail.ph,true
+6b9c5c16-94f6-4877-94d9-3c7c3b393f31,PHL-000488-9924,Rowena,Villaruel,Morales,1984-01-04,MALE,SINGLE,79 Malvar Street,Kalilayan,Unisan,Quezon,+639188466481,citizen.rowena.morales.488@mail.ph,true
+b2a06a01-3bf2-44d9-9f26-1082f163e6bd,PHL-000489-8458,Francisco,Manalo,Lopez,1966-10-23,FEMALE,WIDOWED,341 Burgos Street,Ibabang Yuni,Unisan,Quezon,+639774043169,citizen.francisco.lopez.489@mail.ph,true
+499b1120-a046-4ba5-bfe5-797974e98ea7,PHL-000490-9939,Lourdes,Del Rosario,Mendoza,1999-04-04,MALE,MARRIED,281 Agoncillo Way,Punta,Unisan,Quezon,+639565662971,citizen.lourdes.mendoza.490@mail.ph,false
+48738db4-b05f-4159-8df2-99a5fe4e682a,PHL-000491-5132,Janice,Del Rosario,Navarro,2003-11-16,FEMALE,SINGLE,443 Burgos Street,Tubigan,Unisan,Quezon,+639357476148,citizen.janice.navarro.491@mail.ph,true
+bc0e500a-9915-4152-a1ca-18479822d454,PHL-000492-8867,Rowena,Navarro,Reyes,1988-02-02,MALE,SEPARATED,78 Malvar Street,Kalilayan,Unisan,Quezon,+639183079965,citizen.rowena.reyes.492@mail.ph,true
+6d627cd7-099e-4717-9b94-54af1f18a93c,PHL-000493-9050,Marites,Vergara,Alcantara,1971-08-28,FEMALE,SINGLE,908 Burgos Street,Pag-asa,Unisan,Quezon,+639223906500,citizen.marites.alcantara.493@mail.ph,true
+ca0846c1-a2f7-4db7-a18f-393ca16d808d,PHL-000494-4205,Michelle,Reyes,Gonzales,2000-10-02,MALE,SEPARATED,102 Mabini Avenue,Muliguin,Unisan,Quezon,+639477273325,citizen.michelle.gonzales.494@mail.ph,true
+518f1a2c-2628-4cde-875c-5b928ee3b5ee,PHL-000495-1057,Kathryn,Villalon,Reyes,1990-06-25,FEMALE,WIDOWED,454 Luna Street,Pag-asa,Unisan,Quezon,+639956757871,citizen.kathryn.reyes.495@mail.ph,true
+d0ad4ed8-17ce-40ef-b3dd-b3e468627f40,PHL-000496-4734,Jose,Navarro,De Castro,2004-11-02,MALE,SEPARATED,516 Del Pilar Drive,Balanacan,Unisan,Quezon,+639568630710,citizen.jose.de.castro.496@mail.ph,true
+f9ef6368-c0af-4ccf-af85-116320e3d34f,PHL-000497-4179,Noel,Ocampo,Alcantara,1975-09-28,FEMALE,SINGLE,428 Magsaysay Road,Ibabang Yuni,Unisan,Quezon,+639359396700,citizen.noel.alcantara.497@mail.ph,true
+35ad48d4-2a37-44f1-b16e-a6dcea1a378f,PHL-000498-7651,Gabriel,Flores,Bautista,1998-09-12,MALE,WIDOWED,122 Quezon Highway,Punta,Unisan,Quezon,+639356855784,citizen.gabriel.bautista.498@mail.ph,true
+8837f59a-1d21-4fed-a32a-465c7cded147,PHL-000499-2005,Renato,Lopez,De Castro,1962-07-05,FEMALE,SEPARATED,914 Luna Street,Balanacan,Unisan,Quezon,+639226257724,citizen.renato.de.castro.499@mail.ph,true
+595359e2-3de4-47a7-970a-e4c58e0c5ac1,PHL-000500-9458,Bea,Vergara,Magtibay,1985-08-27,MALE,MARRIED,795 Burgos Street,Silangan,Unisan,Quezon,+639951782604,citizen.bea.magtibay.500@mail.ph,false
+a8879ead-8680-4916-b3c2-4a198cc3362c,PHL-000501-9984,Rosanna,De Castro,Bautista,1962-07-18,FEMALE,SEPARATED,968 Magsaysay Road,Alupay,Unisan,Quezon,+639954521254,citizen.rosanna.bautista.501@mail.ph,true
+8e88a126-3c72-4369-b87b-679491b252f8,PHL-000502-3219,Corazon,Mercado,Tolentino,1981-03-08,MALE,MARRIED,476 Malvar Street,Santa Maria,Unisan,Quezon,+639958543823,citizen.corazon.tolentino.502@mail.ph,true
+98055c00-c733-4c77-8bc6-5560d7e7e2a4,PHL-000503-2272,Rowena,Navarro,Torres,2004-06-15,FEMALE,SEPARATED,465 Quezon Highway,Santo Niño,Unisan,Quezon,+639355390767,citizen.rowena.torres.503@mail.ph,true
+e1e2ed40-9784-49a9-9fe6-59efd0084d36,PHL-000504-4948,Alden,Navarro,Manalo,1961-10-06,MALE,WIDOWED,854 Aquino Extension,Kalilayan,Unisan,Quezon,+639478917650,citizen.alden.manalo.504@mail.ph,true
+e956a8ea-5571-4063-8704-3fb21f052551,PHL-000505-3804,Jose,Villanueva,Navarro,1963-12-13,FEMALE,MARRIED,966 Malvar Street,Balanacan,Unisan,Quezon,+639351361808,citizen.jose.navarro.505@mail.ph,true
+e62623e2-bab1-4847-933b-e7341b501f6f,PHL-000506-8387,Ana,Bautista,Navarro,1974-07-22,MALE,SINGLE,81 Quezon Highway,Punta,Unisan,Quezon,+639564811908,citizen.ana.navarro.506@mail.ph,true
+210c8679-1e27-4b9c-9588-da4642157550,PHL-000507-5151,Angel,Gonzales,Castillo,1985-02-13,FEMALE,SEPARATED,198 Mabini Avenue,Alupay,Unisan,Quezon,+639275283119,citizen.angel.castillo.507@mail.ph,true
+cbe219b2-1667-4279-a6ae-5b0c168631f7,PHL-000508-4387,Francisco,De Castro,Rivera,2000-08-19,MALE,SEPARATED,33 Mabini Avenue,Tubigan,Unisan,Quezon,+639221905093,citizen.francisco.rivera.508@mail.ph,true
+aff47409-f0ff-47da-9186-f44a3c397420,PHL-000509-6595,Aileen,Vergara,Villalon,1972-10-10,FEMALE,SINGLE,861 Agoncillo Way,Santa Maria,Unisan,Quezon,+639201339319,citizen.aileen.villalon.509@mail.ph,true
+baf14011-15e0-4654-b7f8-76a399aa2d15,PHL-000510-3609,Eduardo,Villalon,Reyes,1973-11-22,MALE,WIDOWED,556 Mabini Avenue,Balanacan,Unisan,Quezon,+639779288859,citizen.eduardo.reyes.510@mail.ph,false
+5c5b4cce-a771-439c-ba8b-516fd641d95c,PHL-000511-1383,Antonio,Ocampo,Salazar,1997-01-05,FEMALE,WIDOWED,843 Magsaysay Road,Mabini,Unisan,Quezon,+639224569662,citizen.antonio.salazar.511@mail.ph,true
+209ebcc0-675c-4063-9b50-dfaed9218226,PHL-000512-8841,Grace,Rivera,Del Rosario,1983-06-25,MALE,SINGLE,995 Bonifacio Boulevard,Muliguin,Unisan,Quezon,+639274282754,citizen.grace.del.rosario.512@mail.ph,true
+e63851bd-bc81-4188-b4b3-6707a9a7be30,PHL-000513-1802,Eduardo,Corpuz,Gonzales,1969-09-21,FEMALE,SEPARATED,121 San Pedro Street,Ilayang Yuni,Unisan,Quezon,+639273679776,citizen.eduardo.gonzales.513@mail.ph,true
+0ad6f345-e5ef-49e5-a358-21c9f115a5c2,PHL-000514-7830,Manuel,Domingo,Corpuz,1991-11-02,MALE,SINGLE,878 Luna Street,Alupay,Unisan,Quezon,+639208092581,citizen.manuel.corpuz.514@mail.ph,true
+496f8b29-0b2a-46b0-bf80-59bc48f574ca,PHL-000515-8992,Eduardo,Rivera,Gonzales,1969-05-21,FEMALE,WIDOWED,60 Bonifacio Boulevard,Malabanban,Unisan,Quezon,+639187797308,citizen.eduardo.gonzales.515@mail.ph,true
+6f5ee499-a8b9-4aa7-84ca-baca14a1f395,PHL-000516-9695,Grace,Magtibay,Cruz,1987-07-13,MALE,WIDOWED,141 Magsaysay Road,Mabini,Unisan,Quezon,+639229266126,citizen.grace.cruz.516@mail.ph,true
+5bd5f7d6-6b74-4b3a-a38e-ea72c62f86d3,PHL-000517-1894,Enrique,Villaruel,Corpuz,1972-10-18,FEMALE,SEPARATED,617 Burgos Street,Alupay,Unisan,Quezon,+639226604923,citizen.enrique.corpuz.517@mail.ph,true
+49f56c8d-fe96-45d1-873e-e1829ba94457,PHL-000518-5795,Carlos,Corpuz,Santos,1971-12-05,MALE,SINGLE,225 Burgos Street,Punta,Unisan,Quezon,+639777173259,citizen.carlos.santos.518@mail.ph,true
+4e9e0d26-3313-465a-acc1-1708a653b98e,PHL-000519-8698,Manuel,Gonzales,Lopez,1970-10-21,FEMALE,MARRIED,635 Rizal Street,Ibabang Yuni,Unisan,Quezon,+639208322146,citizen.manuel.lopez.519@mail.ph,true
+d33d7693-5794-4a53-bee2-0188fa256aba,PHL-000520-3722,Maria,Ocampo,Aquino,1970-01-23,MALE,SINGLE,155 Burgos Street,Poblacion,Unisan,Quezon,+639565884410,citizen.maria.aquino.520@mail.ph,false
+cc0b1cca-48ed-4838-9873-0ea4ab48c678,PHL-000521-9830,Jasmine,Navarro,Torres,1993-05-11,FEMALE,MARRIED,672 Malvar Street,Punta,Unisan,Quezon,+639279360304,citizen.jasmine.torres.521@mail.ph,true
+be1b771c-4439-434b-98db-b3cb376ac61d,PHL-000522-5841,Maria,Bautista,Ocampo,1996-06-17,MALE,MARRIED,490 Rizal Street,Kalilayan,Unisan,Quezon,+639562139369,citizen.maria.ocampo.522@mail.ph,true
+52651848-552a-4093-b58b-ff5278758331,PHL-000523-2898,Rafael,Garcia,Bautista,1986-03-12,FEMALE,SINGLE,121 Luna Street,Bigaan,Unisan,Quezon,+639188480550,citizen.rafael.bautista.523@mail.ph,true
+20d273e9-5b30-413c-b4da-bb85db07723c,PHL-000524-4806,Kathryn,Magtibay,Villanueva,1980-07-11,MALE,SINGLE,204 Luna Street,Santo Niño,Unisan,Quezon,+639951009496,citizen.kathryn.villanueva.524@mail.ph,true
+c8d3d532-48bd-4949-b95b-e1f3dcb5f7c0,PHL-000525-9044,Noel,Villanueva,Torres,1972-12-19,FEMALE,WIDOWED,696 Agoncillo Way,Poblacion,Unisan,Quezon,+639176316956,citizen.noel.torres.525@mail.ph,true
+5140440f-1c04-44c8-9b24-3b1c7544b7e2,PHL-000526-2056,Eduardo,Mercado,Alcantara,1987-02-16,MALE,MARRIED,471 San Pedro Street,Ilayang Yuni,Unisan,Quezon,+639952626048,citizen.eduardo.alcantara.526@mail.ph,true
+39aa576a-3e64-464e-960c-496c519919e2,PHL-000527-2336,Carlos,Lopez,Gonzales,1967-02-01,FEMALE,SEPARATED,515 Burgos Street,San Roque,Unisan,Quezon,+639279395305,citizen.carlos.gonzales.527@mail.ph,true
+297600c1-ed82-44e7-a5da-c4cde577a879,PHL-000528-4714,Patricia,Villanueva,Corpuz,2001-01-28,MALE,SEPARATED,349 Luna Street,Santo Niño,Unisan,Quezon,+639358880104,citizen.patricia.corpuz.528@mail.ph,true
+d3e77f09-370d-401e-86f9-d3b7cc982b15,PHL-000529-5208,Noel,Lopez,Rivera,2003-03-05,FEMALE,SEPARATED,279 Quezon Highway,Santa Maria,Unisan,Quezon,+639772223580,citizen.noel.rivera.529@mail.ph,true
+5518e31d-f584-4c5d-ba61-a8f23235deac,PHL-000530-6859,Danilo,Morales,Corpuz,1969-09-19,MALE,SEPARATED,760 Luna Street,Malabanban,Unisan,Quezon,+639561766101,citizen.danilo.corpuz.530@mail.ph,false
+9eed2e66-2ea2-48df-80a7-be0637ce9ee4,PHL-000531-1894,Janice,Aquino,Mendoza,1987-09-10,FEMALE,SEPARATED,727 Magsaysay Road,Kalilayan,Unisan,Quezon,+639206804605,citizen.janice.mendoza.531@mail.ph,true
+9cdcb7e3-ddb5-4210-845a-8715d68ebe01,PHL-000532-6713,Christine,Garcia,Bautista,1973-12-19,MALE,WIDOWED,553 Mabini Avenue,Ilayang Yuni,Unisan,Quezon,+639209703741,citizen.christine.bautista.532@mail.ph,true
+3ddd709d-35df-4bc0-ac4b-f1ee6634c23b,PHL-000533-7646,Corazon,De Castro,Magtibay,1975-02-22,FEMALE,MARRIED,616 San Pedro Street,Mabini,Unisan,Quezon,+639173904091,citizen.corazon.magtibay.533@mail.ph,true
+40abc49a-d176-485f-91a7-0ffae2996e91,PHL-000534-8071,Maria,Corpuz,Rivera,1989-03-23,MALE,SINGLE,784 Bonifacio Boulevard,Kalilayan,Unisan,Quezon,+639774217384,citizen.maria.rivera.534@mail.ph,true
+9cb29f77-6598-4919-83cf-c26166c3c7ad,PHL-000535-3607,Mark,Manalo,Torres,1983-09-23,FEMALE,SEPARATED,259 Bonifacio Boulevard,Santa Maria,Unisan,Quezon,+639187476660,citizen.mark.torres.535@mail.ph,true
+8d2215e1-edc3-442e-a410-5cd0bd0e2d78,PHL-000536-2614,Jose,Bautista,Vergara,2005-08-23,MALE,SINGLE,734 San Pedro Street,Balanacan,Unisan,Quezon,+639567935258,citizen.jose.vergara.536@mail.ph,true
+5011cbc7-dc98-42f5-adba-e8d4b33660df,PHL-000537-6303,Gabriel,Mercado,Villalon,1980-11-15,FEMALE,SEPARATED,328 Aquino Extension,Pag-asa,Unisan,Quezon,+639777627474,citizen.gabriel.villalon.537@mail.ph,true
+dd57fff4-a35d-4eb9-b693-3f5c96952f6b,PHL-000538-8536,Fernando,Vergara,Salazar,2005-05-24,MALE,MARRIED,472 Bonifacio Boulevard,Ibabang Yuni,Unisan,Quezon,+639173245742,citizen.fernando.salazar.538@mail.ph,true
+15b1e9b0-6278-44f5-b148-d7a9ebf3f196,PHL-000539-9987,Patricia,Vergara,Villaruel,1960-01-20,FEMALE,MARRIED,468 Quezon Highway,San Isidro,Unisan,Quezon,+639174777845,citizen.patricia.villaruel.539@mail.ph,true
+93559b82-d653-47d5-8ee6-cfb38416bea2,PHL-000540-8414,Rosanna,Vergara,Castillo,1986-05-20,MALE,WIDOWED,272 Bonifacio Boulevard,Bigaan,Unisan,Quezon,+639959719522,citizen.rosanna.castillo.540@mail.ph,false
+044b7a07-73ae-4b1d-947b-82006d4ad2a7,PHL-000541-4971,Eduardo,Reyes,Morales,1985-10-08,FEMALE,MARRIED,792 San Pedro Street,Santa Maria,Unisan,Quezon,+639563940013,citizen.eduardo.morales.541@mail.ph,true
+b518ce32-552f-43c5-ab1b-c0776eda17c1,PHL-000542-8147,Aileen,Mercado,Del Rosario,1998-12-08,MALE,SINGLE,325 Rizal Street,San Isidro,Unisan,Quezon,+639478809192,citizen.aileen.del.rosario.542@mail.ph,true
+382146d8-eb1f-46a6-95d7-544ec0ddc782,PHL-000543-7929,Fernando,Ramos,Gonzales,1973-12-24,FEMALE,MARRIED,864 Agoncillo Way,Tubigan,Unisan,Quezon,+639223532740,citizen.fernando.gonzales.543@mail.ph,true
+5db3397c-3d59-4f53-b292-5f5916c4d074,PHL-000544-4704,Jose,Villalon,Reyes,1972-03-05,MALE,WIDOWED,244 Mabini Avenue,Tagumpay,Unisan,Quezon,+639356026192,citizen.jose.reyes.544@mail.ph,true
+1056aeff-d9a2-4cee-b1d5-a3231eb15c57,PHL-000545-3777,Juan,Bautista,Corpuz,1971-08-25,FEMALE,SINGLE,795 Luna Street,Punta,Unisan,Quezon,+639277511937,citizen.juan.corpuz.545@mail.ph,true
+252ffb9b-d195-49a3-8a47-35a539429549,PHL-000546-9494,Teresa,Torres,Lopez,1961-07-09,MALE,MARRIED,615 Magsaysay Road,Tubigan,Unisan,Quezon,+639206180263,citizen.teresa.lopez.546@mail.ph,true
+8e01b5e0-f35d-41ca-be16-5902676a8ad5,PHL-000547-6848,Jose,Domingo,Gonzales,2001-11-25,FEMALE,SINGLE,501 Bonifacio Boulevard,Silangan,Unisan,Quezon,+639951479344,citizen.jose.gonzales.547@mail.ph,true
+6d4bca45-177c-4370-baa3-d3245e6fb758,PHL-000548-6210,Dominic,Gonzales,Garcia,1998-12-22,MALE,SEPARATED,470 Rizal Street,Ilayang Yuni,Unisan,Quezon,+639562500299,citizen.dominic.garcia.548@mail.ph,true
+2c3c10ee-c1dd-42fa-8071-2dd7e4951301,PHL-000549-3104,Juan,Torres,Bautista,1996-06-22,FEMALE,MARRIED,287 Magsaysay Road,Pag-asa,Unisan,Quezon,+639952838350,citizen.juan.bautista.549@mail.ph,true
+03f8b117-05e9-4ec6-8064-59c084b5f09a,PHL-000550-1981,Corazon,Navarro,Corpuz,1999-04-01,MALE,WIDOWED,266 Bonifacio Boulevard,San Roque,Unisan,Quezon,+639567851337,citizen.corazon.corpuz.550@mail.ph,false
+f6d81013-8e63-4b30-a185-a7def50b1522,PHL-000551-9109,Carlos,Alcantara,Villalon,1961-07-12,FEMALE,SINGLE,382 Luna Street,Bigaan,Unisan,Quezon,+639223722649,citizen.carlos.villalon.551@mail.ph,true
+0db2015b-4b80-4439-8655-a36a5cd74cb7,PHL-000552-1103,Manuel,De Castro,Torres,1978-10-13,MALE,WIDOWED,730 Bonifacio Boulevard,Mabini,Unisan,Quezon,+639278326188,citizen.manuel.torres.552@mail.ph,true
+398268e9-56dd-4aaa-8de7-647ddcd85e09,PHL-000553-5799,Antonio,Rivera,Domingo,1973-10-13,FEMALE,SEPARATED,317 Mabini Avenue,Punta,Unisan,Quezon,+639776239991,citizen.antonio.domingo.553@mail.ph,true
+178095a4-04b0-4cdc-affb-79d7069e8116,PHL-000554-7891,Ramon,Padilla,Villaruel,1974-06-01,MALE,SINGLE,759 Mabini Avenue,Santa Maria,Unisan,Quezon,+639561651303,citizen.ramon.villaruel.554@mail.ph,true
+2088cc97-42d6-42c5-9721-1b0ea568d9ed,PHL-000555-4346,Lourdes,Ramos,Flores,1990-08-21,FEMALE,MARRIED,444 Luna Street,Kalilayan,Unisan,Quezon,+639222108293,citizen.lourdes.flores.555@mail.ph,true
+aab96b40-83df-40c7-bb44-beda08c13b97,PHL-000556-9032,Maria,Villaruel,Bautista,1982-03-02,MALE,WIDOWED,774 Quezon Highway,Balanacan,Unisan,Quezon,+639206391236,citizen.maria.bautista.556@mail.ph,true
+9ba4f2f9-5cf5-4756-8e2a-77bb0f091ad2,PHL-000557-1585,Rafael,Domingo,Rivera,1988-08-28,FEMALE,WIDOWED,940 Magsaysay Road,Bigaan,Unisan,Quezon,+639359709181,citizen.rafael.rivera.557@mail.ph,true
+1a31a97a-3c9f-46c9-9e30-6f720c326f28,PHL-000558-5804,Rodrigo,Flores,Vergara,1966-09-02,MALE,SEPARATED,470 Agoncillo Way,Balanacan,Unisan,Quezon,+639208220945,citizen.rodrigo.vergara.558@mail.ph,true
+915db22b-c7a8-4f4d-9310-3b003b8d4cf3,PHL-000559-4702,Ana,De Castro,De Castro,1991-02-28,FEMALE,SINGLE,635 Luna Street,San Isidro,Unisan,Quezon,+639561954217,citizen.ana.de.castro.559@mail.ph,true
+edfabf86-04f1-4f1d-b47f-d22fd3f1800a,PHL-000560-4694,Kathryn,Lopez,Santos,1967-01-24,MALE,MARRIED,560 Burgos Street,Mabini,Unisan,Quezon,+639176469679,citizen.kathryn.santos.560@mail.ph,false
+bbe98948-2306-4ebf-9cc5-0c5d4241fd2e,PHL-000561-6188,Juan,Navarro,Bautista,1981-03-19,FEMALE,MARRIED,600 Bonifacio Boulevard,Alupay,Unisan,Quezon,+639178763161,citizen.juan.bautista.561@mail.ph,true
+6fb53c75-7b5c-4408-b1ad-90a17bad95a4,PHL-000562-1483,Imelda,Domingo,Navarro,1976-07-17,MALE,SEPARATED,223 Malvar Street,Bigaan,Unisan,Quezon,+639188262852,citizen.imelda.navarro.562@mail.ph,true
+d2c6015c-037d-4dac-a1db-9fee07fe5657,PHL-000563-4993,Noel,Navarro,Flores,2004-05-20,FEMALE,SINGLE,990 Agoncillo Way,Malabanban,Unisan,Quezon,+639568567267,citizen.noel.flores.563@mail.ph,true
+901ef511-bdc6-4cd6-9036-7da0e9c647c3,PHL-000564-6038,Teresa,Sarmiento,Reyes,1998-02-20,MALE,SINGLE,850 Mabini Avenue,Tubigan,Unisan,Quezon,+639175728201,citizen.teresa.reyes.564@mail.ph,true
+3ba6b67f-a771-492f-aa56-788149f7ae9b,PHL-000565-9690,Carmela,Villaruel,Morales,1967-10-04,FEMALE,SEPARATED,240 Rizal Street,Mabini,Unisan,Quezon,+639276797490,citizen.carmela.morales.565@mail.ph,true
+0d56ae1e-2984-43b9-b96b-d5252f2b0818,PHL-000566-5674,Mark,Manalo,Ramos,1960-10-05,MALE,SINGLE,731 Quezon Highway,Tubigan,Unisan,Quezon,+639772127739,citizen.mark.ramos.566@mail.ph,true
+fcb7838a-ad26-44ce-ad7a-58e1249a81db,PHL-000567-4981,Lourdes,Alcantara,Flores,1992-02-03,FEMALE,MARRIED,322 Bonifacio Boulevard,Kalilayan,Unisan,Quezon,+639473263535,citizen.lourdes.flores.567@mail.ph,true
+954bcc05-af30-4f99-bfca-64c134b70f51,PHL-000568-7158,Carlos,Navarro,Villaruel,1970-01-07,MALE,SEPARATED,709 Rizal Street,Alupay,Unisan,Quezon,+639479148129,citizen.carlos.villaruel.568@mail.ph,true
+a98e442c-1e8c-4c62-9b39-df5d115a4ac0,PHL-000569-7899,Gabriel,Bautista,Manalo,2005-05-04,FEMALE,MARRIED,183 Bonifacio Boulevard,Tagumpay,Unisan,Quezon,+639229392204,citizen.gabriel.manalo.569@mail.ph,true
+f2cff341-2520-4223-95af-a6815bf84479,PHL-000570-6406,Michelle,Santos,Del Rosario,1999-11-14,MALE,MARRIED,84 Burgos Street,Malabanban,Unisan,Quezon,+639772443204,citizen.michelle.del.rosario.570@mail.ph,false
+33558d56-d332-45b7-bd27-326d7d39d6fe,PHL-000571-7314,Enrique,De Castro,Cruz,1965-04-17,FEMALE,WIDOWED,963 Luna Street,Mabini,Unisan,Quezon,+639472468648,citizen.enrique.cruz.571@mail.ph,true
+daf5a934-3fc0-4881-833a-2673c4dc453c,PHL-000572-4148,Ramon,Aquino,Padilla,2005-11-17,MALE,WIDOWED,835 Bonifacio Boulevard,Kalilayan,Unisan,Quezon,+639204361535,citizen.ramon.padilla.572@mail.ph,true
+da4010ec-c150-4d04-a413-d23b436d748f,PHL-000573-2910,Fernando,Tolentino,Torres,1987-05-23,FEMALE,WIDOWED,429 Mabini Avenue,Pag-asa,Unisan,Quezon,+639773202100,citizen.fernando.torres.573@mail.ph,true
+d3f988f4-caa8-4c80-ad70-87819e8006df,PHL-000574-2406,Eduardo,Castillo,Santos,1993-08-16,MALE,SINGLE,550 Mabini Avenue,Balanacan,Unisan,Quezon,+639228551315,citizen.eduardo.santos.574@mail.ph,true
+e31e4d0f-d3de-48e4-9dd6-1e111d8c33f5,PHL-000575-2810,Jose,Bautista,Villalon,2005-09-12,FEMALE,MARRIED,167 Aquino Extension,Tagumpay,Unisan,Quezon,+639353321706,citizen.jose.villalon.575@mail.ph,true
+6b702405-ab09-41ca-80f9-0c3b61fd7398,PHL-000576-8932,Gabriel,Navarro,Ocampo,1995-07-15,MALE,MARRIED,50 Burgos Street,Ilayang Yuni,Unisan,Quezon,+639564155616,citizen.gabriel.ocampo.576@mail.ph,true
+354539d2-31c4-458a-84de-75de5bef1e38,PHL-000577-3619,Christine,Mendoza,Mercado,1984-01-27,FEMALE,SINGLE,575 Rizal Street,Alupay,Unisan,Quezon,+639479744472,citizen.christine.mercado.577@mail.ph,true
+0fdd968f-c5dc-4bae-a169-5909246fd291,PHL-000578-4185,Imelda,Castillo,Del Rosario,1980-11-14,MALE,SEPARATED,999 Del Pilar Drive,Santo Niño,Unisan,Quezon,+639208401780,citizen.imelda.del.rosario.578@mail.ph,true
+76383741-d56b-47df-aa0e-32d6442bd052,PHL-000579-5545,Danilo,Fernandez,Villanueva,1973-01-16,FEMALE,MARRIED,624 Del Pilar Drive,Kalilayan,Unisan,Quezon,+639471462134,citizen.danilo.villanueva.579@mail.ph,true
+1914a3ef-0155-4aff-8422-242de40d6fdc,PHL-000580-7164,Juan,Lopez,Vergara,1993-01-09,MALE,MARRIED,174 Del Pilar Drive,Mabini,Unisan,Quezon,+639174558717,citizen.juan.vergara.580@mail.ph,false
+1d532007-807e-40b5-8d23-44e4b32f213c,PHL-000581-4634,Mark,Flores,Rivera,1968-01-04,FEMALE,SEPARATED,377 San Pedro Street,San Roque,Unisan,Quezon,+639201875653,citizen.mark.rivera.581@mail.ph,true
+f8bf4386-4017-4fb3-9825-0b629d81622c,PHL-000582-3347,Grace,Villalon,Rivera,2001-03-16,MALE,SEPARATED,28 Aquino Extension,Tagumpay,Unisan,Quezon,+639568729496,citizen.grace.rivera.582@mail.ph,true
+5ab82486-41c5-43b9-9515-aa153fffab9c,PHL-000583-7474,Alden,Rivera,Cruz,1966-05-05,FEMALE,MARRIED,434 Luna Street,Alupay,Unisan,Quezon,+639474914838,citizen.alden.cruz.583@mail.ph,true
+1a24963e-d352-4b83-aad4-681ec43a363e,PHL-000584-1639,Angel,Del Rosario,De Castro,1971-11-09,MALE,WIDOWED,497 Bonifacio Boulevard,Pag-asa,Unisan,Quezon,+639357993411,citizen.angel.de.castro.584@mail.ph,true
+798f1c8c-8761-4a4d-af27-31f744693b0d,PHL-000585-4179,Eduardo,Tolentino,Fernandez,1982-04-28,FEMALE,SEPARATED,795 Bonifacio Boulevard,Balanacan,Unisan,Quezon,+639352060371,citizen.eduardo.fernandez.585@mail.ph,true
+54781b02-199f-442b-9409-9108922a4008,PHL-000586-5586,Imelda,Ramos,Gonzales,1979-05-03,MALE,SINGLE,88 Del Pilar Drive,Mabini,Unisan,Quezon,+639478355935,citizen.imelda.gonzales.586@mail.ph,true
+d089b50c-68ed-4062-94e1-0cd01ec8c98a,PHL-000587-3711,Carlos,Aquino,Ocampo,1962-04-03,FEMALE,MARRIED,270 Quezon Highway,Muliguin,Unisan,Quezon,+639959641236,citizen.carlos.ocampo.587@mail.ph,true
+d4c213a1-cabc-43a4-b57c-e9c6826f9bd2,PHL-000588-4056,Francisco,Cruz,Mendoza,1963-10-13,MALE,WIDOWED,642 Agoncillo Way,Santo Niño,Unisan,Quezon,+639177103518,citizen.francisco.mendoza.588@mail.ph,true
+97844665-ce6d-4aad-95af-7129dfe7acc5,PHL-000589-3579,Kathryn,Torres,Ocampo,1992-09-16,FEMALE,SEPARATED,932 Rizal Street,San Roque,Unisan,Quezon,+639206240369,citizen.kathryn.ocampo.589@mail.ph,true
+53db3223-732a-4168-ac2c-f3afdbe82861,PHL-000590-2930,Danilo,Aquino,Bautista,1963-03-16,MALE,SEPARATED,237 Bonifacio Boulevard,Santo Niño,Unisan,Quezon,+639278179857,citizen.danilo.bautista.590@mail.ph,false
+befc41ed-60dc-4b0d-a908-b0c11dfec2ad,PHL-000591-9693,Jasmine,Ramos,Morales,1960-10-20,FEMALE,SINGLE,583 Aquino Extension,San Isidro,Unisan,Quezon,+639955714091,citizen.jasmine.morales.591@mail.ph,true
+f1fc05d0-d649-4680-b252-de1c9701c8eb,PHL-000592-3765,Jasmine,Villaruel,Magtibay,1995-10-22,MALE,WIDOWED,694 San Pedro Street,Muliguin,Unisan,Quezon,+639959683065,citizen.jasmine.magtibay.592@mail.ph,true
+9cbfb4e1-df33-4a21-b0cf-d95d8f940171,PHL-000593-7284,Carmela,Garcia,Torres,1988-05-01,FEMALE,SEPARATED,406 Quezon Highway,Santa Maria,Unisan,Quezon,+639182571445,citizen.carmela.torres.593@mail.ph,true
+c2278456-0ca8-4142-a32c-a608708a8826,PHL-000594-9570,Ana,Cruz,De Castro,1977-06-15,MALE,MARRIED,978 San Pedro Street,Santa Maria,Unisan,Quezon,+639225163940,citizen.ana.de.castro.594@mail.ph,true
+84c56c8d-2aa7-4495-a29c-bb57d431abbb,PHL-000595-5613,Patricia,Castillo,Lopez,1963-03-23,FEMALE,SEPARATED,627 San Pedro Street,Ilayang Yuni,Unisan,Quezon,+639358738277,citizen.patricia.lopez.595@mail.ph,true
+604c9a91-1944-4ec7-bbeb-6fc1fb4b3282,PHL-000596-5771,Vicente,De Castro,Salazar,1993-07-22,MALE,MARRIED,266 Magsaysay Road,Santo Niño,Unisan,Quezon,+639229414292,citizen.vicente.salazar.596@mail.ph,true
+f85aba04-fc1c-44a1-a547-2853b6032b69,PHL-000597-7960,Maria,Vergara,Cruz,1972-11-11,FEMALE,MARRIED,700 Agoncillo Way,Santo Niño,Unisan,Quezon,+639563351628,citizen.maria.cruz.597@mail.ph,true
+3c1c6ee7-ac5c-461c-9393-6702668d2484,PHL-000598-1475,Aileen,Lopez,Gonzales,1980-10-04,MALE,WIDOWED,149 Mabini Avenue,Ibabang Yuni,Unisan,Quezon,+639173684538,citizen.aileen.gonzales.598@mail.ph,true
+9973fcf7-2b05-405f-b7c0-48d93855af60,PHL-000599-6122,Antonio,Mendoza,Ramos,1967-09-26,FEMALE,SEPARATED,201 Mabini Avenue,San Roque,Unisan,Quezon,+639182283668,citizen.antonio.ramos.599@mail.ph,true
+71af1a3e-130f-4eee-b18f-622c82077e17,PHL-000600-1843,Gerardo,Cruz,Corpuz,1990-10-25,MALE,SINGLE,146 Burgos Street,Kalilayan,Unisan,Quezon,+639476317598,citizen.gerardo.corpuz.600@mail.ph,false
+d6aa910b-e501-458d-aea5-ec14b9e9140e,PHL-000601-4432,Antonio,Magtibay,Padilla,1963-05-07,FEMALE,WIDOWED,503 Quezon Highway,Malabanban,Unisan,Quezon,+639771396503,citizen.antonio.padilla.601@mail.ph,true
+423895f9-27c8-47c2-872d-bd4fd7eff824,PHL-000602-3302,Jasmine,De Castro,Reyes,1970-05-09,MALE,SEPARATED,611 Mabini Avenue,Punta,Unisan,Quezon,+639221403610,citizen.jasmine.reyes.602@mail.ph,true
+8114df10-f3ac-401c-96b7-cf1cb905a6c2,PHL-000603-1032,Gabriel,Reyes,Santos,1983-12-18,FEMALE,SINGLE,30 Del Pilar Drive,Ibabang Yuni,Unisan,Quezon,+639779717390,citizen.gabriel.santos.603@mail.ph,true
+8726e3e8-8499-4f7e-9d2e-6bf10206ece5,PHL-000604-7349,Mark,Torres,Villaruel,1971-03-07,MALE,MARRIED,539 Agoncillo Way,Tagumpay,Unisan,Quezon,+639186278219,citizen.mark.villaruel.604@mail.ph,true
+e3e87623-a3c3-413d-b839-ff07412ececc,PHL-000605-9653,Rafael,Cruz,Aquino,2002-07-28,FEMALE,SINGLE,465 Rizal Street,Santo Niño,Unisan,Quezon,+639952116554,citizen.rafael.aquino.605@mail.ph,true
+e0b78256-7502-4652-acfb-872922c79530,PHL-000606-8564,Janice,Manalo,Torres,1981-09-17,MALE,MARRIED,227 Bonifacio Boulevard,Poblacion,Unisan,Quezon,+639479864126,citizen.janice.torres.606@mail.ph,true
+7247d7d0-adbe-45f4-8025-1479b3fe20d4,PHL-000607-6192,Noel,Reyes,Flores,1988-08-18,FEMALE,SINGLE,403 Aquino Extension,Tagumpay,Unisan,Quezon,+639172360424,citizen.noel.flores.607@mail.ph,true
+dde002ef-222f-46ec-93ff-abbbb8318358,PHL-000608-9331,Vicente,Castillo,Santos,1969-11-11,MALE,MARRIED,627 Aquino Extension,Tagumpay,Unisan,Quezon,+639276501001,citizen.vicente.santos.608@mail.ph,true
+8c3aea52-b4ee-4a0f-88bc-34f88968bfda,PHL-000609-6634,Gabriel,Mendoza,Aquino,1973-12-02,FEMALE,WIDOWED,787 Mabini Avenue,San Isidro,Unisan,Quezon,+639353808574,citizen.gabriel.aquino.609@mail.ph,true
+3969db21-287c-4cad-9016-60e609123982,PHL-000610-2439,Mark,Tolentino,Santos,1976-03-08,MALE,SEPARATED,787 Mabini Avenue,Alupay,Unisan,Quezon,+639274872162,citizen.mark.santos.610@mail.ph,false
+3020be51-e5b7-4184-bf3c-965caad0bd75,PHL-000611-7988,Renato,Morales,Magtibay,1973-11-08,FEMALE,WIDOWED,949 San Pedro Street,Alupay,Unisan,Quezon,+639565947965,citizen.renato.magtibay.611@mail.ph,true
+9b27658d-9ddf-4756-bf51-8f95c0a1f185,PHL-000612-6131,Teresa,Rivera,Torres,1978-09-12,MALE,SEPARATED,341 Burgos Street,Pag-asa,Unisan,Quezon,+639957586179,citizen.teresa.torres.612@mail.ph,true
+8066e0b1-6e79-46fc-b06f-9ef52a18c12d,PHL-000613-4904,Francisco,Cruz,Alcantara,1999-06-26,FEMALE,SINGLE,768 Mabini Avenue,Tubigan,Unisan,Quezon,+639472972641,citizen.francisco.alcantara.613@mail.ph,true
+0bd7ed36-68a4-4e6c-9579-a85d1e43714a,PHL-000614-6270,Janice,Fernandez,Villanueva,1999-05-13,MALE,SINGLE,180 Burgos Street,Santa Maria,Unisan,Quezon,+639278231365,citizen.janice.villanueva.614@mail.ph,true
+eac85904-c808-409a-b38e-d5e797048a6d,PHL-000615-9192,Grace,Mendoza,Padilla,1964-08-15,FEMALE,SEPARATED,682 Malvar Street,San Roque,Unisan,Quezon,+639184274446,citizen.grace.padilla.615@mail.ph,true
+1ac7739a-e498-4eed-9f6e-f6a9739a780c,PHL-000616-1987,Corazon,Cruz,Manalo,1972-08-02,MALE,MARRIED,357 Bonifacio Boulevard,Poblacion,Unisan,Quezon,+639561839061,citizen.corazon.manalo.616@mail.ph,true
+b519024a-1c33-4ff1-b898-9a2797f77331,PHL-000617-1753,Carmela,Bautista,Garcia,1970-07-24,FEMALE,MARRIED,72 Agoncillo Way,Ilayang Yuni,Unisan,Quezon,+639272750399,citizen.carmela.garcia.617@mail.ph,true
+5073e321-cdd9-4602-9937-9538b0a153d9,PHL-000618-4912,Michelle,Sarmiento,Bautista,1982-04-05,MALE,MARRIED,242 Luna Street,Balanacan,Unisan,Quezon,+639177337381,citizen.michelle.bautista.618@mail.ph,true
+ebb7eab2-4841-4feb-9c33-530faf1f4021,PHL-000619-8432,Michelle,Tolentino,Castillo,2003-09-18,FEMALE,SINGLE,531 Bonifacio Boulevard,Balanacan,Unisan,Quezon,+639357638829,citizen.michelle.castillo.619@mail.ph,true
+2582e03f-faa3-4fca-b3d0-7a8516ae4105,PHL-000620-9776,Christine,Vergara,Gonzales,1978-06-06,MALE,MARRIED,475 Mabini Avenue,Mabini,Unisan,Quezon,+639224664742,citizen.christine.gonzales.620@mail.ph,false
+f42539bc-3810-4d7d-acfc-b295e53abe09,PHL-000621-4015,Manuel,Rivera,Fernandez,1973-12-03,FEMALE,SINGLE,286 Mabini Avenue,Tubigan,Unisan,Quezon,+639174974108,citizen.manuel.fernandez.621@mail.ph,true
+5bb6bc08-d91f-476f-a4ec-0946ef514a06,PHL-000622-7853,Rodrigo,Del Rosario,Villalon,1983-09-07,MALE,SINGLE,551 Magsaysay Road,Mabini,Unisan,Quezon,+639953013228,citizen.rodrigo.villalon.622@mail.ph,true
+cb495a6b-92df-4f9d-a6c1-eae7ceb7be21,PHL-000623-3183,Mark,Navarro,Garcia,1979-06-20,FEMALE,SEPARATED,517 Magsaysay Road,San Isidro,Unisan,Quezon,+639205165699,citizen.mark.garcia.623@mail.ph,true
+6d281b6d-0f0f-4ba6-822d-adb4a908f732,PHL-000624-9679,Leandro,Gonzales,Mercado,2003-02-10,MALE,SINGLE,657 Rizal Street,Balanacan,Unisan,Quezon,+639176352991,citizen.leandro.mercado.624@mail.ph,true
+3bb4c7f3-9e82-49ce-b0a5-0ffef917cd58,PHL-000625-5898,Marites,De Castro,Manalo,1992-05-07,FEMALE,SINGLE,628 Quezon Highway,Poblacion,Unisan,Quezon,+639357969491,citizen.marites.manalo.625@mail.ph,true
+1e77e443-1fe3-4a68-a961-39eb162d369e,PHL-000626-8033,Gerardo,Sarmiento,Bautista,1977-01-24,MALE,SEPARATED,114 Quezon Highway,Muliguin,Unisan,Quezon,+639277305087,citizen.gerardo.bautista.626@mail.ph,true
+3b409eae-0aa9-4b1f-9699-00a0e13afc28,PHL-000627-7256,Lourdes,Rivera,Fernandez,2004-01-17,FEMALE,WIDOWED,586 Aquino Extension,Mabini,Unisan,Quezon,+639478103541,citizen.lourdes.fernandez.627@mail.ph,true
+6cc45958-269d-41a1-b3f5-6a85d47cd5e4,PHL-000628-4095,Angel,Santos,Navarro,2001-04-06,MALE,MARRIED,830 Burgos Street,Balanacan,Unisan,Quezon,+639771953157,citizen.angel.navarro.628@mail.ph,true
+0828c5b6-9e0f-4020-a1c5-2a6ebdbd8b8e,PHL-000629-7670,Christine,Magtibay,Mendoza,1971-08-24,FEMALE,MARRIED,345 Quezon Highway,Ilayang Yuni,Unisan,Quezon,+639357287540,citizen.christine.mendoza.629@mail.ph,true
+1a9eff3b-4518-4b24-8ceb-6d9278ecc4db,PHL-000630-6220,Jasmine,Morales,De Castro,1988-08-11,MALE,SEPARATED,223 Malvar Street,Alupay,Unisan,Quezon,+639189550918,citizen.jasmine.de.castro.630@mail.ph,false
+6e46ebaf-6802-4316-a0e5-b3ebc43a1c9d,PHL-000631-3454,Vicente,Castillo,Rivera,1992-03-24,FEMALE,SEPARATED,664 Magsaysay Road,Poblacion,Unisan,Quezon,+639564149265,citizen.vicente.rivera.631@mail.ph,true
+be9b3ccd-77a7-47dc-904a-477fcb2220c6,PHL-000632-9427,Liza,Villanueva,Villanueva,1966-01-11,MALE,SINGLE,328 Del Pilar Drive,Tubigan,Unisan,Quezon,+639479748823,citizen.liza.villanueva.632@mail.ph,true
+14bc814a-3786-4125-b5d0-eb6c0c16d491,PHL-000633-1547,Renato,De Castro,Corpuz,1998-09-08,FEMALE,WIDOWED,757 San Pedro Street,Kalilayan,Unisan,Quezon,+639353805900,citizen.renato.corpuz.633@mail.ph,true
+e9290a77-019b-4f47-b579-1b5e9088a8d6,PHL-000634-1222,Vicente,Morales,Flores,1964-06-17,MALE,MARRIED,955 Magsaysay Road,Tubigan,Unisan,Quezon,+639771559754,citizen.vicente.flores.634@mail.ph,true
+f5105de3-a7f4-46c8-a20b-9da1be12c174,PHL-000635-1523,Rosanna,Del Rosario,Navarro,1972-04-07,FEMALE,SEPARATED,997 Rizal Street,Tagumpay,Unisan,Quezon,+639201755099,citizen.rosanna.navarro.635@mail.ph,true
+9259be98-7e48-4bdd-ac5f-d7e1c6180759,PHL-000636-3281,Jasmine,Domingo,Corpuz,2000-05-15,MALE,WIDOWED,921 Agoncillo Way,Balanacan,Unisan,Quezon,+639356198386,citizen.jasmine.corpuz.636@mail.ph,true
+c2d3f722-2ea8-4e66-a69e-df537acdb440,PHL-000637-8734,Patricia,Villalon,Villaruel,1988-02-28,FEMALE,MARRIED,767 Agoncillo Way,Tagumpay,Unisan,Quezon,+639359028328,citizen.patricia.villaruel.637@mail.ph,true
+b25ea480-8da3-4e98-ba8b-77f6ee952e40,PHL-000638-5171,Gerardo,Santos,Lopez,1999-11-02,MALE,WIDOWED,14 Aquino Extension,Tubigan,Unisan,Quezon,+639172467374,citizen.gerardo.lopez.638@mail.ph,true
+1cf6a030-12e4-4f96-a59e-b5e2b6fd6195,PHL-000639-7744,Carmela,Cruz,Aquino,2001-08-17,FEMALE,SINGLE,105 Mabini Avenue,Tagumpay,Unisan,Quezon,+639221445711,citizen.carmela.aquino.639@mail.ph,true
+1aa314e7-c5a3-499d-a2f0-168e4607df6c,PHL-000640-5067,Danilo,Morales,Flores,1963-02-05,MALE,MARRIED,936 Mabini Avenue,Kalilayan,Unisan,Quezon,+639178002185,citizen.danilo.flores.640@mail.ph,false
+84face9c-4713-4bf4-83b2-cf2c89fbcbcd,PHL-000641-1186,Lourdes,Ocampo,Manalo,1972-04-12,FEMALE,SEPARATED,22 Aquino Extension,Ibabang Yuni,Unisan,Quezon,+639479113229,citizen.lourdes.manalo.641@mail.ph,true
+674583fc-9c7d-4983-952b-7ba30bc5127e,PHL-000642-5609,Rowena,Padilla,Fernandez,1962-03-25,MALE,MARRIED,915 Malvar Street,Santa Maria,Unisan,Quezon,+639773249600,citizen.rowena.fernandez.642@mail.ph,true
+b16d380c-65d4-47b3-9ecd-a27537c8c57a,PHL-000643-8504,Angel,Navarro,Salazar,1977-01-21,FEMALE,SEPARATED,140 Luna Street,Bigaan,Unisan,Quezon,+639352468200,citizen.angel.salazar.643@mail.ph,true
+42de4968-885d-4565-a17b-092d5e04a227,PHL-000644-1334,Christine,Lopez,Del Rosario,1980-08-02,MALE,WIDOWED,845 Magsaysay Road,Muliguin,Unisan,Quezon,+639276819554,citizen.christine.del.rosario.644@mail.ph,true
+3e21b312-b633-4986-aef1-21b723b9d998,PHL-000645-4007,Corazon,Del Rosario,Cruz,1966-07-12,FEMALE,WIDOWED,937 Quezon Highway,Muliguin,Unisan,Quezon,+639182009825,citizen.corazon.cruz.645@mail.ph,true
+b8ea8cd5-5878-400c-9794-81b6277fdaf4,PHL-000646-3280,Janice,Rivera,Navarro,2004-03-14,MALE,WIDOWED,417 Bonifacio Boulevard,San Isidro,Unisan,Quezon,+639472263822,citizen.janice.navarro.646@mail.ph,true
+20a1dd72-a9ce-4da7-9787-067110799629,PHL-000647-3336,Rodrigo,Padilla,Torres,1977-11-19,FEMALE,WIDOWED,885 San Pedro Street,Silangan,Unisan,Quezon,+639955168032,citizen.rodrigo.torres.647@mail.ph,true
+3837cde0-7f07-4e5b-bcd4-3e2cf602211c,PHL-000648-1142,Salvador,Castillo,Morales,1995-08-26,MALE,SINGLE,192 Del Pilar Drive,Ilayang Yuni,Unisan,Quezon,+639475524859,citizen.salvador.morales.648@mail.ph,true
+9cb21821-2ef1-4d1a-b5c8-00c0d410e316,PHL-000649-5154,Salvador,Cruz,Mercado,2002-05-23,FEMALE,SEPARATED,987 Malvar Street,Santa Maria,Unisan,Quezon,+639272670298,citizen.salvador.mercado.649@mail.ph,true
+57b2311a-b1d5-405c-9606-a1e4994a3cfc,PHL-000650-3387,Antonio,Santos,Navarro,1969-12-21,MALE,WIDOWED,375 Mabini Avenue,San Isidro,Unisan,Quezon,+639274548996,citizen.antonio.navarro.650@mail.ph,false
+180d172a-138b-4b59-9b7f-424f0315ca7e,PHL-000651-6538,Gerardo,Corpuz,Tolentino,1994-03-17,FEMALE,MARRIED,35 Burgos Street,Ibabang Yuni,Unisan,Quezon,+639279528334,citizen.gerardo.tolentino.651@mail.ph,true
+c6b38781-2bbc-4361-88ab-e1df2344d8f2,PHL-000652-1719,Marites,Villanueva,Gonzales,1982-11-18,MALE,WIDOWED,92 Bonifacio Boulevard,Poblacion,Unisan,Quezon,+639187931805,citizen.marites.gonzales.652@mail.ph,true
+b0ca1c36-7d9f-4f2b-9cec-9dcb00ea85b0,PHL-000653-5022,Eduardo,Rivera,Reyes,2001-07-03,FEMALE,WIDOWED,826 Rizal Street,Muliguin,Unisan,Quezon,+639177401648,citizen.eduardo.reyes.653@mail.ph,true
+ff43b9d4-f08e-4d9e-88fa-9ab41d0c505c,PHL-000654-1390,Ana,Padilla,Castillo,1965-02-02,MALE,MARRIED,733 Bonifacio Boulevard,Ilayang Yuni,Unisan,Quezon,+639275734777,citizen.ana.castillo.654@mail.ph,true
+ca563e4a-201d-491a-966b-5ea33e6dd88c,PHL-000655-7956,Mark,Villanueva,Mercado,1985-08-19,FEMALE,WIDOWED,330 Aquino Extension,Muliguin,Unisan,Quezon,+639279065985,citizen.mark.mercado.655@mail.ph,true
+85b5a799-b26e-4274-ba6c-3226e6ffd1f3,PHL-000656-2963,Manuel,Gonzales,Domingo,1969-10-18,MALE,WIDOWED,741 Aquino Extension,Punta,Unisan,Quezon,+639278775141,citizen.manuel.domingo.656@mail.ph,true
+fd6cb518-5802-4f84-b8aa-e3d1e5dd4da5,PHL-000657-7365,Janice,Ramos,Corpuz,1966-09-20,FEMALE,SINGLE,233 Luna Street,Silangan,Unisan,Quezon,+639475458252,citizen.janice.corpuz.657@mail.ph,true
+e1055403-6bf4-4718-8664-fdd3e394609e,PHL-000658-4964,Bea,Manalo,Gonzales,2005-05-03,MALE,SEPARATED,430 Luna Street,Tubigan,Unisan,Quezon,+639203280719,citizen.bea.gonzales.658@mail.ph,true
+85e6352e-383d-43e2-aadf-ab86b4451942,PHL-000659-7824,Fernando,Flores,Lopez,1998-11-26,FEMALE,MARRIED,537 Del Pilar Drive,Malabanban,Unisan,Quezon,+639567267795,citizen.fernando.lopez.659@mail.ph,true
+263f6a3d-63d3-49cb-906e-7389cfdcd1d5,PHL-000660-8599,Bea,Navarro,Morales,1973-05-25,MALE,WIDOWED,198 Magsaysay Road,Ilayang Yuni,Unisan,Quezon,+639277613947,citizen.bea.morales.660@mail.ph,false
+83a90fc0-0377-4c79-84e2-77bd2b57456c,PHL-000661-6080,Rowena,Flores,Mercado,1974-12-19,FEMALE,SINGLE,245 Agoncillo Way,Pag-asa,Unisan,Quezon,+639204922828,citizen.rowena.mercado.661@mail.ph,true
+02ee4454-74d8-4a8d-84d3-d64ced2aa2c8,PHL-000662-7824,Vicente,Villanueva,Cruz,1994-08-27,MALE,MARRIED,763 Burgos Street,Silangan,Unisan,Quezon,+639565865826,citizen.vicente.cruz.662@mail.ph,true
+9782ebc4-ec7a-44d5-938a-7c2cd7ca89da,PHL-000663-3145,Rafael,Lopez,Santos,2005-02-07,FEMALE,SINGLE,811 Burgos Street,Tubigan,Unisan,Quezon,+639475413782,citizen.rafael.santos.663@mail.ph,true
+fbb4f6ae-6a00-4182-af82-237e5529247b,PHL-000664-7354,Bea,Sarmiento,Cruz,1989-03-13,MALE,WIDOWED,167 Mabini Avenue,Poblacion,Unisan,Quezon,+639567605426,citizen.bea.cruz.664@mail.ph,true
+7ccb4d06-fa44-4320-ad32-853ea5dcc20f,PHL-000665-8726,Gerardo,Villaruel,Villaruel,1974-03-20,FEMALE,MARRIED,809 Aquino Extension,Ilayang Yuni,Unisan,Quezon,+639189331078,citizen.gerardo.villaruel.665@mail.ph,true
+8db35887-c11b-4230-9cc2-93a60164b53b,PHL-000666-7440,Ramon,Villaruel,Salazar,1992-10-20,MALE,MARRIED,255 Quezon Highway,Ibabang Yuni,Unisan,Quezon,+639474500152,citizen.ramon.salazar.666@mail.ph,true
+19b5cb67-585d-42f1-bab1-8139a2032cdd,PHL-000667-1678,Eduardo,Sarmiento,Flores,1980-07-24,FEMALE,MARRIED,378 Quezon Highway,Tubigan,Unisan,Quezon,+639956205081,citizen.eduardo.flores.667@mail.ph,true
+cf376f56-ddc8-4f89-b13b-0576f1988637,PHL-000668-4210,Gabriel,Vergara,De Castro,1986-08-18,MALE,WIDOWED,339 San Pedro Street,Santo Niño,Unisan,Quezon,+639272878546,citizen.gabriel.de.castro.668@mail.ph,true
+f2c50e45-b75d-4f6c-b5c7-714a36530d4d,PHL-000669-8218,Eduardo,Navarro,Salazar,1990-04-21,FEMALE,WIDOWED,292 Mabini Avenue,Poblacion,Unisan,Quezon,+639271946615,citizen.eduardo.salazar.669@mail.ph,true
+ba31454f-b517-4ff8-90d4-671ecc50ebfb,PHL-000670-1602,Liza,Morales,Corpuz,1961-01-20,MALE,WIDOWED,424 Burgos Street,Tagumpay,Unisan,Quezon,+639357765789,citizen.liza.corpuz.670@mail.ph,false
+04c343d6-25a0-488a-8910-cbe6f018e634,PHL-000671-8260,Maria,Torres,De Castro,1973-10-09,FEMALE,MARRIED,309 Del Pilar Drive,Tubigan,Unisan,Quezon,+639568506882,citizen.maria.de.castro.671@mail.ph,true
+2b349256-c548-45e4-a548-3753db53be41,PHL-000672-5675,Enrique,Magtibay,Domingo,1991-10-22,MALE,SINGLE,844 Quezon Highway,Pag-asa,Unisan,Quezon,+639175519235,citizen.enrique.domingo.672@mail.ph,true
+ebd3a1e9-b666-4987-bf63-e886701824e2,PHL-000673-9043,Jasmine,Ramos,Tolentino,2004-04-17,FEMALE,MARRIED,619 Bonifacio Boulevard,Malabanban,Unisan,Quezon,+639351939478,citizen.jasmine.tolentino.673@mail.ph,true
+f72ce948-36f3-4360-a0bb-f95facd6169c,PHL-000674-9171,Grace,Corpuz,Alcantara,1980-02-09,MALE,WIDOWED,712 Mabini Avenue,Malabanban,Unisan,Quezon,+639355660841,citizen.grace.alcantara.674@mail.ph,true
+56395e79-cf35-4e43-b60c-9c438ec22938,PHL-000675-2748,Jasmine,Santos,De Castro,1996-05-16,FEMALE,WIDOWED,23 Agoncillo Way,San Isidro,Unisan,Quezon,+639229549223,citizen.jasmine.de.castro.675@mail.ph,true
+488bbb93-ee6d-483e-988b-6a502b9ac971,PHL-000676-3351,Juan,Morales,Bautista,1979-07-07,MALE,WIDOWED,985 Agoncillo Way,Mabini,Unisan,Quezon,+639178825137,citizen.juan.bautista.676@mail.ph,true
+965c2263-d30d-4082-9432-f1d28258fdbd,PHL-000677-7021,Manuel,Mercado,Ramos,1991-10-26,FEMALE,WIDOWED,217 Malvar Street,San Roque,Unisan,Quezon,+639351302625,citizen.manuel.ramos.677@mail.ph,true
+ee19597e-cdb3-4db3-821e-7d57f4e11519,PHL-000678-1035,Antonio,Rivera,Morales,1996-03-03,MALE,MARRIED,798 Mabini Avenue,Santa Maria,Unisan,Quezon,+639229903452,citizen.antonio.morales.678@mail.ph,true
+efacb374-7663-4282-b149-6abc399d3d65,PHL-000679-4514,Jasmine,Del Rosario,Manalo,1977-03-01,FEMALE,SEPARATED,18 Magsaysay Road,Tagumpay,Unisan,Quezon,+639354058885,citizen.jasmine.manalo.679@mail.ph,true
+e1e1119c-79b1-4543-8029-10d5be38eb59,PHL-000680-4147,Aileen,Flores,Padilla,2001-03-01,MALE,MARRIED,208 San Pedro Street,San Roque,Unisan,Quezon,+639567418665,citizen.aileen.padilla.680@mail.ph,false
+286d997e-f8dd-4b28-b287-1932330d0de9,PHL-000681-7162,Aileen,Reyes,Villanueva,2001-07-11,FEMALE,SINGLE,545 San Pedro Street,Ilayang Yuni,Unisan,Quezon,+639958337331,citizen.aileen.villanueva.681@mail.ph,true
+aa9eb53a-9fea-4994-90b7-6cab0e0379f5,PHL-000682-4359,Maria,Magtibay,Corpuz,1970-10-02,MALE,MARRIED,66 Burgos Street,Silangan,Unisan,Quezon,+639176160690,citizen.maria.corpuz.682@mail.ph,true
+8b945333-3154-401e-aa60-c41204e986a3,PHL-000683-4110,Marites,Fernandez,Santos,1998-01-11,FEMALE,MARRIED,727 Burgos Street,Ilayang Yuni,Unisan,Quezon,+639202149058,citizen.marites.santos.683@mail.ph,true
+dea612bc-d504-4c7d-8423-707aaef415e3,PHL-000684-4283,Noel,Flores,Santos,1992-11-04,MALE,WIDOWED,132 Agoncillo Way,Alupay,Unisan,Quezon,+639565929049,citizen.noel.santos.684@mail.ph,true
+4217425b-1be9-41e4-aec3-7b8c23990995,PHL-000685-9425,Lourdes,Bautista,Cruz,1992-03-22,FEMALE,SEPARATED,831 Aquino Extension,Pag-asa,Unisan,Quezon,+639182123058,citizen.lourdes.cruz.685@mail.ph,true
+2b00a2e2-877e-4ca2-8c02-2684f001dfd5,PHL-000686-7640,Mark,Mendoza,Reyes,2004-02-13,MALE,WIDOWED,142 Burgos Street,San Isidro,Unisan,Quezon,+639563847400,citizen.mark.reyes.686@mail.ph,true
+0fcee6df-fe83-4f64-a86b-df38608303cd,PHL-000687-5879,Gerardo,Alcantara,Villaruel,1963-06-08,FEMALE,SINGLE,748 Burgos Street,Tubigan,Unisan,Quezon,+639951711749,citizen.gerardo.villaruel.687@mail.ph,true
+77770be8-4e0c-440b-b3b9-32f6c6355cfb,PHL-000688-9349,Mark,Ramos,Flores,1999-08-06,MALE,MARRIED,374 Aquino Extension,Santo Niño,Unisan,Quezon,+639958643570,citizen.mark.flores.688@mail.ph,true
+90b848dd-86a1-49d1-b4d4-95ed2ddabd2d,PHL-000689-3341,Teresa,Cruz,Reyes,1967-10-22,FEMALE,SINGLE,622 Magsaysay Road,Ibabang Yuni,Unisan,Quezon,+639772706412,citizen.teresa.reyes.689@mail.ph,true
+ca558e9d-e38a-44b9-9a14-85f3e3883998,PHL-000690-1161,Rosanna,De Castro,Tolentino,1969-11-10,MALE,SEPARATED,873 Quezon Highway,Muliguin,Unisan,Quezon,+639279197564,citizen.rosanna.tolentino.690@mail.ph,false
+1076660d-9d17-4e1b-b9fa-5f472eda4a77,PHL-000691-3846,Maria,Flores,Fernandez,1985-02-20,FEMALE,SEPARATED,566 Mabini Avenue,Tubigan,Unisan,Quezon,+639227437149,citizen.maria.fernandez.691@mail.ph,true
+2e522152-79a9-4db8-acff-90d1d2e09de2,PHL-000692-2525,Lourdes,Flores,Santos,1994-12-08,MALE,WIDOWED,562 Malvar Street,Balanacan,Unisan,Quezon,+639359811555,citizen.lourdes.santos.692@mail.ph,true
+13ca4eae-d6d8-4937-91f4-c5193f23179d,PHL-000693-4753,Danilo,Vergara,Vergara,1992-12-19,FEMALE,SINGLE,251 Agoncillo Way,Bigaan,Unisan,Quezon,+639225754878,citizen.danilo.vergara.693@mail.ph,true
+15554bca-409e-4104-888b-6addeca91814,PHL-000694-6364,Gabriel,Garcia,Tolentino,1987-11-21,MALE,SINGLE,112 Agoncillo Way,Silangan,Unisan,Quezon,+639173243210,citizen.gabriel.tolentino.694@mail.ph,true
+2ed26aae-7225-447d-b724-da7f3607334d,PHL-000695-3961,Ana,Villalon,Salazar,1979-04-14,FEMALE,SINGLE,858 Agoncillo Way,Kalilayan,Unisan,Quezon,+639954035079,citizen.ana.salazar.695@mail.ph,true
+3642ca7a-c1c9-4b89-a029-aadd33883e1a,PHL-000696-3877,Grace,Tolentino,Cruz,1984-07-06,MALE,SEPARATED,691 Aquino Extension,Kalilayan,Unisan,Quezon,+639956169953,citizen.grace.cruz.696@mail.ph,true
+f183fc38-9740-4196-b809-9b64697b3262,PHL-000697-3066,Christine,Castillo,Tolentino,1995-02-22,FEMALE,MARRIED,782 San Pedro Street,Mabini,Unisan,Quezon,+639176912680,citizen.christine.tolentino.697@mail.ph,true
+05be9c9b-77a4-4c8d-9f8d-8197b5f489d3,PHL-000698-3894,Vicente,Domingo,Villalon,1999-10-06,MALE,SEPARATED,770 Burgos Street,Muliguin,Unisan,Quezon,+639221558662,citizen.vicente.villalon.698@mail.ph,true
+69d7500b-9190-4cc5-902d-1248ab13a313,PHL-000699-4353,Francisco,Del Rosario,Aquino,1998-04-21,FEMALE,MARRIED,242 Quezon Highway,Pag-asa,Unisan,Quezon,+639179891331,citizen.francisco.aquino.699@mail.ph,true
+946e2564-349e-4633-98b5-2d8f71d92e89,PHL-000700-8170,Christine,Flores,Aquino,1964-02-01,MALE,MARRIED,80 Magsaysay Road,Punta,Unisan,Quezon,+639957535189,citizen.christine.aquino.700@mail.ph,false
+dadad21b-e92f-4540-9ca6-d755fe7160eb,PHL-000701-6820,Aileen,Garcia,Lopez,1969-04-24,FEMALE,MARRIED,287 Burgos Street,Santo Niño,Unisan,Quezon,+639228232916,citizen.aileen.lopez.701@mail.ph,true
+136b3626-ef46-4663-8859-ec6b181ff586,PHL-000702-3496,Carmela,Fernandez,Tolentino,1969-01-25,MALE,MARRIED,762 Bonifacio Boulevard,Muliguin,Unisan,Quezon,+639225332352,citizen.carmela.tolentino.702@mail.ph,true
+bbf7e6ca-7028-49ca-89ca-ab9d732ab63d,PHL-000703-7775,Juan,Fernandez,Vergara,2001-12-22,FEMALE,WIDOWED,458 Bonifacio Boulevard,San Isidro,Unisan,Quezon,+639359686662,citizen.juan.vergara.703@mail.ph,true
+ef78e1ce-85b1-4f74-9ad6-396cebf94bb3,PHL-000704-6010,Carlos,Torres,Villaruel,1993-11-01,MALE,WIDOWED,976 Agoncillo Way,Silangan,Unisan,Quezon,+639227536260,citizen.carlos.villaruel.704@mail.ph,true
+50d15ab5-8f57-47c6-80bf-96ae5d2a98e4,PHL-000705-9963,Jose,Lopez,Lopez,1980-03-26,FEMALE,SEPARATED,413 Luna Street,Poblacion,Unisan,Quezon,+639181539128,citizen.jose.lopez.705@mail.ph,true
+028988c4-9530-455a-9861-246ac32eb5d3,PHL-000706-4297,Mark,Vergara,Cruz,1965-08-16,MALE,SINGLE,676 Luna Street,Silangan,Unisan,Quezon,+639278624940,citizen.mark.cruz.706@mail.ph,true
+b0eb08e4-69eb-45db-a845-70632c5871c3,PHL-000707-8895,Carlos,Del Rosario,Salazar,2003-01-15,FEMALE,MARRIED,268 Agoncillo Way,Malabanban,Unisan,Quezon,+639355795128,citizen.carlos.salazar.707@mail.ph,true
+1441e3d5-855d-4550-82f2-265f36b0e5a7,PHL-000708-9771,Marites,Cruz,Salazar,1965-08-06,MALE,SEPARATED,867 Mabini Avenue,Mabini,Unisan,Quezon,+639186171649,citizen.marites.salazar.708@mail.ph,true
+d7b075c2-ea30-4803-b9c1-e2c9a9941cd1,PHL-000709-1843,Danilo,De Castro,Mendoza,1992-04-14,FEMALE,MARRIED,287 Rizal Street,Alupay,Unisan,Quezon,+639564897465,citizen.danilo.mendoza.709@mail.ph,true
+6b26f37f-b70c-4e71-ba57-9a6302cec01d,PHL-000710-6175,Carmela,Torres,Sarmiento,1969-04-23,MALE,WIDOWED,266 Rizal Street,Alupay,Unisan,Quezon,+639956064703,citizen.carmela.sarmiento.710@mail.ph,false
+8bdaa8ca-358c-4e3d-8f94-2ce470f9e9c4,PHL-000711-7997,Ana,Castillo,Salazar,1970-11-08,FEMALE,WIDOWED,664 Magsaysay Road,Tubigan,Unisan,Quezon,+639225057826,citizen.ana.salazar.711@mail.ph,true
+ad1fb5f6-01af-434f-8818-ec580f93872b,PHL-000712-8393,Mark,Vergara,Domingo,1969-07-03,MALE,SINGLE,629 Agoncillo Way,Alupay,Unisan,Quezon,+639476340617,citizen.mark.domingo.712@mail.ph,true
+5185c118-9b3a-48a8-8bff-98ae675ddb51,PHL-000713-7663,Ana,Fernandez,Vergara,2005-01-04,FEMALE,MARRIED,901 Agoncillo Way,Tagumpay,Unisan,Quezon,+639277884820,citizen.ana.vergara.713@mail.ph,true
+3ecb32a7-2d96-48b0-a096-08d111758ea6,PHL-000714-9905,Aileen,Del Rosario,Lopez,1961-01-20,MALE,MARRIED,480 San Pedro Street,Alupay,Unisan,Quezon,+639772960783,citizen.aileen.lopez.714@mail.ph,true
+f13d3053-7768-4390-89e9-25d64ec9f597,PHL-000715-2916,Eduardo,De Castro,Torres,1998-09-10,FEMALE,SEPARATED,276 San Pedro Street,Mabini,Unisan,Quezon,+639352964370,citizen.eduardo.torres.715@mail.ph,true
+5aa058d8-2078-46df-bb47-56f5d8b72bba,PHL-000716-5612,Rodrigo,Morales,Padilla,1999-03-24,MALE,MARRIED,285 Magsaysay Road,Ibabang Yuni,Unisan,Quezon,+639562663068,citizen.rodrigo.padilla.716@mail.ph,true
+6a623b54-6d3a-43d7-9c6c-82078e003b1c,PHL-000717-9086,Jose,Del Rosario,Sarmiento,1997-12-07,FEMALE,MARRIED,679 Mabini Avenue,Malabanban,Unisan,Quezon,+639779201989,citizen.jose.sarmiento.717@mail.ph,true
+8c3d3932-88bb-4130-ac62-333e97051129,PHL-000718-3858,Alden,Villaruel,Manalo,1986-03-23,MALE,MARRIED,354 Luna Street,Alupay,Unisan,Quezon,+639473066321,citizen.alden.manalo.718@mail.ph,true
+28de7adc-3547-434a-8347-5bcdfb6d72f5,PHL-000719-4814,Marites,Villaruel,Reyes,1999-06-04,FEMALE,SEPARATED,166 San Pedro Street,Balanacan,Unisan,Quezon,+639176322783,citizen.marites.reyes.719@mail.ph,true
+69ee41c6-f001-4f9a-9002-1671dc269dfe,PHL-000720-4343,Ramon,Lopez,Sarmiento,1988-06-01,MALE,SINGLE,961 Del Pilar Drive,Pag-asa,Unisan,Quezon,+639351940527,citizen.ramon.sarmiento.720@mail.ph,false
+8a6edbef-4951-43eb-9973-4a39842df299,PHL-000721-2508,Bea,Magtibay,Mendoza,1961-05-12,FEMALE,SEPARATED,557 Mabini Avenue,Alupay,Unisan,Quezon,+639354723713,citizen.bea.mendoza.721@mail.ph,true
+f04af5eb-708e-4eca-aa21-47ae48390d3d,PHL-000722-5481,Patricia,Salazar,Manalo,1971-09-01,MALE,WIDOWED,945 Bonifacio Boulevard,Muliguin,Unisan,Quezon,+639354734704,citizen.patricia.manalo.722@mail.ph,true
+79f84c57-2fbe-4827-b69e-2b6bb93684bb,PHL-000723-2544,Aileen,Torres,Garcia,1962-01-15,FEMALE,SEPARATED,535 Magsaysay Road,Punta,Unisan,Quezon,+639568876799,citizen.aileen.garcia.723@mail.ph,true
+177c80cd-a302-427c-9463-2b7fc7275a39,PHL-000724-6850,Renato,Ocampo,Magtibay,2004-05-21,MALE,SEPARATED,542 Rizal Street,Santo Niño,Unisan,Quezon,+639561594145,citizen.renato.magtibay.724@mail.ph,true
+42900e0c-583d-4120-96ae-8fe8d8863a17,PHL-000725-4931,Lourdes,Padilla,Sarmiento,1962-10-15,FEMALE,MARRIED,551 Malvar Street,Alupay,Unisan,Quezon,+639561884030,citizen.lourdes.sarmiento.725@mail.ph,true
+5e0574ae-2a4d-4a64-accf-43ec1b41edd5,PHL-000726-5458,Dominic,Vergara,Mercado,1972-02-08,MALE,MARRIED,196 Burgos Street,Mabini,Unisan,Quezon,+639954691006,citizen.dominic.mercado.726@mail.ph,true
+d778927a-30d4-4e9a-a867-5b9caffe565f,PHL-000727-5177,Kathryn,Ramos,Salazar,1974-11-19,FEMALE,SEPARATED,452 San Pedro Street,Balanacan,Unisan,Quezon,+639351770356,citizen.kathryn.salazar.727@mail.ph,true
+586c5faf-a39a-4cd0-a9d0-eeab98486d98,PHL-000728-9047,Teresa,Salazar,Castillo,1979-01-01,MALE,SINGLE,799 Luna Street,Pag-asa,Unisan,Quezon,+639351110198,citizen.teresa.castillo.728@mail.ph,true
+efd9ea73-24fe-4835-a15d-29cc4cb6a6c3,PHL-000729-9634,Mark,Manalo,Castillo,1978-05-23,FEMALE,MARRIED,526 Burgos Street,San Roque,Unisan,Quezon,+639476113845,citizen.mark.castillo.729@mail.ph,true
+32362c29-1667-4a1a-8e2a-9e24b399ec07,PHL-000730-4153,Danilo,Padilla,Torres,1969-10-22,MALE,SINGLE,954 Aquino Extension,Malabanban,Unisan,Quezon,+639209214362,citizen.danilo.torres.730@mail.ph,false
+a59c8d06-cc9d-4288-b5c0-2984170f30d3,PHL-000731-9078,Angel,Flores,Morales,2004-02-28,FEMALE,MARRIED,944 Agoncillo Way,Tubigan,Unisan,Quezon,+639178837985,citizen.angel.morales.731@mail.ph,true
+84fb5a2a-a924-4040-b3e4-8f83749bc2d4,PHL-000732-1912,Teresa,Del Rosario,Domingo,1969-12-09,MALE,MARRIED,415 Aquino Extension,Santo Niño,Unisan,Quezon,+639203479623,citizen.teresa.domingo.732@mail.ph,true
+35100917-68e2-48ec-9f07-36448f80908b,PHL-000733-4248,Rodrigo,Padilla,Lopez,1960-04-03,FEMALE,WIDOWED,137 Luna Street,Santo Niño,Unisan,Quezon,+639188332528,citizen.rodrigo.lopez.733@mail.ph,true
+e35bfd88-bf16-4ef8-9255-df586b2cbd09,PHL-000734-4625,Marites,Tolentino,Garcia,1999-03-14,MALE,SEPARATED,596 Malvar Street,Punta,Unisan,Quezon,+639563471971,citizen.marites.garcia.734@mail.ph,true
+f39f8bf0-4125-492e-b89e-bb59a53563b5,PHL-000735-1748,Ramon,Alcantara,Ocampo,1967-07-10,FEMALE,MARRIED,890 Malvar Street,Kalilayan,Unisan,Quezon,+639771866021,citizen.ramon.ocampo.735@mail.ph,true
+b98de772-3d5b-44cf-b833-1cadba6c333c,PHL-000736-4023,Antonio,Magtibay,Morales,1996-11-28,MALE,MARRIED,159 Magsaysay Road,Tagumpay,Unisan,Quezon,+639185190195,citizen.antonio.morales.736@mail.ph,true
+6f103d6a-64a2-4235-9643-27ec588c2bc6,PHL-000737-1628,Danilo,Flores,Corpuz,1984-04-14,FEMALE,SEPARATED,963 Aquino Extension,Poblacion,Unisan,Quezon,+639205655352,citizen.danilo.corpuz.737@mail.ph,true
+bcfc87ce-c92a-4b7b-8fc1-f3996c32d1c9,PHL-000738-7828,Carmela,Salazar,De Castro,1997-04-12,MALE,SEPARATED,244 Mabini Avenue,Pag-asa,Unisan,Quezon,+639227834150,citizen.carmela.de.castro.738@mail.ph,true
+f8db651f-4c8d-4abe-be40-76a0a4472ead,PHL-000739-9198,Noel,Sarmiento,Villanueva,1986-03-21,FEMALE,SEPARATED,837 Magsaysay Road,Kalilayan,Unisan,Quezon,+639222590140,citizen.noel.villanueva.739@mail.ph,true
+c036bb6a-8161-46d8-90c7-7f90f0f175ce,PHL-000740-6749,Eduardo,Ramos,Mendoza,1962-02-07,MALE,WIDOWED,353 Mabini Avenue,Tagumpay,Unisan,Quezon,+639275748642,citizen.eduardo.mendoza.740@mail.ph,false
+901fa7e5-e531-4702-b357-44ddf809811f,PHL-000741-5746,Bea,Salazar,Ocampo,1987-11-07,FEMALE,SEPARATED,759 Bonifacio Boulevard,Ilayang Yuni,Unisan,Quezon,+639184223218,citizen.bea.ocampo.741@mail.ph,true
+efaa18fb-c2f8-4c13-b998-93cc27ee541a,PHL-000742-1504,Juan,Mendoza,Mendoza,1989-04-15,MALE,SEPARATED,468 Bonifacio Boulevard,Poblacion,Unisan,Quezon,+639207895880,citizen.juan.mendoza.742@mail.ph,true
+c1259d1f-5aa2-4874-9879-722ef1de4584,PHL-000743-1262,Aileen,Rivera,Santos,1961-12-02,FEMALE,SEPARATED,83 Aquino Extension,Bigaan,Unisan,Quezon,+639772775460,citizen.aileen.santos.743@mail.ph,true
+c2d0e296-f43e-4284-a042-c6855845ca0c,PHL-000744-3541,Renato,Aquino,Fernandez,1967-05-11,MALE,SINGLE,548 Rizal Street,Kalilayan,Unisan,Quezon,+639186909261,citizen.renato.fernandez.744@mail.ph,true
+dd09aa2d-75c8-4d26-a3d5-1a1ad568d360,PHL-000745-9384,Mark,Del Rosario,Torres,2000-08-13,FEMALE,SEPARATED,243 Malvar Street,San Roque,Unisan,Quezon,+639205446470,citizen.mark.torres.745@mail.ph,true
+f2ff3e01-44af-45ed-9266-1e5eac19c29f,PHL-000746-6113,Gabriel,Manalo,Domingo,1976-08-07,MALE,MARRIED,147 Mabini Avenue,Punta,Unisan,Quezon,+639272918586,citizen.gabriel.domingo.746@mail.ph,true
+25bb03bb-0080-4940-8603-6b7ce953b0cf,PHL-000747-9792,Alden,Alcantara,Castillo,1991-12-19,FEMALE,SEPARATED,11 Malvar Street,Pag-asa,Unisan,Quezon,+639181189352,citizen.alden.castillo.747@mail.ph,true
+5c9d816a-5ae2-47a3-b083-1068f0a83cc5,PHL-000748-5441,Eduardo,Fernandez,Morales,1989-09-01,MALE,SEPARATED,549 San Pedro Street,Tubigan,Unisan,Quezon,+639173080762,citizen.eduardo.morales.748@mail.ph,true
+180763dc-a21b-4a1c-aa40-5e3644aacc76,PHL-000749-6116,Ana,Domingo,Villalon,1977-07-26,FEMALE,SEPARATED,974 Quezon Highway,Santo Niño,Unisan,Quezon,+639358383157,citizen.ana.villalon.749@mail.ph,true
+ff0606d2-ea03-4258-9f77-6b95d2285d48,PHL-000750-6776,Dominic,Morales,De Castro,2002-02-09,MALE,SEPARATED,54 Rizal Street,San Roque,Unisan,Quezon,+639773501906,citizen.dominic.de.castro.750@mail.ph,false
+138fa0c9-9451-42aa-953c-0f940ebea571,PHL-000751-5339,Rosanna,Manalo,Cruz,1979-06-15,FEMALE,SEPARATED,793 Rizal Street,Santa Maria,Unisan,Quezon,+639222093209,citizen.rosanna.cruz.751@mail.ph,true
+d49caa38-1e01-499b-8542-efd360931856,PHL-000752-2874,Angel,Villalon,Manalo,2001-04-24,MALE,MARRIED,975 Aquino Extension,Mabini,Unisan,Quezon,+639473329158,citizen.angel.manalo.752@mail.ph,true
+e54893ac-77b0-4904-9ece-d99aa465d321,PHL-000753-8641,Leandro,Morales,Rivera,1961-10-03,FEMALE,MARRIED,552 Burgos Street,Malabanban,Unisan,Quezon,+639187061842,citizen.leandro.rivera.753@mail.ph,true
+ad6639a7-bebc-48f6-a5d6-ca6354646567,PHL-000754-3649,Noel,Fernandez,Manalo,1971-11-18,MALE,SINGLE,376 Aquino Extension,Silangan,Unisan,Quezon,+639563844781,citizen.noel.manalo.754@mail.ph,true
+f571407c-bdf3-4f1f-b977-165eb5897a99,PHL-000755-2674,Marites,Reyes,Ocampo,1964-06-02,FEMALE,SEPARATED,593 Quezon Highway,Mabini,Unisan,Quezon,+639171527106,citizen.marites.ocampo.755@mail.ph,true
+8a1ea25a-d257-4100-aab3-6f96106feeee,PHL-000756-2977,Grace,Sarmiento,Padilla,1964-09-16,MALE,SEPARATED,725 Del Pilar Drive,Silangan,Unisan,Quezon,+639569278147,citizen.grace.padilla.756@mail.ph,true
+8dcd62fb-e860-48df-bd84-e021ab7120e9,PHL-000757-8560,Michelle,Padilla,Alcantara,1998-04-27,FEMALE,WIDOWED,881 San Pedro Street,Ibabang Yuni,Unisan,Quezon,+639274587131,citizen.michelle.alcantara.757@mail.ph,true
+90ca2e6c-a8a0-43b0-9c48-a713aab603d8,PHL-000758-1390,Christine,Flores,Mercado,1993-01-06,MALE,WIDOWED,268 Mabini Avenue,Poblacion,Unisan,Quezon,+639179764829,citizen.christine.mercado.758@mail.ph,true
+177bd196-882c-4167-a578-36427d0e6014,PHL-000759-3236,Janice,Gonzales,Bautista,1978-04-17,FEMALE,SINGLE,716 Rizal Street,Tagumpay,Unisan,Quezon,+639776120006,citizen.janice.bautista.759@mail.ph,true
+e4a5352a-9693-46bc-b194-9997cf3b02af,PHL-000760-6732,Rosanna,Fernandez,Aquino,1969-04-01,MALE,SEPARATED,164 Malvar Street,Bigaan,Unisan,Quezon,+639187103470,citizen.rosanna.aquino.760@mail.ph,false
+014ff681-a162-4d65-916b-e57b75684502,PHL-000761-9474,Christine,Navarro,Aquino,1980-08-06,FEMALE,MARRIED,746 Quezon Highway,Silangan,Unisan,Quezon,+639354023224,citizen.christine.aquino.761@mail.ph,true
+03d89d7e-4289-44df-a8b2-93c461e6b058,PHL-000762-7719,Rowena,Rivera,Magtibay,1982-04-06,MALE,SINGLE,902 San Pedro Street,Alupay,Unisan,Quezon,+639569396652,citizen.rowena.magtibay.762@mail.ph,true
+e481e752-9694-48a0-983b-5e61b2f62e3c,PHL-000763-6920,Teresa,Villalon,Aquino,1999-11-03,FEMALE,SEPARATED,502 Rizal Street,Pag-asa,Unisan,Quezon,+639473038361,citizen.teresa.aquino.763@mail.ph,true
+cb8dbf83-262c-4a61-9218-c1ef00606ca6,PHL-000764-4503,Eduardo,Padilla,Sarmiento,1989-09-04,MALE,MARRIED,915 Burgos Street,Ilayang Yuni,Unisan,Quezon,+639208529833,citizen.eduardo.sarmiento.764@mail.ph,true
+23a2de60-6a1d-40b1-9330-7c04103509e6,PHL-000765-2615,Michelle,Tolentino,Mercado,1993-11-03,FEMALE,SINGLE,149 Bonifacio Boulevard,Alupay,Unisan,Quezon,+639567216801,citizen.michelle.mercado.765@mail.ph,true
+b0319f69-8898-4431-be10-a5646fc918a2,PHL-000766-3867,Vicente,De Castro,Castillo,1961-06-01,MALE,SINGLE,793 Burgos Street,Ilayang Yuni,Unisan,Quezon,+639188646213,citizen.vicente.castillo.766@mail.ph,true
+246f8afc-d2b7-467f-a124-43a9592eaa7e,PHL-000767-1383,Patricia,Vergara,Castillo,2000-09-16,FEMALE,SEPARATED,609 Rizal Street,San Isidro,Unisan,Quezon,+639565868822,citizen.patricia.castillo.767@mail.ph,true
+8f5f504b-762d-40bd-8802-2a90b413ff32,PHL-000768-6244,Aileen,Tolentino,Magtibay,2002-11-24,MALE,SEPARATED,122 Malvar Street,Ibabang Yuni,Unisan,Quezon,+639177192394,citizen.aileen.magtibay.768@mail.ph,true
+ce69aa6b-8a19-4e83-9b84-68234b174705,PHL-000769-7195,Rowena,Garcia,Aquino,1965-08-25,FEMALE,SEPARATED,214 Malvar Street,San Isidro,Unisan,Quezon,+639772973754,citizen.rowena.aquino.769@mail.ph,true
+17f8b2a6-bfeb-4160-a352-fc8668d22d3d,PHL-000770-1202,Jose,Padilla,Santos,1983-05-10,MALE,SEPARATED,601 Quezon Highway,Ibabang Yuni,Unisan,Quezon,+639274918804,citizen.jose.santos.770@mail.ph,false
+4bf943ee-8fc9-47df-849b-83ce8b739343,PHL-000771-1442,Jasmine,Tolentino,Garcia,1998-11-28,FEMALE,MARRIED,556 Bonifacio Boulevard,Ibabang Yuni,Unisan,Quezon,+639274096914,citizen.jasmine.garcia.771@mail.ph,true
+ae7c5d8c-d811-449a-9886-170677499e4a,PHL-000772-2842,Patricia,Ramos,Castillo,1966-01-12,MALE,WIDOWED,698 Rizal Street,Bigaan,Unisan,Quezon,+639272099938,citizen.patricia.castillo.772@mail.ph,true
+f42c846c-9649-4663-8f8b-dfbb8fbad010,PHL-000773-8861,Rafael,Bautista,Aquino,1971-07-17,FEMALE,WIDOWED,374 Quezon Highway,Silangan,Unisan,Quezon,+639958315977,citizen.rafael.aquino.773@mail.ph,true
+18661af6-6f8a-476d-8c2c-fd3008033839,PHL-000774-7554,Imelda,Lopez,Mercado,1975-10-11,MALE,SINGLE,248 Agoncillo Way,San Isidro,Unisan,Quezon,+639473307999,citizen.imelda.mercado.774@mail.ph,true
+d96671d6-94a8-4eb5-b2d2-5f2ca9e5d59e,PHL-000775-4254,Ana,Ocampo,Domingo,1997-05-19,FEMALE,SEPARATED,516 Bonifacio Boulevard,Ibabang Yuni,Unisan,Quezon,+639352821075,citizen.ana.domingo.775@mail.ph,true
+44794f23-c0d5-4f94-a4f0-3c2ce9747b46,PHL-000776-1804,Aileen,Ramos,Fernandez,1968-06-15,MALE,SINGLE,414 Malvar Street,Silangan,Unisan,Quezon,+639277020605,citizen.aileen.fernandez.776@mail.ph,true
+d699936e-104b-40b7-a2b6-4f9402af2ca3,PHL-000777-8180,Liza,Morales,Del Rosario,1977-04-15,FEMALE,WIDOWED,232 Del Pilar Drive,Punta,Unisan,Quezon,+639569145500,citizen.liza.del.rosario.777@mail.ph,true
+644f1250-1e2d-4d08-a38b-e9bb885ad8f0,PHL-000778-4611,Michelle,Castillo,Villanueva,1970-06-22,MALE,WIDOWED,342 Burgos Street,Pag-asa,Unisan,Quezon,+639177842641,citizen.michelle.villanueva.778@mail.ph,true
+21ca79af-a0af-4401-b9c0-5e8580b02be4,PHL-000779-4645,Enrique,Mercado,Torres,1962-01-28,FEMALE,SEPARATED,247 Luna Street,Santa Maria,Unisan,Quezon,+639208397491,citizen.enrique.torres.779@mail.ph,true
+bda6b1b6-68af-4ecb-86b7-324634fe847b,PHL-000780-6732,Marites,Morales,Manalo,1997-10-04,MALE,WIDOWED,340 Del Pilar Drive,Bigaan,Unisan,Quezon,+639565452075,citizen.marites.manalo.780@mail.ph,false
+5f5309a2-d126-48a4-884c-1967e975f84e,PHL-000781-7444,Ana,Villanueva,Fernandez,1977-01-13,FEMALE,MARRIED,228 Agoncillo Way,Tagumpay,Unisan,Quezon,+639475447441,citizen.ana.fernandez.781@mail.ph,true
+9c856690-d4f0-4035-8e72-82151cd960ca,PHL-000782-1780,Dominic,Salazar,Vergara,1997-05-18,MALE,MARRIED,461 Rizal Street,Malabanban,Unisan,Quezon,+639181365795,citizen.dominic.vergara.782@mail.ph,true
+ca147349-2502-4033-9b5a-993bcf39be04,PHL-000783-5329,Bea,Mercado,Ramos,1973-07-22,FEMALE,MARRIED,112 Quezon Highway,San Isidro,Unisan,Quezon,+639205594776,citizen.bea.ramos.783@mail.ph,true
+d5daa946-33d2-495b-8219-a53f8ed2989a,PHL-000784-6938,Alden,Alcantara,Salazar,1976-11-04,MALE,MARRIED,365 Burgos Street,Tagumpay,Unisan,Quezon,+639357097923,citizen.alden.salazar.784@mail.ph,true
+63cb191c-fa10-4c8a-ab6d-3b64ccbd4458,PHL-000785-4573,Carmela,Gonzales,Padilla,1991-06-09,FEMALE,MARRIED,618 Mabini Avenue,San Isidro,Unisan,Quezon,+639202917236,citizen.carmela.padilla.785@mail.ph,true
+9173e2dc-f7cb-4934-b634-02ec23366156,PHL-000786-8752,Danilo,Castillo,Gonzales,1988-12-11,MALE,MARRIED,826 San Pedro Street,Tubigan,Unisan,Quezon,+639222659781,citizen.danilo.gonzales.786@mail.ph,true
+2ba17f2e-3f5d-4ed2-9288-a52550948e36,PHL-000787-1562,Corazon,Aquino,Ocampo,1968-04-07,FEMALE,SEPARATED,981 Burgos Street,Tagumpay,Unisan,Quezon,+639951343124,citizen.corazon.ocampo.787@mail.ph,true
+c6df77f7-9355-451c-9bf4-f673ed59702a,PHL-000788-6607,Michelle,Cruz,Castillo,1961-11-28,MALE,SEPARATED,982 Mabini Avenue,Alupay,Unisan,Quezon,+639207090130,citizen.michelle.castillo.788@mail.ph,true
+1734ecc6-8f74-40a4-b52c-f929cfd956b2,PHL-000789-5037,Christine,Domingo,Reyes,1973-02-12,FEMALE,WIDOWED,673 Luna Street,Tubigan,Unisan,Quezon,+639472597899,citizen.christine.reyes.789@mail.ph,true
+c1b3d521-c5ad-4c07-9faa-e916d7776d35,PHL-000790-7077,Bea,Reyes,Manalo,1972-01-10,MALE,MARRIED,983 Malvar Street,San Roque,Unisan,Quezon,+639958230214,citizen.bea.manalo.790@mail.ph,false
+7cec22ac-51a3-41b2-a087-e443578f9bae,PHL-000791-4939,Carlos,Alcantara,Ramos,1979-11-14,FEMALE,SEPARATED,966 Luna Street,San Roque,Unisan,Quezon,+639178952436,citizen.carlos.ramos.791@mail.ph,true
+1031dada-f781-4430-8fae-98f33c1b1e55,PHL-000792-6028,Vicente,Rivera,Villalon,2001-05-08,MALE,WIDOWED,429 Malvar Street,Ibabang Yuni,Unisan,Quezon,+639176727879,citizen.vicente.villalon.792@mail.ph,true
+cdb7329b-3b02-42c6-8532-96678837759f,PHL-000793-1632,Michelle,Villaruel,Navarro,1982-10-24,FEMALE,WIDOWED,510 Agoncillo Way,Bigaan,Unisan,Quezon,+639186577038,citizen.michelle.navarro.793@mail.ph,true
+f945f916-c6d2-4725-90ae-96bcd0d11b43,PHL-000794-1899,Jasmine,De Castro,Morales,2001-10-21,MALE,WIDOWED,832 Agoncillo Way,Muliguin,Unisan,Quezon,+639353633740,citizen.jasmine.morales.794@mail.ph,true
+28f3a1f7-83b1-4dc5-8130-308c96394abd,PHL-000795-1988,Juan,Santos,Mendoza,1988-11-11,FEMALE,SEPARATED,365 Quezon Highway,Alupay,Unisan,Quezon,+639477135259,citizen.juan.mendoza.795@mail.ph,true
+6bad2095-159e-4cfa-b8cc-1292fc3e3e4d,PHL-000796-9672,Jasmine,Cruz,Santos,1967-01-14,MALE,WIDOWED,181 Agoncillo Way,Kalilayan,Unisan,Quezon,+639203967504,citizen.jasmine.santos.796@mail.ph,true
+71699eb9-d19d-4227-a910-7d1554b72a52,PHL-000797-1934,Antonio,Lopez,Santos,1982-04-05,FEMALE,SEPARATED,337 Burgos Street,Alupay,Unisan,Quezon,+639178887094,citizen.antonio.santos.797@mail.ph,true
+d3e93dfb-517d-4ba6-b39b-0ae0c788dfa0,PHL-000798-1435,Antonio,Vergara,Salazar,1965-04-21,MALE,SINGLE,317 Rizal Street,Pag-asa,Unisan,Quezon,+639274261140,citizen.antonio.salazar.798@mail.ph,true
+eb8acef0-4ad3-48df-b536-dbdbd765d1bd,PHL-000799-6095,Eduardo,Garcia,Morales,1987-07-19,FEMALE,SEPARATED,562 San Pedro Street,Poblacion,Unisan,Quezon,+639352995204,citizen.eduardo.morales.799@mail.ph,true
+507ce863-6d22-49ef-8f49-67acc689cfdc,PHL-000800-6757,Janice,Magtibay,Garcia,1992-03-14,MALE,SEPARATED,458 Burgos Street,Tagumpay,Unisan,Quezon,+639171778495,citizen.janice.garcia.800@mail.ph,false
+15904e09-bb73-4896-8727-7aba3be3b24d,PHL-000801-2727,Fernando,Vergara,Corpuz,1975-02-22,FEMALE,MARRIED,943 Magsaysay Road,Bigaan,Unisan,Quezon,+639569005846,citizen.fernando.corpuz.801@mail.ph,true
+e1d63247-9119-4f76-b585-c957e30cf084,PHL-000802-6604,Antonio,Cruz,Rivera,1977-12-07,MALE,SINGLE,643 Quezon Highway,Tubigan,Unisan,Quezon,+639173572372,citizen.antonio.rivera.802@mail.ph,true
+8406673e-8e15-447c-8e74-aa99523cfc35,PHL-000803-2013,Grace,Santos,Mercado,1961-05-02,FEMALE,SINGLE,830 Agoncillo Way,Muliguin,Unisan,Quezon,+639183146133,citizen.grace.mercado.803@mail.ph,true
+d6c98292-9187-402b-9322-34cf61de8c4d,PHL-000804-2041,Marites,Tolentino,Domingo,1969-07-05,MALE,SEPARATED,81 Agoncillo Way,San Roque,Unisan,Quezon,+639207240375,citizen.marites.domingo.804@mail.ph,true
+2a7ed8a6-4395-45cc-ab17-3d4bf48a69db,PHL-000805-7924,Aileen,Castillo,Garcia,1990-04-08,FEMALE,SEPARATED,831 Rizal Street,Santo Niño,Unisan,Quezon,+639475851384,citizen.aileen.garcia.805@mail.ph,true
+a5c41091-a0e4-4158-af64-def9697d6c82,PHL-000806-2617,Danilo,Manalo,Salazar,2001-07-17,MALE,SINGLE,712 San Pedro Street,Bigaan,Unisan,Quezon,+639353529472,citizen.danilo.salazar.806@mail.ph,true
+4672f969-0628-408e-9a5a-180524e2696a,PHL-000807-3605,Maria,Rivera,Aquino,1991-04-02,FEMALE,WIDOWED,729 Agoncillo Way,Kalilayan,Unisan,Quezon,+639274838350,citizen.maria.aquino.807@mail.ph,true
+83767650-26fd-4f34-958e-428120fb25e4,PHL-000808-3653,Manuel,Morales,Gonzales,1962-07-26,MALE,SINGLE,463 Malvar Street,Alupay,Unisan,Quezon,+639226157080,citizen.manuel.gonzales.808@mail.ph,true
+e2313f60-10aa-419c-95db-7e71c3460d0a,PHL-000809-3640,Leandro,Ocampo,Cruz,1985-02-20,FEMALE,MARRIED,962 Luna Street,San Roque,Unisan,Quezon,+639209250884,citizen.leandro.cruz.809@mail.ph,true
+c76c83e4-671d-40ba-ac77-1cd349dfd392,PHL-000810-7832,Corazon,Vergara,Corpuz,1972-03-11,MALE,SINGLE,222 Magsaysay Road,Tubigan,Unisan,Quezon,+639202792390,citizen.corazon.corpuz.810@mail.ph,false
+44947625-b5a3-466e-abf1-c0e4ae2fdeb5,PHL-000811-7544,Jasmine,De Castro,Corpuz,2003-01-19,FEMALE,MARRIED,573 Malvar Street,Santo Niño,Unisan,Quezon,+639221826980,citizen.jasmine.corpuz.811@mail.ph,true
+e0b37dae-eed8-4387-8ac4-603afc0cc695,PHL-000812-7745,Fernando,Sarmiento,Bautista,1986-10-05,MALE,MARRIED,195 Rizal Street,Ilayang Yuni,Unisan,Quezon,+639776161911,citizen.fernando.bautista.812@mail.ph,true
+6e5ccf95-d0b2-4bb2-b3f4-b198f5072965,PHL-000813-4535,Dominic,Vergara,Mendoza,1981-12-25,FEMALE,WIDOWED,356 Burgos Street,Kalilayan,Unisan,Quezon,+639185286307,citizen.dominic.mendoza.813@mail.ph,true
+baaad84b-1453-4fe5-94eb-4385dd23ba1c,PHL-000814-5865,Marites,Villaruel,Ramos,1978-05-12,MALE,SEPARATED,203 Luna Street,Alupay,Unisan,Quezon,+639274088294,citizen.marites.ramos.814@mail.ph,true
+a2913dfb-df7e-4702-94ce-c7068272e4c1,PHL-000815-5894,Rodrigo,Domingo,Castillo,1985-07-16,FEMALE,MARRIED,727 Bonifacio Boulevard,Balanacan,Unisan,Quezon,+639223254205,citizen.rodrigo.castillo.815@mail.ph,true
+96eaf690-ff0c-46d0-ac2b-96a4ff9a1a2c,PHL-000816-2449,Vicente,Castillo,Fernandez,1990-01-03,MALE,MARRIED,218 Aquino Extension,San Isidro,Unisan,Quezon,+639777168648,citizen.vicente.fernandez.816@mail.ph,true
+c9bf4c8c-001a-4834-a0fe-5197d2fd6150,PHL-000817-8752,Jose,Tolentino,Castillo,1966-09-21,FEMALE,MARRIED,941 Rizal Street,Alupay,Unisan,Quezon,+639779781831,citizen.jose.castillo.817@mail.ph,true
+47dc5d0e-2e29-4650-85dc-185142b073ad,PHL-000818-8299,Marites,Santos,Garcia,1975-01-20,MALE,SINGLE,732 Luna Street,Balanacan,Unisan,Quezon,+639479739685,citizen.marites.garcia.818@mail.ph,true
+5f5b8fe5-8972-4476-87bb-751ff91b5edf,PHL-000819-8639,Danilo,Bautista,De Castro,1963-04-05,FEMALE,WIDOWED,622 Quezon Highway,Santa Maria,Unisan,Quezon,+639778246407,citizen.danilo.de.castro.819@mail.ph,true
+02008f38-a754-459f-9840-1c653e4e60ae,PHL-000820-6340,Renato,Torres,Ocampo,1980-03-24,MALE,SEPARATED,534 Agoncillo Way,Ibabang Yuni,Unisan,Quezon,+639185414613,citizen.renato.ocampo.820@mail.ph,false
+28cd4c9e-18f6-43dc-ad7b-6c9cce3a3be9,PHL-000821-5122,Patricia,Tolentino,Sarmiento,2005-05-08,FEMALE,WIDOWED,52 Aquino Extension,Mabini,Unisan,Quezon,+639204743020,citizen.patricia.sarmiento.821@mail.ph,true
+a524640f-6f5b-4412-a9d0-79387cf48a96,PHL-000822-8572,Carmela,Manalo,Lopez,2000-03-27,MALE,MARRIED,942 San Pedro Street,Malabanban,Unisan,Quezon,+639479805381,citizen.carmela.lopez.822@mail.ph,true
+376f4366-5643-4ca5-9084-334b67d27830,PHL-000823-3998,Danilo,Salazar,Reyes,1978-09-27,FEMALE,SEPARATED,689 Bonifacio Boulevard,Poblacion,Unisan,Quezon,+639201907803,citizen.danilo.reyes.823@mail.ph,true
+fa4c1dab-ea4a-4601-bdee-a93770d7be1c,PHL-000824-5315,Salvador,Manalo,Garcia,2001-04-01,MALE,SEPARATED,90 Rizal Street,Balanacan,Unisan,Quezon,+639205017947,citizen.salvador.garcia.824@mail.ph,true
+75194c43-7df8-4e3f-a1c4-bfeae65efce1,PHL-000825-5881,Bea,Ocampo,Ramos,1993-06-24,FEMALE,MARRIED,246 Luna Street,Malabanban,Unisan,Quezon,+639561221722,citizen.bea.ramos.825@mail.ph,true
+6a18f472-e0e1-479d-b34b-993387e5a730,PHL-000826-8260,Gabriel,De Castro,Castillo,1992-10-01,MALE,SINGLE,196 Bonifacio Boulevard,Alupay,Unisan,Quezon,+639566741213,citizen.gabriel.castillo.826@mail.ph,true
+5611da09-4a45-4eec-ba7a-1c8926787890,PHL-000827-2994,Rosanna,Navarro,Aquino,1984-03-21,FEMALE,SEPARATED,440 Aquino Extension,Ilayang Yuni,Unisan,Quezon,+639774877596,citizen.rosanna.aquino.827@mail.ph,true
+da2d5e0b-f876-4106-8a23-5200f4c6fbd4,PHL-000828-7046,Grace,Ocampo,Villanueva,1999-10-04,MALE,WIDOWED,868 Agoncillo Way,Punta,Unisan,Quezon,+639478533024,citizen.grace.villanueva.828@mail.ph,true
+dc92a4c6-2057-4402-ac4c-ad534f7dbc25,PHL-000829-8823,Imelda,Corpuz,Mercado,1961-12-04,FEMALE,MARRIED,670 Burgos Street,Balanacan,Unisan,Quezon,+639778398878,citizen.imelda.mercado.829@mail.ph,true
+fecb135f-490a-411d-b887-b64cf44b7933,PHL-000830-7195,Ana,Flores,Aquino,2002-07-08,MALE,SEPARATED,367 Burgos Street,Muliguin,Unisan,Quezon,+639206753342,citizen.ana.aquino.830@mail.ph,false
+6f3237c6-8cdd-48c6-9435-81335ea22828,PHL-000831-8672,Kathryn,Tolentino,Cruz,1977-05-13,FEMALE,MARRIED,143 Agoncillo Way,Santa Maria,Unisan,Quezon,+639473858214,citizen.kathryn.cruz.831@mail.ph,true
+c34d88a9-2819-4e2f-970c-df7e4a763686,PHL-000832-4678,Dominic,Castillo,Flores,1996-02-15,MALE,MARRIED,955 San Pedro Street,Tubigan,Unisan,Quezon,+639229941192,citizen.dominic.flores.832@mail.ph,true
+ed7c18c9-8e06-4eef-b3db-686b398e3d57,PHL-000833-4855,Fernando,Navarro,Flores,1996-02-11,FEMALE,MARRIED,61 Rizal Street,Santo Niño,Unisan,Quezon,+639226025319,citizen.fernando.flores.833@mail.ph,true
+edb96e0a-8b12-4cc8-88cd-71fdaf2b49f6,PHL-000834-7782,Rodrigo,Flores,Morales,1986-10-17,MALE,SEPARATED,351 Malvar Street,Malabanban,Unisan,Quezon,+639566569906,citizen.rodrigo.morales.834@mail.ph,true
+0478ec13-32b9-4d2c-acf6-13c9bbc72c9f,PHL-000835-4187,Marites,Flores,Fernandez,1972-04-12,FEMALE,SEPARATED,19 Agoncillo Way,Santa Maria,Unisan,Quezon,+639952850267,citizen.marites.fernandez.835@mail.ph,true
+3b831eda-6f21-4241-9f16-fad2a4f9ff20,PHL-000836-4058,Francisco,Fernandez,De Castro,1996-12-10,MALE,SEPARATED,622 Magsaysay Road,Silangan,Unisan,Quezon,+639185489004,citizen.francisco.de.castro.836@mail.ph,true
+8d37f513-d16a-480c-8e50-b41d4bcba001,PHL-000837-7101,Enrique,Corpuz,Salazar,1973-04-15,FEMALE,MARRIED,68 Magsaysay Road,Punta,Unisan,Quezon,+639772782708,citizen.enrique.salazar.837@mail.ph,true
+a696d89c-8789-4e9a-b91e-46e34931a72f,PHL-000838-1032,Antonio,Villanueva,Castillo,1986-06-07,MALE,WIDOWED,875 Burgos Street,Kalilayan,Unisan,Quezon,+639223951779,citizen.antonio.castillo.838@mail.ph,true
+5ff58165-1ce4-4411-a6d1-c7d73fff5ee2,PHL-000839-7515,Jasmine,De Castro,Corpuz,1979-04-18,FEMALE,SINGLE,791 San Pedro Street,San Isidro,Unisan,Quezon,+639955245715,citizen.jasmine.corpuz.839@mail.ph,true
+c86edcd8-6aa9-4315-92cc-6b0ac9cb1ca6,PHL-000840-5988,Marites,Villaruel,Villaruel,1979-12-27,MALE,WIDOWED,257 Malvar Street,Ibabang Yuni,Unisan,Quezon,+639562336913,citizen.marites.villaruel.840@mail.ph,false
+683fd77c-55e2-4f3c-b4d1-25935a1fc6ff,PHL-000841-3794,Aileen,Garcia,Torres,1960-09-17,FEMALE,SEPARATED,512 San Pedro Street,Kalilayan,Unisan,Quezon,+639225312025,citizen.aileen.torres.841@mail.ph,true
+1e552860-6a80-4a86-84c5-00cf7d72c5e8,PHL-000842-8021,Dominic,Flores,Magtibay,1997-09-01,MALE,SEPARATED,663 Luna Street,Santa Maria,Unisan,Quezon,+639957729043,citizen.dominic.magtibay.842@mail.ph,true
+3b99c53a-fceb-41cb-9e70-01b2f18a3e6c,PHL-000843-5696,Eduardo,Bautista,Aquino,1994-10-15,FEMALE,MARRIED,417 San Pedro Street,Pag-asa,Unisan,Quezon,+639206212790,citizen.eduardo.aquino.843@mail.ph,true
+fd31f2fe-8b52-4773-8675-ea6e74428d58,PHL-000844-8222,Michelle,Mendoza,Torres,1995-08-23,MALE,WIDOWED,123 Bonifacio Boulevard,Pag-asa,Unisan,Quezon,+639201089083,citizen.michelle.torres.844@mail.ph,true
+ee07b50d-22bc-4dc6-a992-e3b5cf191e36,PHL-000845-3788,Danilo,Torres,Rivera,1978-08-10,FEMALE,MARRIED,40 Luna Street,Silangan,Unisan,Quezon,+639181809787,citizen.danilo.rivera.845@mail.ph,true
+3f01cf2a-1316-43f8-8b6d-36168a13b439,PHL-000846-2818,Jasmine,Rivera,Santos,1981-01-01,MALE,SEPARATED,473 Rizal Street,Kalilayan,Unisan,Quezon,+639225453069,citizen.jasmine.santos.846@mail.ph,true
+96ae88b4-4e7b-48d7-b4ac-79cb4966121e,PHL-000847-6586,Marites,Reyes,Magtibay,1962-01-18,FEMALE,MARRIED,485 Rizal Street,Tagumpay,Unisan,Quezon,+639221131265,citizen.marites.magtibay.847@mail.ph,true
+c534dac5-7d75-4dce-b0b2-91ec0667bc8c,PHL-000848-1193,Ana,Ocampo,Santos,1972-04-01,MALE,SINGLE,204 Quezon Highway,Santa Maria,Unisan,Quezon,+639203864111,citizen.ana.santos.848@mail.ph,true
+ea87bbe8-45f7-49fa-9c3a-7b516f12d73a,PHL-000849-7235,Corazon,Sarmiento,Cruz,1973-12-07,FEMALE,MARRIED,186 Agoncillo Way,Alupay,Unisan,Quezon,+639225834510,citizen.corazon.cruz.849@mail.ph,true
+3e960521-5243-4920-bf77-168d43a7ad80,PHL-000850-5452,Kathryn,Ramos,Manalo,1987-08-17,MALE,MARRIED,549 Agoncillo Way,Tubigan,Unisan,Quezon,+639206806797,citizen.kathryn.manalo.850@mail.ph,false
+0017c154-b9b6-408c-a2e9-3767b2f50e99,PHL-000851-7918,Alden,Cruz,Castillo,1978-11-21,FEMALE,SEPARATED,798 Quezon Highway,San Roque,Unisan,Quezon,+639175359200,citizen.alden.castillo.851@mail.ph,true
+ba43a5f4-7b1f-47fd-bee7-90b4b3cf8f89,PHL-000852-5628,Liza,Ocampo,Torres,1979-01-12,MALE,SEPARATED,28 Magsaysay Road,Santa Maria,Unisan,Quezon,+639562752522,citizen.liza.torres.852@mail.ph,true
+beac4c30-2343-47e6-b66d-89b43421e3e4,PHL-000853-6119,Jose,Tolentino,Fernandez,1972-10-05,FEMALE,WIDOWED,50 Mabini Avenue,Pag-asa,Unisan,Quezon,+639778845822,citizen.jose.fernandez.853@mail.ph,true
+a63cc9eb-fe49-4941-934e-ef8519f2a048,PHL-000854-4967,Jose,Castillo,Bautista,1965-10-15,MALE,SINGLE,734 Mabini Avenue,Poblacion,Unisan,Quezon,+639775351903,citizen.jose.bautista.854@mail.ph,true
+eec8d6d9-0442-4f20-83c2-fb059b4e9f5b,PHL-000855-7490,Christine,Magtibay,Reyes,1992-10-27,FEMALE,MARRIED,568 Rizal Street,Mabini,Unisan,Quezon,+639185766667,citizen.christine.reyes.855@mail.ph,true
+84a418bf-54a1-497b-bab7-e3d28f319390,PHL-000856-9154,Imelda,Mendoza,Cruz,1974-08-02,MALE,WIDOWED,345 Malvar Street,Alupay,Unisan,Quezon,+639202816109,citizen.imelda.cruz.856@mail.ph,true
+3b839cfb-d667-43e7-9838-729f02f22874,PHL-000857-5975,Vicente,Padilla,Del Rosario,1977-09-23,FEMALE,WIDOWED,280 Agoncillo Way,Tubigan,Unisan,Quezon,+639203843774,citizen.vicente.del.rosario.857@mail.ph,true
+81b1e9d2-dcc2-4b45-9a18-04d96bf84345,PHL-000858-4873,Teresa,Tolentino,Torres,1977-01-15,MALE,SINGLE,321 Burgos Street,Tubigan,Unisan,Quezon,+639182683751,citizen.teresa.torres.858@mail.ph,true
+b2f6fe94-af81-4cde-aea9-af148a6afe58,PHL-000859-3524,Maria,Morales,Vergara,1979-05-10,FEMALE,SEPARATED,991 Rizal Street,Tagumpay,Unisan,Quezon,+639185940267,citizen.maria.vergara.859@mail.ph,true
+aa2514bc-206d-49c1-8261-faf3b06f04c0,PHL-000860-8870,Salvador,Garcia,Domingo,1974-07-23,MALE,SEPARATED,398 Malvar Street,Santo Niño,Unisan,Quezon,+639479518287,citizen.salvador.domingo.860@mail.ph,false
+b9b505bd-ea73-4965-890c-44ecfb1a5432,PHL-000861-6095,Liza,Aquino,Bautista,1962-06-11,FEMALE,MARRIED,98 Quezon Highway,Bigaan,Unisan,Quezon,+639278076713,citizen.liza.bautista.861@mail.ph,true
+b044487a-52b9-471e-8529-24ec75efea97,PHL-000862-2394,Michelle,Gonzales,Del Rosario,1964-02-26,MALE,SINGLE,914 San Pedro Street,Bigaan,Unisan,Quezon,+639221832996,citizen.michelle.del.rosario.862@mail.ph,true
+a3306de5-3f49-42c4-9f01-ab605eb15cb4,PHL-000863-6328,Maria,Castillo,Salazar,2005-11-23,FEMALE,MARRIED,581 Rizal Street,Silangan,Unisan,Quezon,+639171280217,citizen.maria.salazar.863@mail.ph,true
+0ceb2e2e-4dbe-4a79-87c9-0e4a709fc8b5,PHL-000864-9310,Fernando,Sarmiento,Corpuz,1969-05-27,MALE,WIDOWED,677 Quezon Highway,San Roque,Unisan,Quezon,+639203545147,citizen.fernando.corpuz.864@mail.ph,true
+f3352ce3-7e39-4176-b20f-9ce1f9921a2a,PHL-000865-8544,Salvador,Alcantara,Mercado,1989-07-13,FEMALE,WIDOWED,75 Magsaysay Road,Tagumpay,Unisan,Quezon,+639774408035,citizen.salvador.mercado.865@mail.ph,true
+985cf0a5-c05b-422e-b25d-efb2d5a3a920,PHL-000866-7463,Jasmine,Flores,Cruz,1969-09-27,MALE,WIDOWED,863 San Pedro Street,Santa Maria,Unisan,Quezon,+639957632888,citizen.jasmine.cruz.866@mail.ph,true
+21caf354-b5a8-4dad-aa7e-8824c83e9e66,PHL-000867-3634,Fernando,Bautista,Mercado,1995-06-28,FEMALE,SEPARATED,87 San Pedro Street,Balanacan,Unisan,Quezon,+639354515949,citizen.fernando.mercado.867@mail.ph,true
+e173db19-f295-42ea-b702-9075a08415f3,PHL-000868-1924,Angel,Corpuz,Corpuz,1988-07-22,MALE,WIDOWED,254 Mabini Avenue,Santa Maria,Unisan,Quezon,+639563588217,citizen.angel.corpuz.868@mail.ph,true
+bcb03376-ca64-4f00-ba46-f0910961e88a,PHL-000869-9690,Carmela,Morales,Sarmiento,1994-12-18,FEMALE,SEPARATED,788 Del Pilar Drive,Balanacan,Unisan,Quezon,+639772504249,citizen.carmela.sarmiento.869@mail.ph,true
+0aab22e7-892a-4963-aa39-51ac622a6e78,PHL-000870-1030,Mark,De Castro,Alcantara,1980-09-27,MALE,SINGLE,347 Agoncillo Way,Tubigan,Unisan,Quezon,+639205113255,citizen.mark.alcantara.870@mail.ph,false
+2153be6c-2c87-44d4-b23b-5d700dd81625,PHL-000871-3054,Bea,Mendoza,Salazar,1990-07-26,FEMALE,MARRIED,448 Burgos Street,Bigaan,Unisan,Quezon,+639221469235,citizen.bea.salazar.871@mail.ph,true
+0d096fd6-0cfa-4b25-8f04-c93530e25afe,PHL-000872-5073,Imelda,De Castro,Vergara,1990-04-23,MALE,MARRIED,555 Del Pilar Drive,Santa Maria,Unisan,Quezon,+639352374626,citizen.imelda.vergara.872@mail.ph,true
+65cafd38-1ee3-4397-b2aa-57eed65951d7,PHL-000873-6524,Marites,Rivera,Lopez,1990-12-07,FEMALE,SEPARATED,735 Magsaysay Road,Tagumpay,Unisan,Quezon,+639226944549,citizen.marites.lopez.873@mail.ph,true
+2c8b7fe2-beb6-45f5-9c1a-c4599ba12cc7,PHL-000874-1698,Noel,Cruz,Corpuz,1980-09-04,MALE,MARRIED,362 Bonifacio Boulevard,Poblacion,Unisan,Quezon,+639351485202,citizen.noel.corpuz.874@mail.ph,true
+5c0c8188-020e-4dd4-a68f-60e1ef98f6a7,PHL-000875-5332,Lourdes,Villalon,Lopez,1986-01-13,FEMALE,SINGLE,273 Quezon Highway,Kalilayan,Unisan,Quezon,+639207993240,citizen.lourdes.lopez.875@mail.ph,true
+ce01a34d-660a-48d3-ae00-7df3d33ecb0d,PHL-000876-7382,Ana,De Castro,Flores,1992-03-23,MALE,MARRIED,226 Del Pilar Drive,Silangan,Unisan,Quezon,+639563661839,citizen.ana.flores.876@mail.ph,true
+2f29fd9f-f460-4579-ba1c-4fa4ecea195b,PHL-000877-5009,Liza,Manalo,Sarmiento,1990-12-13,FEMALE,MARRIED,922 Mabini Avenue,Malabanban,Unisan,Quezon,+639951466620,citizen.liza.sarmiento.877@mail.ph,true
+7494b5d1-8dea-4ce2-8df5-d1c52229e778,PHL-000878-6700,Lourdes,Aquino,Villalon,1977-05-14,MALE,SEPARATED,540 Burgos Street,Tubigan,Unisan,Quezon,+639225889495,citizen.lourdes.villalon.878@mail.ph,true
+fde7fb10-7d3b-4a28-978c-24008e471578,PHL-000879-4743,Salvador,Santos,Villaruel,1993-02-03,FEMALE,SINGLE,551 Luna Street,Punta,Unisan,Quezon,+639207949075,citizen.salvador.villaruel.879@mail.ph,true
+d11d64e6-52ab-484c-948d-2c89d1450d56,PHL-000880-1960,Christine,Corpuz,Villalon,1963-12-24,MALE,SINGLE,295 Quezon Highway,Ilayang Yuni,Unisan,Quezon,+639177148835,citizen.christine.villalon.880@mail.ph,false
+a938b622-10c5-404c-8721-17c377421864,PHL-000881-3993,Salvador,Mendoza,Reyes,1973-02-21,FEMALE,WIDOWED,228 Malvar Street,San Isidro,Unisan,Quezon,+639228742438,citizen.salvador.reyes.881@mail.ph,true
+dcce2f06-b47d-431b-8ca6-7ea99ffdd2d7,PHL-000882-8144,Fernando,Domingo,Fernandez,1990-07-03,MALE,MARRIED,251 Aquino Extension,Alupay,Unisan,Quezon,+639477344438,citizen.fernando.fernandez.882@mail.ph,true
+582d47fa-7072-4f3e-969c-0030710b2822,PHL-000883-7066,Michelle,Villalon,Tolentino,1969-09-21,FEMALE,MARRIED,61 Aquino Extension,Mabini,Unisan,Quezon,+639473262674,citizen.michelle.tolentino.883@mail.ph,true
+56a75c8f-eaf4-4c67-8dd2-aa001bd46162,PHL-000884-8126,Maria,Tolentino,Sarmiento,2000-03-13,MALE,WIDOWED,67 Aquino Extension,Ilayang Yuni,Unisan,Quezon,+639356507591,citizen.maria.sarmiento.884@mail.ph,true
+53e7a49f-ba1f-4609-88c4-e6d555c41627,PHL-000885-5200,Liza,Aquino,Torres,1974-12-10,FEMALE,MARRIED,60 Mabini Avenue,Kalilayan,Unisan,Quezon,+639271101500,citizen.liza.torres.885@mail.ph,true
+f9f9d6ad-76d4-43a5-875b-7d6696608cf5,PHL-000886-8326,Rowena,Reyes,Gonzales,1999-11-10,MALE,WIDOWED,975 Burgos Street,Punta,Unisan,Quezon,+639561918034,citizen.rowena.gonzales.886@mail.ph,true
+990df5fd-cc28-4b5c-bdc9-07e1bd48be10,PHL-000887-7520,Carlos,Fernandez,Villaruel,1988-04-27,FEMALE,WIDOWED,788 Del Pilar Drive,Santo Niño,Unisan,Quezon,+639352466230,citizen.carlos.villaruel.887@mail.ph,true
+4fec2978-0f13-4c80-99f2-aa57ae8da111,PHL-000888-5305,Jasmine,Rivera,Torres,1976-07-21,MALE,SEPARATED,765 Agoncillo Way,Ilayang Yuni,Unisan,Quezon,+639181682015,citizen.jasmine.torres.888@mail.ph,true
+1b68776c-315c-4b8f-993a-f89497e11e6a,PHL-000889-4398,Ramon,Morales,Cruz,1972-02-21,FEMALE,MARRIED,208 Malvar Street,Santo Niño,Unisan,Quezon,+639186626361,citizen.ramon.cruz.889@mail.ph,true
+caad2527-9571-465c-827d-6171ec819f95,PHL-000890-4385,Carlos,Reyes,Salazar,1962-03-02,MALE,SINGLE,558 Luna Street,San Roque,Unisan,Quezon,+639172034151,citizen.carlos.salazar.890@mail.ph,false
+62a023c6-c292-4333-978f-095645ee66cc,PHL-000891-8491,Marites,Ocampo,Mercado,2003-03-10,FEMALE,WIDOWED,206 Agoncillo Way,Ibabang Yuni,Unisan,Quezon,+639771683652,citizen.marites.mercado.891@mail.ph,true
+444b3d79-ea3c-4cd7-ab67-07a7d8ff40e7,PHL-000892-6139,Gerardo,Cruz,Rivera,1990-01-18,MALE,WIDOWED,979 Mabini Avenue,Mabini,Unisan,Quezon,+639206669011,citizen.gerardo.rivera.892@mail.ph,true
+3472cd3a-c49f-4413-99c6-af4597c99b07,PHL-000893-6388,Ramon,Sarmiento,Villalon,1992-01-05,FEMALE,SEPARATED,125 Luna Street,Mabini,Unisan,Quezon,+639185709956,citizen.ramon.villalon.893@mail.ph,true
+5784918c-11e7-4833-a058-e3806e6d9013,PHL-000894-9253,Michelle,Corpuz,Garcia,1967-11-17,MALE,SEPARATED,50 San Pedro Street,Ibabang Yuni,Unisan,Quezon,+639357066717,citizen.michelle.garcia.894@mail.ph,true
+3be890bd-a886-4436-a969-aa17164fd759,PHL-000895-8538,Jasmine,Mercado,Ocampo,1994-09-11,FEMALE,WIDOWED,36 Aquino Extension,Santo Niño,Unisan,Quezon,+639352031258,citizen.jasmine.ocampo.895@mail.ph,true
+1b66288d-59b7-4926-a2d0-fd1c736ba420,PHL-000896-3443,Salvador,Garcia,Ocampo,1973-12-24,MALE,MARRIED,864 Rizal Street,Punta,Unisan,Quezon,+639224964745,citizen.salvador.ocampo.896@mail.ph,true
+fb376385-b202-4aa0-8b20-d41fe165623c,PHL-000897-7068,Juan,Ramos,Domingo,2000-12-08,FEMALE,MARRIED,467 Mabini Avenue,Mabini,Unisan,Quezon,+639956560428,citizen.juan.domingo.897@mail.ph,true
+427efd2f-7365-41bd-b3d8-61cd56533aa6,PHL-000898-7972,Angel,Vergara,Villalon,1975-07-26,MALE,SINGLE,332 San Pedro Street,Poblacion,Unisan,Quezon,+639955033402,citizen.angel.villalon.898@mail.ph,true
+3b882d94-8a51-404e-9ead-871ad94e1b24,PHL-000899-9137,Aileen,Garcia,Villaruel,2003-11-07,FEMALE,WIDOWED,191 San Pedro Street,Ilayang Yuni,Unisan,Quezon,+639565373801,citizen.aileen.villaruel.899@mail.ph,true
+8946a9fd-fe28-450a-89db-f64ce63d3cde,PHL-000900-1516,Corazon,Manalo,Del Rosario,1979-12-26,MALE,WIDOWED,742 Burgos Street,Alupay,Unisan,Quezon,+639356838027,citizen.corazon.del.rosario.900@mail.ph,false
+b706fd0b-3240-44e8-8346-ebb6b0dc2dde,PHL-000901-7743,Aileen,Navarro,De Castro,1986-07-24,FEMALE,SINGLE,893 Aquino Extension,Ilayang Yuni,Unisan,Quezon,+639272633188,citizen.aileen.de.castro.901@mail.ph,true
+ecf13fb9-5335-4a81-a455-c006ae5c1a29,PHL-000902-1323,Enrique,Domingo,Ramos,1962-02-25,MALE,SINGLE,902 Del Pilar Drive,Kalilayan,Unisan,Quezon,+639227792902,citizen.enrique.ramos.902@mail.ph,true
+f1186efc-336d-4b7b-81e8-0ac621599c99,PHL-000903-4691,Rodrigo,Santos,Ramos,1974-12-14,FEMALE,WIDOWED,400 Rizal Street,Ilayang Yuni,Unisan,Quezon,+639356495666,citizen.rodrigo.ramos.903@mail.ph,true
+a81f0411-556d-4043-8970-296d3af0d656,PHL-000904-6564,Manuel,Navarro,De Castro,1983-10-25,MALE,WIDOWED,363 Agoncillo Way,Silangan,Unisan,Quezon,+639358550040,citizen.manuel.de.castro.904@mail.ph,true
+598c95f7-7c26-40f1-8033-561e6bdf30ff,PHL-000905-4623,Leandro,Villanueva,Bautista,1975-04-07,FEMALE,MARRIED,168 Luna Street,Muliguin,Unisan,Quezon,+639208025428,citizen.leandro.bautista.905@mail.ph,true
+f8d811d5-2979-4a08-89cb-28aad5ef93ca,PHL-000906-7643,Gabriel,Cruz,Villanueva,1990-12-13,MALE,MARRIED,586 Malvar Street,Ibabang Yuni,Unisan,Quezon,+639178504609,citizen.gabriel.villanueva.906@mail.ph,true
+dd255d9f-0088-4853-8060-d2fc6b080f37,PHL-000907-8509,Eduardo,Tolentino,Sarmiento,1969-04-07,FEMALE,SINGLE,26 Mabini Avenue,Ilayang Yuni,Unisan,Quezon,+639473379028,citizen.eduardo.sarmiento.907@mail.ph,true
+104cc287-784e-41de-9405-37230534ff8d,PHL-000908-3797,Angel,Reyes,Domingo,1962-04-22,MALE,SINGLE,454 San Pedro Street,Ilayang Yuni,Unisan,Quezon,+639177969159,citizen.angel.domingo.908@mail.ph,true
+10c1bf25-2f6b-4598-a646-e79c79156f70,PHL-000909-7666,Aileen,Castillo,Magtibay,1999-07-04,FEMALE,SINGLE,146 Luna Street,Alupay,Unisan,Quezon,+639182406712,citizen.aileen.magtibay.909@mail.ph,true
+1f976a6b-a5f0-4a40-932a-a2e80654bc21,PHL-000910-9447,Francisco,Tolentino,Ramos,1978-05-24,MALE,WIDOWED,280 Mabini Avenue,Alupay,Unisan,Quezon,+639171963363,citizen.francisco.ramos.910@mail.ph,false
+8514befa-dbef-4cbe-a081-1e34641bb1c5,PHL-000911-9295,Enrique,Ramos,Salazar,1985-12-11,FEMALE,MARRIED,205 San Pedro Street,Alupay,Unisan,Quezon,+639181589403,citizen.enrique.salazar.911@mail.ph,true
+f13d3168-bc2d-4520-a6c9-c1889d4e9faa,PHL-000912-5077,Eduardo,Castillo,Gonzales,1986-04-23,MALE,SEPARATED,669 Quezon Highway,Tubigan,Unisan,Quezon,+639472832337,citizen.eduardo.gonzales.912@mail.ph,true
+56c5309a-d0f2-48a0-972e-c5827c711993,PHL-000913-1866,Renato,Domingo,Castillo,1995-10-16,FEMALE,SINGLE,833 Agoncillo Way,Santo Niño,Unisan,Quezon,+639228846785,citizen.renato.castillo.913@mail.ph,true
+cdaa074b-f080-4a07-900c-54ddae93ea6f,PHL-000914-4720,Lourdes,Garcia,Del Rosario,1967-11-23,MALE,MARRIED,530 Bonifacio Boulevard,Punta,Unisan,Quezon,+639171747731,citizen.lourdes.del.rosario.914@mail.ph,true
+0822ca8a-dcc2-4098-8e17-70addb70cf1c,PHL-000915-2228,Christine,Reyes,Morales,2002-05-17,FEMALE,SINGLE,525 Luna Street,Muliguin,Unisan,Quezon,+639957297966,citizen.christine.morales.915@mail.ph,true
+55f7debc-e740-4236-a492-f14f380ecfe9,PHL-000916-2504,Ramon,Torres,Aquino,1985-12-06,MALE,MARRIED,818 Agoncillo Way,Tubigan,Unisan,Quezon,+639186443769,citizen.ramon.aquino.916@mail.ph,true
+7a2901a9-039c-4409-a542-613029cf1436,PHL-000917-3137,Noel,Lopez,Mendoza,2002-02-14,FEMALE,SEPARATED,585 Del Pilar Drive,Mabini,Unisan,Quezon,+639952012562,citizen.noel.mendoza.917@mail.ph,true
+9a6305fa-8261-4f8f-8fdc-be713a58efaf,PHL-000918-7967,Imelda,Mercado,Corpuz,1973-10-21,MALE,WIDOWED,923 Magsaysay Road,Ilayang Yuni,Unisan,Quezon,+639565435710,citizen.imelda.corpuz.918@mail.ph,true
+6524f4b5-ea6f-464a-be4c-10ba674726e4,PHL-000919-9354,Grace,De Castro,Torres,1992-01-11,FEMALE,SEPARATED,608 Aquino Extension,San Isidro,Unisan,Quezon,+639957988988,citizen.grace.torres.919@mail.ph,true
+106d6d2a-6feb-4a04-a8c6-3c0cbd5bbfba,PHL-000920-6106,Rodrigo,Castillo,Reyes,1989-03-20,MALE,SINGLE,100 Quezon Highway,Poblacion,Unisan,Quezon,+639475707935,citizen.rodrigo.reyes.920@mail.ph,false
+74bfe59c-a342-43b1-a8ae-01426197bd63,PHL-000921-6616,Aileen,Villaruel,Aquino,1977-06-09,FEMALE,SEPARATED,462 Quezon Highway,San Roque,Unisan,Quezon,+639774065828,citizen.aileen.aquino.921@mail.ph,true
+c1420ddf-ffea-48d1-9096-d0cb40b641e6,PHL-000922-8968,Ana,Ocampo,Castillo,1964-03-11,MALE,MARRIED,164 Malvar Street,Tagumpay,Unisan,Quezon,+639478798021,citizen.ana.castillo.922@mail.ph,true
+6282b972-fe4a-42d5-bf94-21027c91ef55,PHL-000923-3562,Teresa,Tolentino,Ocampo,1983-02-28,FEMALE,SINGLE,600 Bonifacio Boulevard,Mabini,Unisan,Quezon,+639181712745,citizen.teresa.ocampo.923@mail.ph,true
+605e9d40-b809-45fa-a9ae-24c8f802f8ce,PHL-000924-1155,Mark,Fernandez,Vergara,2001-03-16,MALE,SEPARATED,276 Del Pilar Drive,Santa Maria,Unisan,Quezon,+639563159217,citizen.mark.vergara.924@mail.ph,true
+deb19c9f-5c71-4d40-b87c-30b064b1ef88,PHL-000925-3055,Danilo,Del Rosario,Padilla,1992-12-20,FEMALE,MARRIED,752 Malvar Street,Poblacion,Unisan,Quezon,+639208350933,citizen.danilo.padilla.925@mail.ph,true
+107630eb-c228-4aaa-8ce0-e074672d0bac,PHL-000926-8029,Jasmine,Torres,Tolentino,1971-01-21,MALE,SINGLE,228 Magsaysay Road,San Isidro,Unisan,Quezon,+639952267071,citizen.jasmine.tolentino.926@mail.ph,true
+b53280cd-8025-4d1f-96d4-481f636856a4,PHL-000927-9825,Francisco,Mendoza,Castillo,2002-06-16,FEMALE,SINGLE,884 Malvar Street,Poblacion,Unisan,Quezon,+639209413220,citizen.francisco.castillo.927@mail.ph,true
+c0bf93cf-c192-45b4-a990-c4cfe0596aba,PHL-000928-7605,Francisco,Vergara,Fernandez,1993-05-13,MALE,MARRIED,553 Bonifacio Boulevard,Silangan,Unisan,Quezon,+639201717000,citizen.francisco.fernandez.928@mail.ph,true
+b5ba2ab5-b7de-40f4-8993-a8b8f839ae30,PHL-000929-6533,Gerardo,Lopez,Domingo,1983-10-26,FEMALE,MARRIED,464 Rizal Street,Santa Maria,Unisan,Quezon,+639188234233,citizen.gerardo.domingo.929@mail.ph,true
+be3ed58d-b06f-4f9a-882e-6e10d542814a,PHL-000930-7423,Salvador,Corpuz,Ocampo,1980-08-03,MALE,SEPARATED,893 Aquino Extension,Tubigan,Unisan,Quezon,+639562849030,citizen.salvador.ocampo.930@mail.ph,false
+fec1be85-11a6-4650-93bc-f25e53251bda,PHL-000931-4322,Kathryn,Lopez,Villalon,1987-10-09,FEMALE,SINGLE,664 Rizal Street,San Roque,Unisan,Quezon,+639359496409,citizen.kathryn.villalon.931@mail.ph,true
+7ba64290-204e-46d2-8f75-997c9a22dbfb,PHL-000932-3196,Marites,Mercado,Rivera,1997-07-02,MALE,MARRIED,890 Burgos Street,Tagumpay,Unisan,Quezon,+639352967174,citizen.marites.rivera.932@mail.ph,true
+fbbba91b-b6c4-4e13-9498-f1b2639c9e44,PHL-000933-4024,Fernando,Reyes,Salazar,1987-12-03,FEMALE,MARRIED,469 San Pedro Street,Ilayang Yuni,Unisan,Quezon,+639477643531,citizen.fernando.salazar.933@mail.ph,true
+32466520-4ae8-4d20-8303-263f093b9a7d,PHL-000934-6383,Lourdes,Cruz,Villanueva,1965-03-26,MALE,MARRIED,556 Magsaysay Road,Santo Niño,Unisan,Quezon,+639357674538,citizen.lourdes.villanueva.934@mail.ph,true
+c627c839-8862-40df-9946-29a345cff294,PHL-000935-4786,Fernando,Sarmiento,Salazar,2005-01-24,FEMALE,SINGLE,494 Del Pilar Drive,Ilayang Yuni,Unisan,Quezon,+639184953795,citizen.fernando.salazar.935@mail.ph,true
+73b7e097-cdb8-4cbd-aae4-dfb768c8485d,PHL-000936-5238,Grace,Manalo,Villanueva,1986-02-04,MALE,MARRIED,976 Aquino Extension,Bigaan,Unisan,Quezon,+639205394130,citizen.grace.villanueva.936@mail.ph,true
+88bd2992-a4b0-4f3c-801e-974c95f8558e,PHL-000937-4196,Noel,Ramos,Ocampo,1983-08-01,FEMALE,SEPARATED,372 San Pedro Street,Kalilayan,Unisan,Quezon,+639956331401,citizen.noel.ocampo.937@mail.ph,true
+8b8cd0b3-e277-49a9-af79-5d4d80da3348,PHL-000938-7796,Patricia,Tolentino,Manalo,1978-07-11,MALE,SEPARATED,70 Rizal Street,Alupay,Unisan,Quezon,+639352061755,citizen.patricia.manalo.938@mail.ph,true
+1ea95469-892b-4ef2-bfb6-fe6bd59408a9,PHL-000939-2230,Renato,Gonzales,Manalo,1968-02-26,FEMALE,MARRIED,380 Magsaysay Road,Pag-asa,Unisan,Quezon,+639772602541,citizen.renato.manalo.939@mail.ph,true
+fed2ec01-ea84-43a7-9a88-f7d06bc29c7d,PHL-000940-2423,Dominic,Sarmiento,Padilla,1998-02-14,MALE,WIDOWED,278 Malvar Street,Tubigan,Unisan,Quezon,+639271429573,citizen.dominic.padilla.940@mail.ph,false
+06461c2f-4669-4e97-8a50-bcac4ce391f0,PHL-000941-5253,Aileen,Magtibay,Gonzales,1964-06-03,FEMALE,WIDOWED,431 Agoncillo Way,Muliguin,Unisan,Quezon,+639477952032,citizen.aileen.gonzales.941@mail.ph,true
+c1d59028-cc94-4925-8ec1-cea35d75ae46,PHL-000942-6258,Salvador,Salazar,Torres,1984-10-10,MALE,SEPARATED,325 Bonifacio Boulevard,Mabini,Unisan,Quezon,+639778189707,citizen.salvador.torres.942@mail.ph,true
+70103eb5-f736-45a4-af4e-dd8a425686e2,PHL-000943-6916,Rowena,Morales,Torres,1985-01-08,FEMALE,WIDOWED,556 Rizal Street,San Roque,Unisan,Quezon,+639955563284,citizen.rowena.torres.943@mail.ph,true
+f2f77e05-9798-4c8c-8dfb-1fcfd1829775,PHL-000944-9799,Grace,Villanueva,Villanueva,1987-11-26,MALE,SINGLE,962 Aquino Extension,San Isidro,Unisan,Quezon,+639184227989,citizen.grace.villanueva.944@mail.ph,true
+71613e11-dca2-4674-b882-a070516e8228,PHL-000945-6998,Liza,Villanueva,Bautista,1963-05-23,FEMALE,SEPARATED,20 Mabini Avenue,San Isidro,Unisan,Quezon,+639178220490,citizen.liza.bautista.945@mail.ph,true
+0f360f05-bc9f-4628-a2dd-4c915bfff97a,PHL-000946-5758,Kathryn,Mercado,Salazar,1981-03-03,MALE,WIDOWED,735 Luna Street,Mabini,Unisan,Quezon,+639278271371,citizen.kathryn.salazar.946@mail.ph,true
+99a7e313-1b0e-4a02-9d76-92de81683320,PHL-000947-2927,Jose,Villaruel,Magtibay,1981-04-06,FEMALE,WIDOWED,610 Mabini Avenue,Kalilayan,Unisan,Quezon,+639356292563,citizen.jose.magtibay.947@mail.ph,true
+3e8f07a2-12ed-403f-98d8-d0aa43941385,PHL-000948-5208,Christine,Castillo,Ramos,1976-06-11,MALE,WIDOWED,975 Quezon Highway,Silangan,Unisan,Quezon,+639477936137,citizen.christine.ramos.948@mail.ph,true
+a20510fe-ea46-4d5d-8dc9-32567a22ff9c,PHL-000949-7814,Francisco,Reyes,Garcia,2004-11-19,FEMALE,MARRIED,197 Malvar Street,Santo Niño,Unisan,Quezon,+639472399073,citizen.francisco.garcia.949@mail.ph,true
+951464dc-9276-477f-908a-24f3db57359d,PHL-000950-1204,Salvador,Fernandez,Mendoza,1990-04-25,MALE,WIDOWED,478 San Pedro Street,San Roque,Unisan,Quezon,+639472110672,citizen.salvador.mendoza.950@mail.ph,false
+c956d0bb-8ddb-47df-b145-c4c4eba32140,PHL-000951-8069,Bea,Flores,Navarro,2002-06-18,FEMALE,WIDOWED,134 Quezon Highway,Tubigan,Unisan,Quezon,+639478529422,citizen.bea.navarro.951@mail.ph,true
+8cc0c241-8668-45c6-9221-d388d3b6d8b0,PHL-000952-3079,Alden,Reyes,Navarro,1967-11-15,MALE,WIDOWED,697 Aquino Extension,Ilayang Yuni,Unisan,Quezon,+639472586460,citizen.alden.navarro.952@mail.ph,true
+2285f2cd-f516-413f-ab65-866d53f290f7,PHL-000953-7708,Francisco,Alcantara,Cruz,1993-12-22,FEMALE,SEPARATED,278 Magsaysay Road,Balanacan,Unisan,Quezon,+639357189025,citizen.francisco.cruz.953@mail.ph,true
+bce660db-2535-4751-92b7-6c9c4af50f67,PHL-000954-8836,Ramon,Tolentino,Fernandez,1990-04-28,MALE,SINGLE,533 Mabini Avenue,Kalilayan,Unisan,Quezon,+639952105565,citizen.ramon.fernandez.954@mail.ph,true
+06f79b93-dc83-4dcc-8f9b-b1d453e4a66d,PHL-000955-9306,Manuel,Corpuz,Villaruel,1974-07-16,FEMALE,SINGLE,452 Del Pilar Drive,Ibabang Yuni,Unisan,Quezon,+639778188244,citizen.manuel.villaruel.955@mail.ph,true
+6c079fd8-30ab-406b-872e-227437095268,PHL-000956-3977,Gerardo,Morales,Reyes,2002-03-11,MALE,MARRIED,144 Del Pilar Drive,San Isidro,Unisan,Quezon,+639228562893,citizen.gerardo.reyes.956@mail.ph,true
+fb22e063-9c4b-44cc-a51e-8ea833ed0318,PHL-000957-4256,Jose,Aquino,Garcia,1979-01-26,FEMALE,SEPARATED,445 Agoncillo Way,Alupay,Unisan,Quezon,+639184848790,citizen.jose.garcia.957@mail.ph,true
+2aeb4268-44d3-43d9-b9bb-fdd33b4a4a7c,PHL-000958-1328,Janice,Sarmiento,Garcia,1976-04-22,MALE,MARRIED,33 Del Pilar Drive,Bigaan,Unisan,Quezon,+639277541726,citizen.janice.garcia.958@mail.ph,true
+910f2fea-9965-46ba-ab50-6618d630f813,PHL-000959-8042,Corazon,Salazar,Villanueva,1973-06-20,FEMALE,SINGLE,570 Mabini Avenue,Ibabang Yuni,Unisan,Quezon,+639229825329,citizen.corazon.villanueva.959@mail.ph,true
+b219c596-e453-4067-8c77-ca73d68bc104,PHL-000960-2347,Gabriel,Vergara,Garcia,1974-08-24,MALE,SEPARATED,422 Del Pilar Drive,Mabini,Unisan,Quezon,+639955904954,citizen.gabriel.garcia.960@mail.ph,false
+f37a3e9d-6400-4337-805e-c54f5ac568e2,PHL-000961-3340,Mark,Corpuz,Corpuz,1983-12-13,FEMALE,MARRIED,957 Del Pilar Drive,Pag-asa,Unisan,Quezon,+639354646833,citizen.mark.corpuz.961@mail.ph,true
+e56348a8-7107-4bb4-a2b2-167f6388b4b0,PHL-000962-7176,Vicente,Padilla,Morales,1965-02-22,MALE,SEPARATED,341 Malvar Street,Bigaan,Unisan,Quezon,+639779560183,citizen.vicente.morales.962@mail.ph,true
+4be17454-bd76-40b4-bb42-195b59c5f41b,PHL-000963-6889,Fernando,Ocampo,Vergara,1967-10-09,FEMALE,SINGLE,595 Aquino Extension,Silangan,Unisan,Quezon,+639569507673,citizen.fernando.vergara.963@mail.ph,true
+a9ac5651-2e2f-4b28-a400-952fad681a2b,PHL-000964-7223,Liza,Domingo,Sarmiento,1992-03-05,MALE,SINGLE,807 Agoncillo Way,Silangan,Unisan,Quezon,+639772241261,citizen.liza.sarmiento.964@mail.ph,true
+a2cf67b5-d655-4745-97e8-7ecd5e4fb02b,PHL-000965-9810,Rafael,Bautista,Del Rosario,1984-03-04,FEMALE,SINGLE,686 Quezon Highway,Poblacion,Unisan,Quezon,+639205709002,citizen.rafael.del.rosario.965@mail.ph,true
+215a8a08-050e-4d56-a024-a2d3988335c8,PHL-000966-3816,Fernando,Salazar,Vergara,1973-01-20,MALE,SEPARATED,35 Burgos Street,Santa Maria,Unisan,Quezon,+639954233580,citizen.fernando.vergara.966@mail.ph,true
+dcfe5b6f-b2bf-4b9e-b79b-37a71faa6a08,PHL-000967-2686,Janice,Rivera,Garcia,2001-09-09,FEMALE,SINGLE,612 Rizal Street,Tagumpay,Unisan,Quezon,+639569698192,citizen.janice.garcia.967@mail.ph,true
+60131151-aaba-4374-83ca-ca2eebae7c2b,PHL-000968-9507,Patricia,Del Rosario,Vergara,1972-03-14,MALE,SINGLE,916 Rizal Street,Balanacan,Unisan,Quezon,+639358978728,citizen.patricia.vergara.968@mail.ph,true
+91418628-c657-4db9-a78c-d6584a4ead94,PHL-000969-4395,Ana,Sarmiento,Castillo,2004-11-08,FEMALE,MARRIED,306 Mabini Avenue,Ilayang Yuni,Unisan,Quezon,+639174710923,citizen.ana.castillo.969@mail.ph,true
+04c242ed-2d1e-472f-bc9c-cce959a123b7,PHL-000970-7461,Francisco,Flores,Domingo,1971-04-01,MALE,MARRIED,777 Burgos Street,Ibabang Yuni,Unisan,Quezon,+639475627047,citizen.francisco.domingo.970@mail.ph,false
+827c8561-f011-4a6f-9b5d-30e1d14782a7,PHL-000971-8827,Christine,Cruz,Bautista,1999-06-07,FEMALE,MARRIED,461 San Pedro Street,Kalilayan,Unisan,Quezon,+639172581185,citizen.christine.bautista.971@mail.ph,true
+0be637f5-76fb-496d-a3a1-c6284fde1f44,PHL-000972-5834,Janice,Villaruel,Torres,1987-10-14,MALE,SEPARATED,481 Luna Street,Balanacan,Unisan,Quezon,+639185229364,citizen.janice.torres.972@mail.ph,true
+bb86de8a-1306-4f5c-8094-7dd2505b73d7,PHL-000973-1768,Teresa,Bautista,Villaruel,1977-09-27,FEMALE,MARRIED,67 San Pedro Street,San Roque,Unisan,Quezon,+639171246873,citizen.teresa.villaruel.973@mail.ph,true
+4f3ff61b-8df3-437f-a19f-b353fd990056,PHL-000974-5470,Ramon,Flores,Navarro,2005-06-07,MALE,SEPARATED,901 Aquino Extension,Tagumpay,Unisan,Quezon,+639772846087,citizen.ramon.navarro.974@mail.ph,true
+28654b11-dc31-4d49-a9ef-117a9d23c429,PHL-000975-2300,Noel,Navarro,Santos,1979-01-17,FEMALE,WIDOWED,962 Luna Street,Santa Maria,Unisan,Quezon,+639471241327,citizen.noel.santos.975@mail.ph,true
+59762f00-25c2-4c13-8bdb-508fd2af2105,PHL-000976-7634,Danilo,Garcia,Flores,1999-08-06,MALE,WIDOWED,221 San Pedro Street,Ilayang Yuni,Unisan,Quezon,+639189274523,citizen.danilo.flores.976@mail.ph,true
+8ef9dcc7-5624-4750-bf6b-613edd3d717d,PHL-000977-6626,Juan,Flores,Castillo,1996-07-10,FEMALE,MARRIED,623 Bonifacio Boulevard,Malabanban,Unisan,Quezon,+639181332995,citizen.juan.castillo.977@mail.ph,true
+c9be1dec-d988-4356-b11c-396a99c2e10e,PHL-000978-3355,Liza,Rivera,Del Rosario,1999-09-12,MALE,MARRIED,922 San Pedro Street,Kalilayan,Unisan,Quezon,+639771667513,citizen.liza.del.rosario.978@mail.ph,true
+0a121c48-68d4-4ba3-af42-3e66718d0a0d,PHL-000979-3968,Jasmine,Domingo,Domingo,1990-02-03,FEMALE,SINGLE,828 Aquino Extension,Ibabang Yuni,Unisan,Quezon,+639774930532,citizen.jasmine.domingo.979@mail.ph,true
+28ac8573-0532-46c0-8fa3-cb87f187f104,PHL-000980-2116,Ana,Bautista,Torres,1982-11-28,MALE,SEPARATED,966 Quezon Highway,Alupay,Unisan,Quezon,+639957944370,citizen.ana.torres.980@mail.ph,false
+0854bdaf-5091-462f-92f0-615e5bc5a38f,PHL-000981-2932,Salvador,De Castro,Magtibay,1973-05-01,FEMALE,MARRIED,166 Quezon Highway,Tubigan,Unisan,Quezon,+639187065946,citizen.salvador.magtibay.981@mail.ph,true
+14f13ea6-e0a6-4034-8351-d526d5c08c64,PHL-000982-9743,Michelle,Villalon,Del Rosario,1962-01-07,MALE,SINGLE,94 Del Pilar Drive,Ibabang Yuni,Unisan,Quezon,+639185765218,citizen.michelle.del.rosario.982@mail.ph,true
+5ce9be50-79d5-44df-9c81-5d11966fea45,PHL-000983-9073,Rosanna,Mercado,Gonzales,2004-07-03,FEMALE,WIDOWED,497 Luna Street,Tagumpay,Unisan,Quezon,+639229171405,citizen.rosanna.gonzales.983@mail.ph,true
+6e714f22-1b94-4931-9ce5-a483e3cdfe46,PHL-000984-4109,Maria,Villaruel,Ocampo,1968-02-13,MALE,SINGLE,348 Malvar Street,Santo Niño,Unisan,Quezon,+639203847726,citizen.maria.ocampo.984@mail.ph,true
+70777130-0aea-4c84-8520-274e8a7530d4,PHL-000985-2238,Lourdes,Ocampo,Sarmiento,1983-03-18,FEMALE,SINGLE,153 Mabini Avenue,San Isidro,Unisan,Quezon,+639221421594,citizen.lourdes.sarmiento.985@mail.ph,true
+4af04098-01c6-4b33-a72e-6d72371960b6,PHL-000986-8747,Gerardo,Flores,Corpuz,1991-02-24,MALE,SINGLE,48 Del Pilar Drive,Mabini,Unisan,Quezon,+639173748789,citizen.gerardo.corpuz.986@mail.ph,true
+229c62b8-82de-41f6-8780-3ff1d7075ee4,PHL-000987-4743,Jose,Gonzales,Lopez,1981-10-27,FEMALE,SEPARATED,188 Rizal Street,Alupay,Unisan,Quezon,+639958405802,citizen.jose.lopez.987@mail.ph,true
+927ad698-b175-416e-91eb-c857b7276094,PHL-000988-2298,Alden,Cruz,Bautista,1993-01-19,MALE,MARRIED,911 Mabini Avenue,Alupay,Unisan,Quezon,+639775591388,citizen.alden.bautista.988@mail.ph,true
+aa473a68-e493-4193-963b-ece847e10b21,PHL-000989-9278,Christine,Mercado,Torres,1990-12-04,FEMALE,SINGLE,362 Mabini Avenue,Silangan,Unisan,Quezon,+639471395389,citizen.christine.torres.989@mail.ph,true
+623c7b71-fec9-46b8-837d-d16f0346137d,PHL-000990-7612,Enrique,Salazar,Vergara,1985-07-08,MALE,MARRIED,75 Agoncillo Way,Bigaan,Unisan,Quezon,+639779762705,citizen.enrique.vergara.990@mail.ph,false
+85f0497d-ef39-4cb3-bcee-859e1c382e22,PHL-000991-5076,Alden,Garcia,De Castro,1999-02-23,FEMALE,WIDOWED,621 Rizal Street,Ilayang Yuni,Unisan,Quezon,+639187949856,citizen.alden.de.castro.991@mail.ph,true
+17353649-0753-4422-ae6c-294fa0e2860b,PHL-000992-5650,Liza,Flores,Aquino,1989-08-20,MALE,SINGLE,380 Magsaysay Road,Mabini,Unisan,Quezon,+639567919512,citizen.liza.aquino.992@mail.ph,true
+7e1a5fce-8aa3-4ed0-a58d-45bc8809e483,PHL-000993-8354,Salvador,Mercado,Ramos,1962-09-21,FEMALE,SEPARATED,424 Malvar Street,Tubigan,Unisan,Quezon,+639353309580,citizen.salvador.ramos.993@mail.ph,true
+b7065932-5fd8-41a8-9f85-bf9737070843,PHL-000994-7275,Janice,Del Rosario,Reyes,1995-06-01,MALE,SINGLE,537 Bonifacio Boulevard,Santa Maria,Unisan,Quezon,+639278389715,citizen.janice.reyes.994@mail.ph,true
+d66dd5dc-d73e-42b5-816c-3f47293bd68e,PHL-000995-2043,Angel,Aquino,Sarmiento,1997-07-01,FEMALE,WIDOWED,509 Agoncillo Way,Alupay,Unisan,Quezon,+639183138904,citizen.angel.sarmiento.995@mail.ph,true
+f109fd07-0f83-4ac2-830e-a38f3b9a6c02,PHL-000996-6848,Janice,Villalon,Villanueva,1980-03-19,MALE,SEPARATED,937 Malvar Street,Ibabang Yuni,Unisan,Quezon,+639272756918,citizen.janice.villanueva.996@mail.ph,true
+04d64fca-409c-4e43-8747-f8f432eb8a4b,PHL-000997-1360,Alden,Vergara,Garcia,1994-06-19,FEMALE,WIDOWED,774 Magsaysay Road,Alupay,Unisan,Quezon,+639173200652,citizen.alden.garcia.997@mail.ph,true
+74c515b3-d788-4d69-9837-e3cb7dea7b08,PHL-000998-9677,Rowena,Mercado,Villaruel,1962-08-05,MALE,SEPARATED,30 San Pedro Street,Ilayang Yuni,Unisan,Quezon,+639203096268,citizen.rowena.villaruel.998@mail.ph,true
+c9aa894f-553b-4f46-9a6f-4e61ccbaef30,PHL-000999-4961,Vicente,Aquino,Santos,1971-11-16,FEMALE,SEPARATED,191 Burgos Street,Santa Maria,Unisan,Quezon,+639278734032,citizen.vicente.santos.999@mail.ph,true
+06f8dbc1-c028-4c78-8f6d-57fafd7972f5,PHL-001000-9212,Jasmine,Rivera,Lopez,1981-01-03,MALE,SINGLE,150 Bonifacio Boulevard,Pag-asa,Unisan,Quezon,+639953461175,citizen.jasmine.lopez.1000@mail.ph,false
