@@ -16,7 +16,10 @@
     "etl:generate": "npm run generate --workspace=etl",
     "etl:import": "npm run import --workspace=etl",
     "test": "npm run test --workspace=server",
-    "test:rbac": "npm run test:rbac --workspace=server"
+    "test:rbac": "npm run test:rbac --workspace=server",
+    "test:auth": "npm run test:auth --workspace=server",
+    "test:audit": "npm run test:audit --workspace=server",
+    "test:audit-triggers": "npm run test:audit-triggers --workspace=server"
   },
   "keywords": [
     "database-administration",
@@ -31,5 +34,9 @@
   "license": "UNLICENSED",
   "devDependencies": {
     "concurrently": "^9.1.2"
+  },
+  "allowScripts": {
+    "esbuild@0.28.2": true,
+    "esbuild@0.25.12": true
   }
 }

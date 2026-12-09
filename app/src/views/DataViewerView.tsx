@@ -1,53 +1,91 @@
 import React, { useState, useEffect } from 'react';
-import { Database, Search, ChevronLeft, ChevronRight, Filter, Download } from 'lucide-react';
+import { Database, Search, ChevronLeft, ChevronRight, Filter, Download, ShieldAlert } from 'lucide-react';
+import { useAuth } from '../context/AuthContext';
 
 interface DataViewerViewProps {
   apiUrl: string;
 }
 
 export const DataViewerView: React.FC<DataViewerViewProps> = ({ apiUrl }) => {
-  const tables = [
+  const { user, authFetch } = useAuth();
+
+  const allTables = [
     'citizens', 'businesses', 'business_permits', 'departments', 'staff',
     'complaints', 'service_requests', 'facilities', 'assets', 'system_audit_logs'
   ];
 
-  const [selectedTable, setSelectedTable] = useState('citizens');
+  // RBAC Table Visibility: general_user only sees non-sensitive public reference data;
+  // application_user is blocked from system_audit_logs;
+  // dba_admin, auditor, system_developer see all tables.
+  const tables = React.useMemo(() => {
+    if (user?.role === 'general_user') {
+      return ['departments', 'facilities', 'assets'];
+    }
+    if (user?.role === 'application_user') {
+      return allTables.filter(t => t !== 'system_audit_logs');
+    }
+    return allTables;
+  }, [user?.role]);
+
+  const [selectedTable, setSelectedTable] = useState(tables[0] || 'departments');
   const [data, setData] = useState<any[]>([]);
   const [totalRecords, setTotalRecords] = useState(0);
   const [limit, setLimit] = useState(20);
   const [offset, setOffset] = useState(0);
-  const [loading, setLoading] = useState(false);
+  const [loading, setLoading] = useState(true);
+  const [submittedSearch, setSubmittedSearch] = useState('');
   const [search, setSearch] = useState('');
+  const [error, setError] = useState<string | null>(null);
+
+  useEffect(() => {
+    if (!tables.includes(selectedTable)) {
+      setSelectedTable(tables[0] || 'departments');
+    }
+  }, [tables, selectedTable]);
 
   const fetchData = async () => {
     setLoading(true);
+    setError(null);
     try {
-      const res = await fetch(`${apiUrl}/api/data/${selectedTable}?limit=${limit}&offset=${offset}&search=${encodeURIComponent(search)}`);
+      const res = await authFetch(`${apiUrl}/api/data/${selectedTable}?limit=${limit}&offset=${offset}&search=${encodeURIComponent(submittedSearch)}`);
       const json = await res.json();
-      if (json.data) {
-        setData(json.data);
+      if (res.ok) {
+        setData(json.data || []);
         setTotalRecords(json.total_records || 0);
+      } else {
+        setError(json.error || 'Failed to fetch table records');
+        setData([]);
       }
-    } catch (err) {
-      console.error('Failed to fetch table data', err);
+    } catch (err: any) {
+      setError('Connection error: ' + err.message);
+      setData([]);
     } finally {
       setLoading(false);
     }
   };
 
   useEffect(() => {
-    setOffset(0);
     fetchData();
-  }, [selectedTable, limit]);
-
-  useEffect(() => {
-    fetchData();
-  }, [offset]);
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [selectedTable, limit, offset, submittedSearch]);
 
   const columns = data.length > 0 ? Object.keys(data[0]) : [];
 
   return (
     <div className="space-y-4">
+      {/* RBAC Notice if restricted */}
+      {user?.role === 'general_user' && (
+        <div className="p-3.5 rounded-lg bg-blue-50 dark:bg-blue-950/60 border border-blue-200 dark:border-blue-900 flex items-center space-x-3 text-xs text-blue-800 dark:text-blue-300">
+          <ShieldAlert className="w-5 h-5 text-blue-600 dark:text-blue-400 flex-shrink-0" />
+          <div>
+            <strong className="font-semibold">Least-Privilege Role View: General User</strong>
+            <p className="mt-0.5">
+              Access is scoped strictly to non-confidential municipal reference tables (<code className="font-mono font-bold">departments, facilities, assets</code>). Citizen identities, business tax permits, and security audit logs are restricted.
+            </p>
+          </div>
+        </div>
+      )}
+
       {/* Control Bar */}
       <div className="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 p-4 shadow-sm flex flex-wrap items-center justify-between gap-4">
         {/* Table Selector */}
@@ -56,7 +94,7 @@ export const DataViewerView: React.FC<DataViewerViewProps> = ({ apiUrl }) => {
           <span className="text-xs font-semibold uppercase text-slate-500">Table:</span>
           <select
             value={selectedTable}
-            onChange={(e) => setSelectedTable(e.target.value)}
+            onChange={(e) => { setSelectedTable(e.target.value); setSearch(''); setSubmittedSearch(''); setOffset(0); }}
             className="text-xs font-mono font-semibold bg-slate-50 dark:bg-slate-800 border border-slate-300 dark:border-slate-700 rounded-lg px-3 py-1.5 text-slate-800 dark:text-slate-200 focus:outline-none focus:ring-1 focus:ring-sentinel-500"
           >
             {tables.map((t) => (
@@ -77,14 +115,14 @@ export const DataViewerView: React.FC<DataViewerViewProps> = ({ apiUrl }) => {
               placeholder="Search in table..."
               value={search}
               onChange={(e) => setSearch(e.target.value)}
-              onKeyDown={(e) => e.key === 'Enter' && fetchData()}
+              onKeyDown={(e) => { if (e.key === 'Enter') { setSubmittedSearch(search); setOffset(0); } }}
               className="pl-8 pr-3 py-1.5 text-xs bg-slate-50 dark:bg-slate-800 border border-slate-300 dark:border-slate-700 rounded-lg focus:outline-none focus:ring-1 focus:ring-sentinel-500 w-48 text-slate-800 dark:text-slate-200"
             />
           </div>
 
           <select
             value={limit}
-            onChange={(e) => setLimit(Number(e.target.value))}
+            onChange={(e) => { setLimit(Number(e.target.value)); setOffset(0); }}
             className="text-xs bg-slate-50 dark:bg-slate-800 border border-slate-300 dark:border-slate-700 rounded-lg px-2.5 py-1.5 text-slate-800 dark:text-slate-200 focus:outline-none"
           >
             <option value={10}>10 rows</option>
@@ -94,6 +132,12 @@ export const DataViewerView: React.FC<DataViewerViewProps> = ({ apiUrl }) => {
           </select>
         </div>
       </div>
+
+      {error && (
+        <div className="p-4 rounded-xl bg-rose-50 dark:bg-rose-950/60 border border-rose-300 dark:border-rose-800 text-xs text-rose-800 dark:text-rose-200 font-mono">
+          {error}
+        </div>
+      )}
 
       {/* Table Data View */}
       <div className="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 overflow-hidden shadow-sm">
@@ -151,9 +195,9 @@ export const DataViewerView: React.FC<DataViewerViewProps> = ({ apiUrl }) => {
         {/* Pagination Bar */}
         <div className="p-3 border-t border-slate-200 dark:border-slate-800 flex items-center justify-between text-xs text-slate-500">
           <span>
-            Showing <strong className="text-slate-700 dark:text-slate-300">{Math.min(offset + 1, totalRecords)}</strong> to{' '}
+            {loading && totalRecords === 0 ? 'Loading records…' : <>Showing <strong className="text-slate-700 dark:text-slate-300">{Math.min(offset + 1, totalRecords)}</strong> to{' '}
             <strong className="text-slate-700 dark:text-slate-300">{Math.min(offset + limit, totalRecords)}</strong> of{' '}
-            <strong className="text-slate-700 dark:text-slate-300">{totalRecords.toLocaleString()}</strong> records
+            <strong className="text-slate-700 dark:text-slate-300">{totalRecords.toLocaleString()}</strong> records</>}
           </span>
 
           <div className="flex items-center space-x-2">

@@ -24,12 +24,20 @@ Under the academic guidance of **Ryan P. Villalon** for **COMP 018 (Database Adm
 ---
 
 ## 3. Feature Overview
+- **Deployment-Oriented Authentication & Session Governance:** Real credential authentication using cryptographic `scrypt` hashing with per-user cryptographic salts and timing-attack-safe verification (`crypto.timingSafeEqual`). Database-backed sessions stored in `app_sessions` with automatic token invalidation and database-driven inactivity timeouts (clock-skew immune).
+- **Strict 5-Tier Role-Based Access Control (RBAC):** Backend route guards (`requireRole`) and database-level least-privilege role separation:
+  - `system_developer`: Account provisioning, password resets, account enable/disable, security audit logs.
+  - `dba_admin`: Complete database monitoring, interactive SQL runner, telemetry, RBAC live verifier, and audit timeline.
+  - `auditor`: Compliance review, session monitor, full table inspection, and audit trail (strictly read-only).
+  - `application_user`: Operational municipal record exploration; strictly forbidden from SQL execution, system audit logs, and account management.
+  - `general_user`: Public directory inspection scoped to non-confidential municipal tables (`departments`, `facilities`, `assets`).
+- **Developer-Controlled Account Provisioning:** No public registration or sign-up endpoints. All application accounts are strictly provisioned and maintained by `system_developer` via the authenticated `/api/admin/users` interface.
+- **Security Audit Trail:** Comprehensive event logging capturing login attempts (success/failure), logouts, password resets, and account status toggles into `system_audit_logs`.
 - **Real-Time Database Telemetry:** Active session monitor (`pg_stat_activity`), query execution statistics (`pg_stat_statements`), and database storage breakdown.
-- **Dual-Layer RBAC Architecture:** Clean decoupling between client-facing application roles (JWT) and PostgreSQL database accounts (`GRANT` / `REVOKE`).
+- **Dual-Layer RBAC Architecture:** Clean decoupling between client-facing application roles and PostgreSQL engine accounts (`GRANT` / `REVOKE`).
 - **Interactive Live Defense Verifier:** One-click automated test runner asserting actual database engine permission-denied rejections.
 - **Transactional ETL Ingestion:** Data cleansing and batching engine populating 1,000 synthetic records per table with strict Philippine municipal validation (mobile `+639XX`, PhilSys IDs, permit formats).
 - **Enterprise SQL Runner:** Safety-governed query editor with statement classification, danger warnings for `DROP`/`TRUNCATE`, and automatic audit logging.
-- **Immutable Audit Trail:** Comprehensive event logging capturing DML triggers, DDL events, and privileged DBA operations.
 - **Modern Responsive Dashboard:** Desktop-first React dashboard with light/dark theme switching and clean typography.
 
 ---
@@ -111,10 +119,17 @@ DB_USER=postgres.your_project_ref
 DB_PASSWORD=your_database_password
 DB_SSL=true
 
-# Database Roles for RBAC Demonstration
+# Backend PostgreSQL role pools
 DB_PASS_ADMIN=your_admin_role_password
 DB_PASS_APPRW=your_app_role_password
 DB_PASS_AUDITRO=your_audit_role_password
+
+# ETL runs with the dba_admin database role
+ETL_DB_USER=dba_admin.your_project_ref
+ETL_DB_PASSWORD=your_admin_role_password
+
+# Optional: number of trusted reverse-proxy hops (default: 0)
+TRUST_PROXY_HOPS=0
 
 # Frontend Configuration
 VITE_API_URL=http://localhost:3001
@@ -124,15 +139,17 @@ VITE_API_URL=http://localhost:3001
 
 ## 10. Database Initialization & Schema Migration
 
-Execute the schema migration script against your Supabase project:
+Apply the SQL files in order to an **isolated development/test database first**. Take and verify a backup before applying schema changes to any shared or production database. Do not run these scripts against live Supabase until the SQL has been reviewed and you have explicitly approved that deployment.
 
 ```bash
-# Apply 3NF schema, constraints, triggers, and roles
-psql "$DATABASE_URL" -f sql/01_schema_rbac.sql
-
-# Apply ETL staging utilities and verification views
-psql "$DATABASE_URL" -f sql/02_etl_ingest.sql
+psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -f sql/01_schema_rbac.sql
+psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -f sql/03_auth_rbac.sql
+psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -f sql/03_triggers_audit.sql
+psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -f sql/04_views_masking.sql
+psql "$DATABASE_URL" -v ON_ERROR_STOP=1 -f sql/02_etl_ingest.sql
 ```
+
+`03_triggers_audit.sql` installs row-level INSERT/UPDATE/DELETE auditing. `04_views_masking.sql` revokes direct reads of sensitive base tables from `app_readwrite` and grants access to masked views. The raw audit table is reserved for `dba_admin`; `audit_readonly` receives the masked audit view. These views mask query results; they do not encrypt stored PII at rest. Column-level encryption or keyed hashing of national identifiers remains a separate security task requiring an approved key-management design.
 
 ---
 
@@ -145,6 +162,7 @@ Generate 1,000 Philippine-localized synthetic records per core table and import 
 npm run etl:generate
 
 # Step 2: Ingest datasets into PostgreSQL with transactional batching
+# Requires ETL_DB_USER to identify the dba_admin database role and ETL_DB_PASSWORD.
 npm run etl:import
 ```
 
@@ -173,15 +191,34 @@ Open **`http://localhost:5173`** in your browser.
 
 ## 13. Running Automated Tests & RBAC Verification
 
-Execute the integrity and security assertion test suites:
+Run the read-only checks first:
 
 ```bash
-# 1. Verify schema existence, zero orphan foreign keys, and row counts
+# Schema existence, foreign-key checks, and record counts
 npm run test
 
-# 2. Verify PostgreSQL engine role isolation (42501 permission denied checks)
+# Read-only PostgreSQL privilege and ownership checks
 npm run test:rbac
+
+# Trigger installation, INSERT/UPDATE/DELETE audit records, and masking views.
+# The synthetic DML and its audit rows are rolled back in one transaction.
+npm run test:audit-triggers
 ```
+
+The authentication and audit API integration suites create or update accounts. Run them only when the backend is connected to a disposable test database. They require private environment variables and explicit safety flags:
+
+```bash
+RUN_MUTATING_INTEGRATION_TESTS=true \
+TEST_DATABASE_ISOLATED=true \
+TEST_SYSDEV_PASSWORD='set-in-your-private-shell' \
+TEST_DBA_ADMIN_PASSWORD='set-in-your-private-shell' \
+TEST_AUDITOR_PASSWORD='set-in-your-private-shell' \
+TEST_APP_USER_PASSWORD='set-in-your-private-shell' \
+TEST_GENERAL_USER_PASSWORD='set-in-your-private-shell' \
+npm run test:auth
+```
+
+Use the same two safety flags and `TEST_SYSDEV_PASSWORD` for `npm run test:audit`. Never put these test passwords in source control or share them in an archive.
 
 ---
 
@@ -189,29 +226,51 @@ npm run test:rbac
 
 During the COMP 018 live defense with instructor Ryan P. Villalon, follow this sequence:
 
-1. **Demonstrate 3NF Schema & ERD:**
-   - Open **DBA Overview** tab to view the 10 core tables and row counts.
-   - Present `docs/architecture.md` detailing 3NF normal forms and referential integrity.
-2. **Execute Live RBAC Isolation Check:**
+1. **Demonstrate Authentication & Role-Aware Navigation:**
+   - Use a locally generated initial account from `INITIAL_CREDENTIALS.txt`.
+   - Demonstrate that each application role receives only its permitted tabs and endpoints.
+   - Show that unauthenticated requests to `/api/auth/me`, `/api/data/*`, and `/api/sql/execute` return `401 Unauthorized`.
+
+2. **Demonstrate Developer User Provisioning (`system_developer`):**
+   - Log in as `sysdev` and open **User Management**.
+   - Provision a test user or change an account's active status.
+   - Demonstrate that a disabled account cannot log in.
+
+3. **Demonstrate the 3NF Schema & ERD:**
+   - Open **DBA Overview** to view the 10 core tables and row counts.
+   - Present `docs/architecture.md` for the relationships and referential-integrity rules.
+
+4. **Run the Safe RBAC Verification:**
    - Navigate to the **RBAC Verifier** tab.
-   - Click **"Execute RBAC Isolation Tests"**.
-   - Show the instructor the real engine assertion: `audit_readonly` attempting `INSERT` raises `ERROR: 42501: permission denied for table citizens`.
-   - Show `app_readwrite` attempting `DROP TABLE` raises `ERROR: 42501: must be owner of table complaints`.
-3. **Show Core Table Counts & Zero Orphans:**
-   - Open the **SQL Runner** tab and execute:
+   - Click **"Run Safe RBAC Checks"**.
+   - Explain the PostgreSQL privilege-catalog results for raw table access, masked-view access, DML permissions, schema CREATE, and ownership.
+   - The verifier performs read-only checks. It does not attempt INSERT, DROP, or TRUNCATE.
+
+5. **Demonstrate Row-Level Audit and PII Masking:**
+   - Run `npm run test:audit-triggers`.
+   - Show that INSERT, UPDATE, and DELETE events are recorded for the nine operational tables.
+   - Show the masked citizen fields from `public.v_citizens_masked`.
+   - Explain that the test transaction is rolled back and does not leave its synthetic citizen or audit rows in the database.
+
+6. **Show Core Table Counts and Zero Orphans:**
+   - Open the SQL Runner as `dba_admin` and execute:
      ```sql
      SELECT * FROM verify_core_table_counts();
      SELECT * FROM check_zero_orphan_records();
      ```
-   - Verify all core tables exceed 500 records with 0 orphan foreign key references.
-4. **Present AI Defect #1 in `AI_AUDIT.md`:**
-   - Present `AI_AUDIT.md` explaining the initial AI defect (catastrophic cascade delete and overly permissive `GRANT ALL`), its technical risk, and the human-verified correction in `sql/01_schema_rbac.sql`.
+
+7. **Present `AI_AUDIT.md`:**
+   - Explain the verified findings and corresponding source corrections.
+   - The activity requires original prompts and raw AI output for at least three AI-generated flaws. Attach authentic source evidence for the additional findings before claiming that requirement is complete.
 
 ---
 
 ## 15. Security Precautions & Credential Governance
-- **Never commit `.env`:** Keep all database credentials and API keys in `.env` (which is strictly ignored by `.gitignore`).
-- **Zero Simulation:** All permissions and error codes demonstrated in the suite originate directly from the PostgreSQL engine.
+- **Never commit or share `.env` or `INITIAL_CREDENTIALS.txt`:** These files can contain database secrets and generated account passwords. Keep them out of ZIP archives and uploads. If a credential file is accidentally shared, rotate the affected accounts.
+- **Cryptographic Hashing:** Passwords are never stored in plaintext; all user hashes use Node.js `crypto.scrypt` with a 16-byte random salt and timing-safe equality checks.
+- **Clock-Skew-Immune Sessions:** Database session expiration and inactivity timeouts are verified in PostgreSQL via `CURRENT_TIMESTAMP`, eliminating host clock drift vulnerabilities.
+- **Proxy IP handling:** Express trusts forwarded client IP headers only when `TRUST_PROXY_HOPS` is explicitly configured for the known reverse-proxy topology.
+- **RBAC verification safety:** The dashboard verifier uses read-only PostgreSQL privilege catalog queries. It never runs destructive test statements against the configured database.
 
 ---
 

@@ -7,10 +7,14 @@
     "dev": "tsx watch src/index.ts",
     "build": "tsc",
     "start": "node dist/index.js",
-    "test": "tsx test/schema_integrity.test.ts",
-    "test:rbac": "tsx test/rbac_isolation.test.ts"
+    "test": "tsx ../tests/schema_integrity.test.ts",
+    "test:rbac": "tsx ../tests/rbac_isolation.test.ts",
+    "test:auth": "tsx ../tests/auth_rbac_security.test.ts",
+    "test:audit": "tsx ../tests/audit_logging_verification.test.ts",
+    "test:audit-triggers": "tsx ../tests/audit_triggers_masking.test.ts"
   },
   "dependencies": {
+    "@supabase/supabase-js": "^2.119.2",
     "cors": "^2.8.5",
     "dotenv": "^16.4.7",
     "express": "^4.21.2",

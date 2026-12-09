@@ -2,15 +2,15 @@ import React from 'react';
 import ReactDOM from 'react-dom/client';
 import { App } from './App';
 import { ThemeProvider } from './context/ThemeContext';
-import { RoleProvider } from './context/RoleContext';
+import { AuthProvider } from './context/AuthContext';
 import './index.css';
 
 ReactDOM.createRoot(document.getElementById('root') as HTMLElement).render(
   <React.StrictMode>
     <ThemeProvider>
-      <RoleProvider>
+      <AuthProvider>
         <App />
-      </RoleProvider>
+      </AuthProvider>
     </ThemeProvider>
   </React.StrictMode>
 );

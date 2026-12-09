@@ -181,7 +181,7 @@ Project Sentinel utilizes a **Tiered Hybrid Architecture** separating public pre
 - `audit_id` (BIGSERIAL, Primary Key)
 - `table_name` (VARCHAR(50), NOT NULL)
 - `record_id` (VARCHAR(100), NULL)
-- `action_type` (VARCHAR(20), NOT NULL, CHECK: IN (`INSERT`, `UPDATE`, `DELETE`, `DDL`, `AUTH`, `SECURITY`, `ACCESS_DENIED`))
+- `action_type` (VARCHAR(100), NOT NULL, CHECK: IN (`INSERT`, `UPDATE`, `DELETE`, `DDL`, `AUTH`, `SECURITY`, `ACCESS_DENIED`, `LOGIN_SUCCESS`, `LOGIN_FAILURE`, `LOGOUT`, `ACCOUNT_CREATED`, `ACCOUNT_STATUS_CHANGED`, `PASSWORD_RESET`, `ROLE_CHANGED`))
 - `old_values` (JSONB, NULL)
 - `new_values` (JSONB, NULL)
 - `database_user` (VARCHAR(50), NOT NULL, Default: `CURRENT_USER`)

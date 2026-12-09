@@ -17,12 +17,16 @@ out/
 .env.production.local
 *.pem
 *.key
+credentials*
+*.credentials
+INITIAL_CREDENTIALS*
 *.bak
 
 # Database dumps and local recovery drills
 backups/*.dump
 backups/*.tar
 backups/*.sql
+backups/*.sha256
 !sql/*.sql
 
 # Logs
@@ -44,3 +48,8 @@ Thumbs.db
 # Coverage and testing output
 coverage/
 .nyc_output/
+.vercel
+.env*
+
+# Local evidence and deployment screenshots
+evidence/

@@ -1,20 +1,8 @@
 # Project Sentinel: AI Audit & Zero-Blind-Trust Defect Log (`AI_AUDIT.md`)
 
-**Course:** COMP 018 - Database Administration | **Institution:** Polytechnic University of the Philippines - Unisan Campus
-**Instructor:** Ryan P. Villalon | **Project:** Project Sentinel - Web-Based DBA Administration and Audit Suite
+**Course:** COMP 018 - Database Administration | **Institution:** Polytechnic University of the Philippines - Unisan Campus  
+**Instructor:** Ryan P. Villalon | **Project:** Project Sentinel - Web-Based DBA Administration and Audit Suite  
 **Zero-Blind-Trust Policy:** All AI-generated database queries, schemas, permission grants, triggers, and backend code are strictly reviewed, tested in isolated environments, and corrected prior to production application.
-
-> Phase 2 update: Defects 02–04 below were found by live testing on
-> PostgreSQL 16.15 on 2026-11-28 (see `docs/03_triggers_audit_TEST_REPORT.md`
-> and `docs/04_views_masking_TEST_REPORT.md`). Defect numbering note for
-> traceability: the two compliance findings were first logged internally as
-> "proposed 04" (national ID mask) and "proposed 05" (raw PII readable by
-> the app role); they are renumbered here as Defects 03 and 04 so the log
-> is sequential. Query Optimization was measured live on 2026-12-09
-> (PostgreSQL 16.2, local sandbox, synthetic 100k-row seed): Q1 cost
-> −93.64%, Q2 cost −97.74%, both beyond the guide's > 50% target — see
-> `docs/performance_report.md`. No separate AI performance *defect* is
-> claimed; the measured finding is recorded at the end of this log.
 
 ---
 
@@ -22,18 +10,16 @@
 
 | Defect # | Phase | Category | Description | Status | Verification |
 | :---: | :---: | :--- | :--- | :---: | :--- |
-| **01** | Phase 1 | **Security & Referential Integrity** | Overly permissive role privileges (`GRANT ALL`), catastrophic cascade delete on citizens/permits, and missing numeric constraints. | **RESOLVED** | Verified via `sql/01_schema_rbac.sql` & SQL test suite |
-| **02** | Phase 2 | **Audit Integrity** | Audit trail attributed every change to `dba_admin` because identity was read inside a `SECURITY DEFINER` function. | **RESOLVED** (residual risk documented) | Live test, PostgreSQL 16.15, 2026-11-28; 14 v2 checks — `docs/03_triggers_audit_TEST_REPORT.md` |
-| **03** | Phase 2 | **Compliance / Masking** | National ID mask kept the last 4 *characters*, not the last 4 digits, breaking the `XXX-XX-1234` format. (First logged as proposed 04.) | **RESOLVED** | Live test, PostgreSQL 16.15, 2026-11-28; 14 checks — `docs/04_views_masking_TEST_REPORT.md` |
-| **04** | Phase 2 | **Compliance / RBAC** | Masking views left raw PII readable by the app role via its Phase 1 base-table SELECT grant. (First logged as proposed 05.) | **DOCUMENTED — residual risk open** | Live test, 2026-11-28; `audit_readonly` denied base `citizens`, `app_readwrite` raw SELECT succeeded |
-| — | Phase 2 | **Performance** | 100k Query Optimization: Phase 1 indexes did not match the two queue filter + sort shapes, so both queues probed/sorted all matches to display 100 rows. | **MEASURED / RESOLVED** | Live `EXPLAIN (ANALYZE, BUFFERS)`, PostgreSQL 16.2 local sandbox, 2026-12-09, median of 3: Q1 cost 5,352.58 → 340.40 (−93.64%), Q2 cost 6,048.13 → 136.61 (−97.74%) — `docs/performance_report.md` |
-
-This log records four distinct, non-trivial AI flaws (01–04), meeting the
-guide's minimum of three without inventing a performance defect.
+| **01** | Phase 1 | **Security & Referential Integrity** | Overly broad table/schema grants, cascade-delete risk, and missing validation constraints in the reported initial output. | **CORRECTED IN SOURCE** | `sql/01_schema_rbac.sql`; live verification must use an isolated database |
+| **02** | Phase 2 | **Audit Integrity** | Missing row-level audit triggers and audit writes made through a database role without source-defined INSERT permission. | **FIXED IN WORKING COPY** | `sql/03_triggers_audit.sql`, `server/src/auth.ts`, `server/src/index.ts`; integration test added |
+| **03** | Phase 2 | **PII Confidentiality** | Data viewer returned raw rows; auditor role was granted access to authentication records containing password hashes and salts. | **MASKING FIXED; AT-REST PROTECTION PENDING** | `sql/04_views_masking.sql`, `sql/03_auth_rbac.sql`, `server/src/index.ts` |
+| **04** | Phase 2 | **Verification Safety** | RBAC verifier attempted a real INSERT and DROP TABLE against the configured database. | **FIXED IN WORKING COPY** | `server/src/index.ts`, `tests/rbac_isolation.test.ts`; replaced with read-only catalog checks |
 
 ---
 
 ## AI Defect 01: Overly Permissive Role Privileges & Foreign Key Cascade Hazard
+
+**Provenance note:** The prompt and raw-output excerpt below were already present in the supplied project file. The original AI conversation/export was not included, so the excerpt itself has not been independently authenticated.
 
 ### 1. Major Prompts Used
 ```text
@@ -78,235 +64,156 @@ CREATE TABLE business_permits (
 ```
 
 ### 3. Identified Defects
-1. **Critical Privilege Escalation:** `GRANT ALL ON ALL TABLES ... TO app_readwrite;` grants full DDL and destruction privileges (`DROP TABLE`, `TRUNCATE`, `ALTER TABLE`) to standard application users. This completely destroys role isolation and violates the principle of least privilege.
+1. **Overly Broad Table Privileges:** `GRANT ALL ON ALL TABLES ... TO app_readwrite;` grants every grantable table privilege, including `DELETE`, `TRUNCATE`, `REFERENCES`, and `TRIGGER`. PostgreSQL does **not** grant `DROP TABLE` or `ALTER TABLE` through table-level `GRANT ALL`; those operations are controlled by object ownership and related ownership/membership rules. The original explanation overstated the effect, but the broad DML and TRUNCATE privileges are still inappropriate for a least-privilege application role.
 2. **Catastrophic Referential Integrity Hazard:** `ON DELETE CASCADE` on `citizens(citizen_id)` in `business_permits` and `complaints`. In a municipal legal framework, deleting a citizen profile must NEVER automatically purge official issued business permits, tax liabilities, or criminal complaint records. Such actions must be restricted (`ON DELETE RESTRICT`) to preserve public records.
 3. **Missing Constraints & Data Corruption Risks:** `fee_amount NUMERIC` lacks a `CHECK (fee_amount >= 0)` constraint, allowing negative financial figures; `contact_number` allows unformatted text strings; `permit_number` lacks uniqueness checks.
 
 ### 4. Technical Explanation
-- In PostgreSQL, `GRANT ALL` on tables includes `DROP`, `TRUNCATE`, `REFERENCES`, and `TRIGGER` rights. An operational account should only possess DML execution rights (`SELECT`, `INSERT`, `UPDATE`).
+- In PostgreSQL, table-level `GRANT ALL` includes all grantable table privileges, such as `SELECT`, `INSERT`, `UPDATE`, `DELETE`, `TRUNCATE`, `REFERENCES`, and `TRIGGER`. It does not grant `DROP` or `ALTER`; those are governed by ownership. Schema-level `CREATE` is a separate privilege.
+- The corrected source grants `SELECT`, `INSERT`, and `UPDATE` only on the nine operational tables. The masking migration subsequently removes direct `SELECT` from sensitive base tables and grants access to masked views.
 - Under Philippine municipal governance and standard accounting standards (LGU financial regulations), issued permits represent legal public instruments. Cascading deletes violate public record retention policies and destroy audit trails.
 - Without database-level `CHECK` constraints, application bugs or bad ETL scripts can persist negative fees or arbitrary invalid statuses into the database.
 
 ### 5. Security and Performance Impact
-- **Security:** Any compromised application connection could execute `TRUNCATE TABLE citizens;` or `DROP TABLE business_permits;`, causing catastrophic unrecoverable data loss.
+- **Security:** Any compromised application connection granted `TRUNCATE` on the operational tables could execute `TRUNCATE TABLE citizens;` or `TRUNCATE TABLE business_permits;`. The schema-level `CREATE` grant would also let the role create and own new objects. Table-level `GRANT ALL` alone does not let it drop or alter existing tables owned by another role.
 - **Integrity:** Deleting an obsolete citizen record purges active business permits, producing phantom financial revenue records and untraceable municipal licenses.
 
 ### 6. Testing Procedure
-1. Execute the raw AI script in a test schema.
-2. Authenticate as `app_readwrite` and attempt to drop a table:
+
+The following tests must be run only in a disposable database. The expected behavior is inferred from the reported raw SQL excerpt; the uploaded repository did not include execution logs proving these results.
+
+1. Execute the raw AI script in an isolated test database.
+2. Authenticate as `app_readwrite` and test the table-level `TRUNCATE` privilege:
    ```sql
    SET ROLE app_readwrite;
-   DROP TABLE business_permits;
+   TRUNCATE TABLE business_permits;
    ```
-   *Result with Raw AI Output:* Table was successfully dropped! (FAILED SECURITY CHECK).
-3. Insert a business permit with negative fee:
+   *Expected from the reported grants:* `TRUNCATE` is permitted because table-level `GRANT ALL` includes the `TRUNCATE` privilege. This test must never be run against live data.
+3. Insert a business permit with a negative fee:
    ```sql
    INSERT INTO business_permits (fee_amount) VALUES (-15000.00);
    ```
-   *Result with Raw AI Output:* Negative fee accepted (FAILED INTEGRITY CHECK).
-4. Delete a citizen with active permits:
+   *Expected from the reported table definition:* The row is not rejected by a non-negative fee CHECK constraint because the excerpt defines no such constraint. The actual INSERT also requires all other NOT NULL columns in a complete test fixture.
+4. Delete a citizen with an active permit:
    ```sql
    DELETE FROM citizens WHERE citizen_id = '...';
    ```
-   *Result with Raw AI Output:* Active legal permits were silently deleted (FAILED REFERENTIAL CHECK).
+   *Expected from the reported foreign key:* The referenced permit is eligible for cascading deletion because the excerpt specifies `ON DELETE CASCADE`. Use a complete fixture and verify the child-row count before and after.
 
 ### 7. Human-Verified Correction
-The schema and roles were completely refactored in `sql/01_schema_rbac.sql`:
+The current source uses explicit table grants and restrictive foreign keys in `sql/01_schema_rbac.sql`. The relevant pattern is:
 ```sql
--- 1. Corrected Principle of Least Privilege
-REVOKE ALL ON SCHEMA public FROM app_readwrite;
+REVOKE ALL PRIVILEGES ON ALL TABLES IN SCHEMA public
+FROM app_readwrite, audit_readonly;
+
+REVOKE ALL PRIVILEGES ON ALL SEQUENCES IN SCHEMA public
+FROM app_readwrite, audit_readonly;
+
 GRANT USAGE ON SCHEMA public TO app_readwrite;
-GRANT SELECT, INSERT, UPDATE ON ALL TABLES IN SCHEMA public TO app_readwrite;
-GRANT USAGE, SELECT ON ALL SEQUENCES IN SCHEMA public TO app_readwrite;
--- Explicitly ensure DROP and TRUNCATE are revoked
-REVOKE TRUNCATE, REFERENCES, TRIGGER ON ALL TABLES IN SCHEMA public FROM app_readwrite;
 
--- 2. Enforced Legal Retention (ON DELETE RESTRICT)
-ALTER TABLE business_permits
-    DROP CONSTRAINT IF EXISTS business_permits_citizen_id_fkey,
-    ADD CONSTRAINT business_permits_citizen_id_fkey
-    FOREIGN KEY (citizen_id) REFERENCES citizens(citizen_id)
-    ON DELETE RESTRICT
-    ON UPDATE CASCADE;
+GRANT SELECT, INSERT, UPDATE ON
+    public.departments,
+    public.staff,
+    public.citizens,
+    public.businesses,
+    public.business_permits,
+    public.complaints,
+    public.service_requests,
+    public.facilities,
+    public.assets
+TO app_readwrite;
 
--- 3. Enforced Financial & Data Validation Constraints
-ALTER TABLE business_permits
-    ADD CONSTRAINT chk_permit_fee_positive CHECK (fee_amount >= 0),
-    ADD CONSTRAINT chk_permit_number_format CHECK (permit_number ~* '^BP-[0-9]{4}-[0-9]{6}$'),
-    ADD CONSTRAINT uq_permit_number UNIQUE (permit_number);
-
-ALTER TABLE citizens
-    ADD CONSTRAINT chk_citizen_contact CHECK (contact_number ~* '^(\+639|09)[0-9]{9}$'),
-    ADD CONSTRAINT chk_citizen_email CHECK (email ~* '^[A-Za-z0-9._%+-]+@[A-Za-z0-9.-]+\.[A-Za-z]{2,}$');
+REVOKE CREATE ON SCHEMA public FROM app_readwrite, audit_readonly, PUBLIC;
 ```
 
+The current table definitions also declare `ON DELETE RESTRICT` for citizen references, and include checks for non-negative permit fees, permit number format, uniqueness, and citizen contact/email formats. The later masking migration revokes direct `SELECT` on sensitive base tables and exposes approved masked views.
+
 ### 8. Verification Evidence
-- **RBAC Denial Assertion:** When `app_readwrite` attempts `DROP TABLE business_permits;`, PostgreSQL responds:
-  `ERROR: 42501: must be owner of table business_permits`.
-- **Constraint Rejection Assertion:** Inserting `fee_amount = -500.00` raises:
-  `ERROR: 23514: new row for relation "business_permits" violates check constraint "chk_permit_fee_positive"`.
-- **Referential Integrity Assertion:** Deleting a citizen with active permits raises:
-  `ERROR: 23503: update or delete on table "citizens" violates foreign key constraint "business_permits_citizen_id_fkey" on table "business_permits"`.
-- Verified and preserved in test execution logs.
+
+The following are the expected PostgreSQL outcomes when the corrected schema and grants are applied:
+
+- **RBAC ownership assertion:** `app_readwrite` is not the owner of `business_permits` and is not a member of `dba_admin`, so it cannot drop or alter that table.
+- **Constraint rejection:** inserting a negative permit fee should raise SQLSTATE `23514` for the non-negative fee CHECK constraint.
+- **Referential integrity:** deleting a citizen referenced by a permit should raise SQLSTATE `23503` because the foreign key uses `ON DELETE RESTRICT`.
+
+The uploaded repository did not include raw database execution logs for these assertions. Treat them as expected outcomes until they are rerun and captured in an isolated PostgreSQL test database.
 
 ---
 
-## Defect 02 — Audit trail attributed every change to `dba_admin` (Triggers)
+## Additional Human-Verified Security Findings
 
-**Severity:** High. An audit log that cannot say *who* did something fails
-its only job, while looking complete.
+The following findings were identified by reviewing the supplied repository. They are recorded as source-code audit findings, not as confirmed AI-generated defects. The original prompts and raw AI outputs for these findings were not included in the uploaded archive.
 
-**What the AI-generated code did:** a single `SECURITY DEFINER` audit
-function read `CURRENT_USER` to record the actor. Inside a
-`SECURITY DEFINER` function, `CURRENT_USER` is always the function owner —
-so every row was logged as `dba_admin`, no matter who actually ran the
-statement.
+### Defect 02: Missing Row-Level Audit Triggers and Unreliable Audit Writes
 
-**How it was caught:** live test on PostgreSQL 16.15 (2026-11-28). An
-`app_readwrite` department INSERT was audited, but recorded as `dba_admin`.
-A code read-through would not have caught this; only running it as a
-different role did.
+**Evidence in the supplied source**
+- `sql/01_schema_rbac.sql` created `system_audit_logs` and timestamp-update triggers, but no row-audit triggers for the nine operational tables.
+- `server/src/auth.ts` originally inserted authentication events directly through `appPool`.
+- The supplied grants did not grant `INSERT` on `system_audit_logs` to `app_readwrite`.
+- The SQL Runner also attempted to insert its audit event through `appPool`, while the source grants did not authorize that insert.
 
-**Fix (v2):** split identity capture from the privileged write.
-- `log_audit_change()` — `SECURITY INVOKER` trigger; captures identity in
-  the caller's context: `login_user` (`session_user`, the authenticated
-  login), `effective_role` (`current_user` at statement time), and the app
-  claim from `sentinel.app_user`.
-- `write_audit_row()` — `SECURITY DEFINER`, owned by `dba_admin`, performs
-  the INSERT with three guards: refuses direct calls
-  (`pg_trigger_depth() = 0`), rejects a claimed `session_user` that differs
-  from the real session, and re-validates the app actor against active
-  `staff` emails.
-- New `identity_status` column (`NO_APP_ACTOR` / `VERIFIED` /
-  `UNVERIFIED_ACTOR`) states how much each row's app attribution can be
-  trusted.
+**Risk**
+Operational INSERT, UPDATE, and DELETE statements could occur without a database-level row audit. Authentication and SQL Runner audit writes could fail under the permissions defined by the source scripts.
 
-**Verification:** v2 re-tested live, 14 checks. `app_readwrite` login is
-recorded as `app_readwrite`; a spoofed unknown actor
-(`mayor.fake@unisan.gov.ph`) is stored as NULL + `UNVERIFIED_ACTOR`;
-direct calls to `write_audit_row()` are refused with 0 fake rows.
+**Correction in the working copy**
+- `sql/03_triggers_audit.sql` adds an AFTER INSERT/UPDATE/DELETE trigger to all nine operational tables.
+- The trigger function is `SECURITY DEFINER`, owned by `dba_admin`, uses a fixed `search_path`, and records `session_user` separately from the transaction-local `app.current_user`.
+- Authentication and SQL Runner audit events are written through the backend's privileged `adminPool`; `app_readwrite` is not granted direct INSERT access to the raw audit table.
+- `server/src/db.ts` attaches the authenticated username transaction-locally for SQL Runner execution.
 
-**Honest residual risk (stated, not hidden):** with one shared app login
-(`app_readwrite`), the database cannot prove *which* app user a claim
-belongs to — claiming a real staff email (`juan.officer@unisan.gov.ph`)
-records VERIFIED, but the unspoofable `login_user = app_readwrite` sits on
-the same row, so the mismatch is visible. `application_user` is evidence,
-not proof. Real fix: per-user database logins or Supabase Auth JWTs.
+**Verification**
+`tests/audit_triggers_masking.test.ts` checks trigger installation and INSERT/UPDATE/DELETE records. Its DML and generated audit rows are rolled back in one transaction. The test has been added but has not been run against a PostgreSQL instance in this review.
 
-**Lesson:** `SECURITY DEFINER` changes whose identity your code sees.
-Any identity read inside it must be treated as the owner's, never the
-caller's — capture identity before crossing that boundary.
+**AI provenance required for coursework:** Add the original prompt and raw AI output only if they exist. Do not label this finding AI-generated without that evidence.
 
----
+### Defect 03: PII Exposure Through the Data Viewer and Auditor Grants
 
-## Defect 03 — National ID mask kept the last 4 *characters*, not digits (Compliance)
+**Evidence in the supplied source**
+- `server/src/index.ts` originally used `SELECT * FROM public.${table}` for every allowed table.
+- `sql/01_schema_rbac.sql` granted `SELECT` on the raw operational tables to `app_readwrite`.
+- `sql/03_auth_rbac.sql` granted `SELECT` on `app_users` to `audit_readonly`, exposing authentication columns such as `password_hash` and `salt`.
 
-*First logged internally as proposed Defect 04; renumbered to 03 in this
-merged log.*
+**Risk**
+Application roles could receive raw citizen, staff, and business information through the data viewer. The auditor database role could read password hashes and salts even though it only needs audit/reporting access.
 
-**Severity:** Medium. The mask looked right in format but exposed the
-wrong slice and broke the required `XXX-XX-1234` pattern.
+**Correction in the working copy**
+- `sql/04_views_masking.sql` creates security-barrier views for departments, staff, citizens, businesses, permits, complaints, service requests, and audit logs.
+- It revokes direct `SELECT` on sensitive base tables from `app_readwrite`, and grants access to the corresponding masked views.
+- It removes raw audit-table access from `audit_readonly`, grants that role only the masked audit view, and masks sensitive JSON keys and query text.
+- `sql/03_auth_rbac.sql` removes the auditor grant on `app_users`.
+- `server/src/index.ts` routes non-DBA users to masked views and reserves raw base-table access for the `dba_admin` application role.
 
-**What the AI-generated code did:** `mask_national_id` took the last 4
-characters of the stored value. For `1234-5678901-2` that produced
-`XXX-XX-01-2`, because the trailing `-2` counted as characters.
+**Scope limitation:** These views mask values returned to non-DBA roles; they do not encrypt the underlying PII at rest. Column-level encryption or keyed application-layer hashing for national identifiers is not implemented in this patch. Do not describe the database as having at-rest PII encryption until a separate key-management and migration design is approved and tested.
 
-**How it was caught:** live test of `04_views_masking.sql` on
-PostgreSQL 16.15 (2026-11-28), 14 checks; the citizen view output did not
-match the guide's format.
+**Verification**
+`tests/audit_triggers_masking.test.ts` checks selected masked values and the relevant role grants. The test has been added but has not been run against PostgreSQL in this review.
 
-**Fix:** strip non-digits first, then take the last 4 digits:
-`1234-5678901-2` → `XXX-XX-9012`. Re-verified after the fix; the leakage
-check (no plain PhilSys ID, email, phone, street, full DOB, or exact
-salary in view output) passed.
+**AI provenance required for coursework:** Add the original prompt and raw AI output only if they exist. Do not label this finding AI-generated without that evidence.
 
-**Lesson:** formatted identifiers are not plain strings. Masking must
-operate on the significant characters (digits), and the test data must
-include the real punctuation — a test with an unformatted ID would have
-passed the buggy version.
+### Defect 04: Destructive RBAC Verification Endpoint
+
+**Evidence in the supplied source**
+- The original `/api/rbac/verify` route attempted an INSERT into `public.citizens` using `audit_readonly`.
+- It also attempted `DROP TABLE public.complaints` using `app_readwrite`.
+- `tests/rbac_isolation.test.ts` contained the same live INSERT and DROP approach.
+
+**Risk**
+If permissions were misconfigured, the verification endpoint could write test data or drop an operational table. A security test should not perform destructive actions against whichever database happens to be configured.
+
+**Correction in the working copy**
+- `/api/rbac/verify` now uses read-only PostgreSQL privilege-catalog functions.
+- `tests/rbac_isolation.test.ts` now inspects grants and ownership metadata without attempting DML or DDL.
+- The UI explains that the verification is read-only and does not claim to demonstrate an actual `42501` error by executing a destructive command.
+
+**Verification**
+Static source inspection confirms that the revised verifier contains only a `SELECT` against privilege/catalog functions. The TypeScript build and database-backed checks remain to be run.
+
+**AI provenance required for coursework:** Add the original prompt and raw AI output only if they exist. Do not label this finding AI-generated without that evidence.
 
 ---
 
-## Defect 04 — Masking views left raw PII readable by the app role (Compliance / RBAC)
+## Submission Evidence Still Required
 
-*First logged internally as proposed Defect 05; renumbered to 04 in this
-merged log.*
+The COMP 018 activity requires original prompts and raw AI-generated output for the required AI defects. The uploaded repository contained one reported prompt/output excerpt in Defect 01, but no original generation transcript and no raw AI outputs for Defects 02–04. Obtain and attach the actual source material before claiming that all required AI-generated defects have been documented.
 
-**Severity:** High as a design gap, even though no single line is "wrong":
-the compliance layer could be bypassed entirely by the role it was meant
-to constrain.
-
-**What the AI-generated design did:** Phase 1 granted `app_readwrite`
-SELECT on the base tables. The Phase 2 masking views were added on top,
-but the base-table grant was never revisited — so `app_readwrite` could
-still `SELECT` raw `citizens` and read unmasked PII directly.
-
-**How it was caught:** live test, 2026-11-28. `audit_readonly` was
-correctly denied base `citizens` SELECT, but `app_readwrite` SELECT on
-raw `citizens` succeeded.
-
-**Current state (documented, not papered over):** the views protect the
-dashboard, reports, exports, and `audit_readonly`. They do not stop a
-login with direct SQL access from reading raw PII. Real enforcement means
-revoking base-table SELECT from `app_readwrite` and routing the app
-through the views, which breaks the Phase 1 app's direct reads and needs
-a separate write path — a follow-up decision, not a silent change.
-Related honest limit: PII is hashed (SHA-256, with verify functions) and
-masked in every reporting view, but not yet encrypted at rest;
-`philsys_id` and `tin_number` are still stored in plain text by `01`.
-
-**Lesson:** adding a safe path does not close the unsafe one. Every new
-control has to be checked against the grants that already exist — the
-question is not "is there a masked view?" but "is there any role that can
-still read the raw table?"
-
----
-
-## Performance and backup — measured 2026-12-09
-
-- **Performance (Query Optimization):** measured live, not estimated.
-  On PostgreSQL 16.2 (local sandbox, synthetic Section 0 seed: 100,000
-  rows each in citizens, businesses, business_permits, complaints;
-  `VACUUM ANALYZE` before measuring; median of 3 identical
-  `EXPLAIN (ANALYZE, BUFFERS)` runs), Q1 permit compliance cost fell
-  93.64% (5,352.58 → 340.40; 15.086 ms → 0.686 ms) and Q2 complaints
-  queue cost fell 97.74% (6,048.13 → 136.61; 32.454 ms → 0.439 ms).
-  Both exceed the guide's > 50% target. Honest limits: synthetic data,
-  local sandbox — not Supabase production timings; index-only scans
-  depend on a current visibility map. Full evidence:
-  `docs/performance_report.md`. Defects 01–04 meet the "minimum 3"
-  requirement on their own; this is recorded as a measured finding,
-  not padded into a fifth defect.
-- **Backup/restore:** the logical-dump Drill A path was run on
-  2026-12-09 (local PostgreSQL 16.2): 88 MB custom-format dump in 37 s
-  with SHA-256 checksum, restored into a fresh database in 81 s
-  (under the 3:00 target), post-restore counts matching source
-  (citizens / business_permits / complaints 100,000 each,
-  `system_audit_logs` 200,001). RPO on this path is as of dump time;
-  the PITR base-backup + WAL path is documented in
-  `backups/restore_test.md` but was not exercised in that drill, and
-  no PITR result is claimed.
-
----
-
-## Defense script — minutes 5–8 (AI Audit overview)
-
-1. **Defect 02 first (strongest):** "The AI's audit function logged every
-   actor as `dba_admin` because `SECURITY DEFINER` masks `CURRENT_USER`.
-   We caught it by running the test as `app_readwrite`, not by reading
-   the code. The fix splits identity capture (`log_audit_change`,
-   invoker) from the privileged write (`write_audit_row`, definer), and
-   the trail now states its own trust level per row."
-2. **Defect 04 second (design-level):** "Masked views existed, but the app
-   role could still read the raw table. A safe path doesn't close the
-   unsafe one — we documented the residual risk instead of hiding it
-   behind a view."
-3. **Defect 03 third (concrete):** "The ID mask took last 4 characters,
-   not digits, so `1234-5678901-2` became `XXX-XX-01-2`. Formatted IDs
-   need digit-aware masking, and test data with real punctuation."
-4. **Close with the policy:** "Zero-Blind-Trust in practice: every AI
-   output was run live as the role it constrained, with spoof and leakage
-   tests, and the limits we couldn't close are written in the file."
-
-If asked "is the PII encrypted?": hashed + masked, not encrypted at rest —
-say it plainly, it is already in the audit.
+No database migration or live-database verification was executed as part of this source review.
