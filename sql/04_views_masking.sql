@@ -83,6 +83,11 @@
 --   businesses.tin_number/registration_number).
 -- ==============================================================================
 
+-- Supabase installs pgcrypto in the `extensions` schema; local PostgreSQL
+-- usually puts it in `public`. Including both keeps digest() resolvable
+-- in either environment (nonexistent schemas in search_path are ignored).
+SET search_path = public, extensions, pg_temp;
+
 -- ------------------------------------------------------------------------------
 -- Section 1: Masking functions
 -- ------------------------------------------------------------------------------
@@ -351,6 +356,7 @@ WHERE tin_number_hash IS NULL;
 CREATE OR REPLACE FUNCTION public.sync_pii_hash()
 RETURNS TRIGGER
 LANGUAGE plpgsql
+SET search_path = public, extensions, pg_temp
 AS $$
 BEGIN
     IF TG_TABLE_NAME = 'citizens' THEN
@@ -380,7 +386,7 @@ RETURNS BOOLEAN
 LANGUAGE sql
 STABLE
 SECURITY DEFINER
-SET search_path = public, pg_temp
+SET search_path = public, extensions, pg_temp
 AS $$
     SELECT EXISTS (
         SELECT 1 FROM public.citizens
@@ -395,7 +401,7 @@ RETURNS BOOLEAN
 LANGUAGE sql
 STABLE
 SECURITY DEFINER
-SET search_path = public, pg_temp
+SET search_path = public, extensions, pg_temp
 AS $$
     SELECT EXISTS (
         SELECT 1 FROM public.businesses
