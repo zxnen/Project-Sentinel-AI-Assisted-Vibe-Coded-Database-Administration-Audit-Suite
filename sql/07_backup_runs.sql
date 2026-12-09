@@ -31,3 +31,37 @@ INSERT INTO public.backup_runs (run_type,status,finished_at,duration_ms,size_byt
 VALUES ('FULL','SUCCESS',now(),37000,92274688,'local-sandbox-pg16','drill','Local 100k-row drill dump, SHA-256 + pg_restore --list verified'),
        ('RESTORE_TEST','SUCCESS',now(),81000,NULL,'local-sandbox-pg16-restore','drill','Restore into fresh DB, row counts verified, under 3:00 Drill A limit')
 ON CONFLICT DO NOTHING;
+
+-- Backup/restore events are audited like every other table: any INSERT/
+-- UPDATE/DELETE on backup_runs lands in system_audit_logs (Audit Trail UI).
+-- log_audit_change() pk map extended for backup_id.
+CREATE OR REPLACE FUNCTION public.log_audit_change()
+RETURNS TRIGGER LANGUAGE plpgsql SECURITY INVOKER SET search_path = public, pg_temp AS $$
+DECLARE v_record_id TEXT; v_old JSONB; v_new JSONB; v_app_user TEXT; v_status TEXT; v_pk_col TEXT;
+BEGIN
+    v_pk_col := CASE TG_TABLE_NAME
+        WHEN 'departments' THEN 'department_id' WHEN 'staff' THEN 'staff_id'
+        WHEN 'citizens' THEN 'citizen_id' WHEN 'businesses' THEN 'business_id'
+        WHEN 'business_permits' THEN 'permit_id' WHEN 'complaints' THEN 'complaint_id'
+        WHEN 'service_requests' THEN 'request_id' WHEN 'facilities' THEN 'facility_id'
+        WHEN 'assets' THEN 'asset_id' WHEN 'backup_runs' THEN 'backup_id' ELSE NULL END;
+    IF TG_OP = 'DELETE' THEN
+        v_old := to_jsonb(OLD); v_new := NULL; v_record_id := to_jsonb(OLD) ->> v_pk_col;
+    ELSIF TG_OP = 'UPDATE' THEN
+        IF (to_jsonb(OLD) - 'updated_at') IS NOT DISTINCT FROM (to_jsonb(NEW) - 'updated_at') THEN RETURN NEW; END IF;
+        v_old := to_jsonb(OLD); v_new := to_jsonb(NEW); v_record_id := to_jsonb(NEW) ->> v_pk_col;
+    ELSE
+        v_old := NULL; v_new := to_jsonb(NEW); v_record_id := to_jsonb(NEW) ->> v_pk_col;
+    END IF;
+    v_app_user := NULLIF(current_setting('sentinel.app_user', true), '');
+    IF v_app_user IS NULL THEN v_status := 'NO_APP_ACTOR';
+    ELSIF EXISTS (SELECT 1 FROM public.staff WHERE email = v_app_user AND is_active) THEN v_status := 'VERIFIED';
+    ELSE v_status := 'UNVERIFIED_ACTOR'; END IF;
+    PERFORM public.write_audit_row(TG_TABLE_NAME, v_record_id, TG_OP, v_old, v_new,
+        session_user, current_user, v_app_user, v_status);
+    RETURN COALESCE(NEW, OLD);
+END; $$;
+DROP TRIGGER IF EXISTS trg_audit_backup_runs ON public.backup_runs;
+CREATE TRIGGER trg_audit_backup_runs
+AFTER INSERT OR UPDATE OR DELETE ON public.backup_runs
+FOR EACH ROW EXECUTE FUNCTION public.log_audit_change();
