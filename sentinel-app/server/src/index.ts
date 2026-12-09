@@ -73,6 +73,21 @@ app.post('/api/auth/login', async (req: Request, res: Response) => {
 
   const cleanUsername = username.trim().toLowerCase();
 
+  // Login rate limiting: max 5 failures per username per 15 minutes,
+  // counted from the audit trail (survives serverless instance churn).
+  try {
+    const failRes = await adminPool.query(
+      `SELECT count(*)::int AS failures FROM public.system_audit_logs
+       WHERE table_name = 'SECURITY_AUTH' AND action_type = 'LOGIN_FAILURE'
+         AND lower(application_user) = $1
+         AND timestamp > now() - interval '15 minutes';`,
+      [cleanUsername]
+    );
+    if (failRes.rows[0].failures >= 5) {
+      return res.status(429).json({ error: 'Too many failed login attempts. Please try again in 15 minutes.' });
+    }
+  } catch { /* fail open on limiter error; auth itself remains enforced */ }
+
   try {
     const userRes = await pool.query(
       `SELECT user_id, username, password_hash, salt, full_name, role, is_active

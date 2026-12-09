@@ -89,7 +89,7 @@ export const LoginView: React.FC = () => {
                   type="text"
                   value={username}
                   onChange={(e) => setUsername(e.target.value)}
-                  placeholder="e.g. sysdev, dba_admin, auditor"
+                  placeholder="Enter your username"
                   autoFocus
                   required
                   className="w-full pl-9 pr-3.5 py-2.5 text-xs bg-slate-50 dark:bg-slate-800 border border-slate-300 dark:border-slate-700 rounded-xl text-slate-900 dark:text-white placeholder-slate-400 focus:outline-none focus:ring-2 focus:ring-sentinel-500 focus:border-sentinel-500 transition-all"
@@ -123,24 +123,6 @@ export const LoginView: React.FC = () => {
               <ArrowRight className="w-4 h-4" />
             </button>
           </form>
-
-          {/* Academic Role Matrix Helper */}
-          <div className="mt-6 pt-5 border-t border-slate-100 dark:border-slate-800">
-            <p className="text-[11px] font-semibold text-slate-700 dark:text-slate-300 mb-2 flex items-center space-x-1.5">
-              <Shield className="w-3.5 h-3.5 text-sentinel-600 dark:text-sentinel-400" />
-              <span>Authorized Application Roles</span>
-            </p>
-            <div className="grid grid-cols-2 gap-1.5 text-[10px] text-slate-500 dark:text-slate-400">
-              <div className="p-1.5 rounded bg-slate-50 dark:bg-slate-800/60 font-mono">sysdev (Developer)</div>
-              <div className="p-1.5 rounded bg-slate-50 dark:bg-slate-800/60 font-mono">dba_admin (DBA)</div>
-              <div className="p-1.5 rounded bg-slate-50 dark:bg-slate-800/60 font-mono">auditor (Audit RO)</div>
-              <div className="p-1.5 rounded bg-slate-50 dark:bg-slate-800/60 font-mono">app_user (Operations)</div>
-              <div className="p-1.5 rounded bg-slate-50 dark:bg-slate-800/60 font-mono col-span-2">general_user (General Staff)</div>
-            </div>
-            <p className="mt-2 text-[10px] text-slate-400 italic">
-              Initial passwords generated during deployment setup. Public sign-up is disabled by design.
-            </p>
-          </div>
         </div>
 
         {/* Security Footer Notice */}
