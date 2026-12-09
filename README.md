@@ -4,7 +4,7 @@
 > **Institution:** Polytechnic University of the Philippines - Unisan Campus  
 > **Instructor:** Ryan P. Villalon  
 > **Domain:** Municipal Public Services System (Quezon Province / Unisan Locale)  
-> **Status:** Phase 1 Complete (Architecture, RBAC, ETL, and Dashboard) | Phase 2 Pending  
+> **Status:** Phase 1 + Phase 2 Complete — live at https://project-sentinel-dba-suite.vercel.app (branch `phase1-phase2-merged`)  
 
 ---
 
@@ -12,6 +12,20 @@
 Project Sentinel is an enterprise-oriented, AI-assisted, and automation-enabled Web-Based Database Administration and Audit Suite designed specifically for the Municipal Public Services System domain. It bridges theoretical database administration principles with real-world engineering practices: combining live PostgreSQL telemetry, real database-level role-based access control (RBAC), transactional data engineering (ETL), zero-blind-trust AI assistance, comprehensive audit logging, automated maintenance, and disaster recovery verification.
 
 ---
+
+---
+
+## Phase 2 — Resilience, Performance, Compliance (Complete, verified live 2026-12-09)
+
+Phase 1 built the system; Phase 2 proved it can survive, perform, and protect data.
+
+1. **Automated Backup & PITR** — `backups/backup_routine.sh` (full daily + differential/incremental), `backups/restore.sh` restore CLI, `backups/restore_test.md`. Verified drill (100k rows/table synthetic, local PostgreSQL 16.2): full dump **88 MB in 37 s**, SHA-256 + `pg_restore --list` verified; restore into a fresh database **81 s** (under the 3:00 Drill A limit), row counts verified. Logical-dump path exercised; WAL/PITR documented, not exercised. The **Backup & Restore** page in the UI shows recorded runs from `public.backup_runs` (`sql/07_backup_runs.sql`) and a live **Verify Restore Readiness** check; every backup/restore event is captured in the Audit Trail by `trg_audit_backup_runs`.
+2. **Query Optimization** — `sql/05_performance.sql`, `docs/performance_report.pdf`. Two multi-table JOIN queues, EXPLAIN ANALYZE before/after at 100k rows/table: Q1 permit compliance cost **5,352.58 → 340.40 (−93.64%)**, 15.086 → 0.686 ms; Q2 complaints ops cost **6,048.13 → 136.61 (−97.74%)**, 32.454 → 0.439 ms. Composite/covering/partial indexes (~17.7 MB total).
+3. **Audit Triggers & Concurrency** — `sql/03_triggers_audit.sql`: `log_audit_change()` captures identity in the caller's context, `write_audit_row()` performs the privileged audit write. READ COMMITTED vs REPEATABLE READ tests in `tests/`. Audit Trail records who did what, whether it was allowed, and how it was recorded.
+4. **Compliance & Hardening** — `sql/04_views_masking.sql` (6 `vw_*_compliance` masking views, SHA-256 PhilSys hashing + verify functions; masked sample `XXX-XX-8884`, `c***@mail.ph`), `sql/06_hardening.sql` (anon/authenticated privileges revoked, RLS enabled 12/12 tables, expired sessions purged). Honest limit: PII is masked + hashed, not encrypted at rest.
+
+**Live verification (2026-12-09):** Overview HEALTHY, 9,597 core records, Data Viewer search filters with PII masked, RBAC Verifier 5/5, Backup & Restore readiness READY, backup event visible in Audit Trail. AI defects and corrections are documented in `AI_AUDIT.md` / `FLAW_REGISTER.md` under the Zero-Blind-Trust policy.
+
 
 ## 2. Purpose and Academic Context
 Under the academic guidance of **Ryan P. Villalon** for **COMP 018 (Database Administration)** at the **Polytechnic University of the Philippines - Unisan Campus**, Project Sentinel demonstrates mastery over:
