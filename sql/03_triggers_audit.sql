@@ -40,7 +40,8 @@
 --   * Section 5 — hardening: only dba_admin (the function owner) can
 --     write audit rows. app_readwrite gets NO write access to the audit
 --     table at all — the trigger writes through SECURITY DEFINER instead.
---     audit_readonly can only SELECT. Nobody except dba_admin can
+--     audit_readonly cannot read raw audit rows at all — only the scrubbed
+--     vw_audit_log_compliance view (04). Nobody except dba_admin can
 --     UPDATE or DELETE an audit row, so history cannot be rewritten.
 --   * Section 6 — verification queries. Run them after this file.
 --   * Section 7 — concurrency tests (READ COMMITTED vs REPEATABLE READ),
@@ -545,7 +546,11 @@ BEGIN
     END IF;
     IF EXISTS (SELECT 1 FROM pg_roles WHERE rolname = 'audit_readonly') THEN
         REVOKE INSERT, UPDATE, DELETE ON public.system_audit_logs FROM audit_readonly;
-        GRANT SELECT ON public.system_audit_logs TO audit_readonly;
+        -- audit_readonly must NOT read raw audit payloads (old/new JSONB can
+        -- contain PII). It reads the scrubbed vw_audit_log_compliance view
+        -- from 04_views_masking.sql instead. Verified live 2026-12-09: the
+        -- app RBAC verifier expects raw access = false for this role.
+        REVOKE SELECT ON public.system_audit_logs FROM audit_readonly;
     END IF;
 END
 $$;
