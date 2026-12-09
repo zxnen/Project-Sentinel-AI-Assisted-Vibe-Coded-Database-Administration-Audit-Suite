@@ -1,5 +1,30 @@
-export type AppRole = 'DBA Administrator' | 'Application User' | 'Auditor' | 'System Developer';
-export type DatabaseRole = 'dba_admin' | 'app_readwrite' | 'audit_readonly' | 'postgres';
+export type AppRole =
+  | 'system_developer'
+  | 'dba_admin'
+  | 'auditor'
+  | 'application_user'
+  | 'general_user';
+
+export type DatabaseRole = 'dba_admin' | 'app_readwrite' | 'audit_readonly';
+
+export interface AuthUser {
+  user_id: string;
+  username: string;
+  full_name: string;
+  role: AppRole;
+  is_active: boolean;
+}
+
+export interface ManagedUser {
+  user_id: string;
+  username: string;
+  full_name: string;
+  role: AppRole;
+  is_active: boolean;
+  created_at: string;
+  updated_at: string;
+  last_login: string | null;
+}
 
 export interface HealthStatus {
   status: 'HEALTHY' | 'DEGRADED' | 'DOWN';
@@ -39,7 +64,7 @@ export interface AuditLogEntry {
   audit_id: number;
   table_name: string;
   record_id: string | null;
-  action_type: 'INSERT' | 'UPDATE' | 'DELETE' | 'DDL' | 'AUTH' | 'SECURITY' | 'ACCESS_DENIED';
+  action_type: string;
   old_values: any;
   new_values: any;
   database_user: string;

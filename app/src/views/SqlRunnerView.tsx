@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
-import { Play, AlertTriangle, Shield, CheckCircle, Clock, FileCode } from 'lucide-react';
-import { useRole } from '../context/RoleContext';
+import { Play, AlertTriangle, Shield, CheckCircle, Clock, FileCode, Lock } from 'lucide-react';
+import { useAuth } from '../context/AuthContext';
 import { DatabaseRole } from '../types';
 
 interface SqlRunnerViewProps {
@@ -8,16 +8,19 @@ interface SqlRunnerViewProps {
 }
 
 export const SqlRunnerView: React.FC<SqlRunnerViewProps> = ({ apiUrl }) => {
-  const { currentAppRole, currentDbRole, setDbRole } = useRole();
+  const { user, authFetch } = useAuth();
+  const [dbRole, setDbRole] = useState<DatabaseRole>('dba_admin');
   const [sql, setSql] = useState(`-- Select 10 active citizens in Unisan\nSELECT citizen_id, first_name, last_name, barangay, contact_number, is_registered_voter\nFROM public.citizens\nLIMIT 10;`);
   const [executing, setExecuting] = useState(false);
   const [result, setResult] = useState<any | null>(null);
   const [error, setError] = useState<any | null>(null);
 
+  const isDbaAdmin = user?.role === 'dba_admin';
+
   const presets = [
-    { label: 'Citizens by Barangay', query: 'SELECT barangay, count(*) as residents\nFROM public.citizens\nGROUP BY barangay\nORDER BY residents DESC;' },
-    { label: 'Active Business Permits', query: 'SELECT bp.permit_number, b.business_name, c.last_name as owner, bp.fee_amount, bp.permit_status\nFROM public.business_permits bp\nJOIN public.businesses b ON bp.business_id = b.business_id\nJOIN public.citizens c ON bp.citizen_id = c.citizen_id\nWHERE bp.permit_status = \'APPROVED\'\nLIMIT 10;' },
-    { label: 'Unresolved Complaints', query: 'SELECT complaint_ticket, category, priority, status, incident_location\nFROM public.complaints\nWHERE status != \'RESOLVED\'\nORDER BY incident_date DESC\nLIMIT 10;' },
+    { label: 'Citizens by Barangay (Masked)', query: 'SELECT barangay, count(*) as residents\nFROM public.v_citizens_masked\nGROUP BY barangay\nORDER BY residents DESC;' },
+    { label: 'Active Business Permits (Masked)', query: 'SELECT bp.permit_number, b.business_name, bp.fee_amount, bp.permit_status\nFROM public.v_business_permits_masked bp\nJOIN public.v_businesses_masked b ON bp.business_id = b.business_id\nWHERE bp.permit_status = \'APPROVED\'\nLIMIT 10;' },
+    { label: 'Unresolved Complaints (Masked)', query: 'SELECT complaint_ticket, category, priority, status, description\nFROM public.v_complaints_masked\nWHERE status != \'RESOLVED\'\nORDER BY incident_date DESC\nLIMIT 10;' },
     { label: 'Core Table Row Count Check', query: 'SELECT * FROM verify_core_table_counts();' },
     { label: 'Zero Orphan FK Integrity Check', query: 'SELECT * FROM check_zero_orphan_records();' }
   ];
@@ -25,18 +28,23 @@ export const SqlRunnerView: React.FC<SqlRunnerViewProps> = ({ apiUrl }) => {
   const isDangerous = /^(drop|truncate|alter|delete\s+from\s+[a-z_]+\s*;?)/i.test(sql.trim());
 
   const handleExecute = async () => {
+    if (!isDbaAdmin) {
+      setError({ error: 'Access Denied: SQL Runner execution is restricted to dba_admin.' });
+      return;
+    }
+
     setExecuting(true);
     setResult(null);
     setError(null);
 
     try {
-      const res = await fetch(`${apiUrl}/api/sql/execute`, {
+      const res = await authFetch(`${apiUrl}/api/sql/execute`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({
           sql,
-          role: currentDbRole,
-          applicationUser: currentAppRole
+          role: dbRole,
+          applicationUser: user?.username || 'unknown'
         })
       });
 
@@ -57,6 +65,19 @@ export const SqlRunnerView: React.FC<SqlRunnerViewProps> = ({ apiUrl }) => {
 
   return (
     <div className="space-y-4">
+      {/* Role Notice Banner if not DBA */}
+      {!isDbaAdmin && (
+        <div className="p-4 rounded-xl bg-amber-50 dark:bg-amber-950/60 border border-amber-300 dark:border-amber-800 flex items-center space-x-3 text-xs text-amber-800 dark:text-amber-200">
+          <Lock className="w-5 h-5 text-amber-600 dark:text-amber-400 flex-shrink-0" />
+          <div>
+            <strong className="font-semibold">Least-Privilege Enforcement: Execution Restricted</strong>
+            <p className="mt-0.5 text-amber-700 dark:text-amber-300">
+              Your authenticated role is <code className="font-mono font-bold">{user?.role}</code>. Direct interactive SQL execution is strictly reserved for the <code className="font-mono">dba_admin</code> role to prevent unauthorized DDL and DML operations.
+            </p>
+          </div>
+        </div>
+      )}
+
       {/* Controls & Role Selector Bar */}
       <div className="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 p-4 shadow-sm flex flex-wrap items-center justify-between gap-4">
         <div className="flex items-center space-x-3">
@@ -65,13 +86,14 @@ export const SqlRunnerView: React.FC<SqlRunnerViewProps> = ({ apiUrl }) => {
             <span className="text-xs font-semibold uppercase text-slate-500">Database Role:</span>
           </div>
           <select
-            value={currentDbRole}
+            value={dbRole}
             onChange={(e) => setDbRole(e.target.value as DatabaseRole)}
-            className="text-xs font-mono font-semibold bg-slate-50 dark:bg-slate-800 border border-slate-300 dark:border-slate-700 rounded-lg px-3 py-1.5 text-slate-800 dark:text-slate-200 focus:outline-none focus:ring-1 focus:ring-sentinel-500"
+            disabled={!isDbaAdmin}
+            className="text-xs font-mono font-semibold bg-slate-50 dark:bg-slate-800 border border-slate-300 dark:border-slate-700 rounded-lg px-3 py-1.5 text-slate-800 dark:text-slate-200 focus:outline-none focus:ring-1 focus:ring-sentinel-500 disabled:opacity-50"
           >
             <option value="dba_admin">dba_admin (Admin & DDL)</option>
-            <option value="app_readwrite">app_readwrite (DML SELECT/INSERT/UPDATE)</option>
-            <option value="audit_readonly">audit_readonly (SELECT only)</option>
+            <option value="app_readwrite">app_readwrite (DML + masked views)</option>
+            <option value="audit_readonly">audit_readonly (masked audit SELECT)</option>
           </select>
         </div>
 
@@ -110,7 +132,7 @@ export const SqlRunnerView: React.FC<SqlRunnerViewProps> = ({ apiUrl }) => {
           </span>
           <button
             onClick={handleExecute}
-            disabled={executing || !sql.trim()}
+            disabled={executing || !sql.trim() || !isDbaAdmin}
             className="flex items-center space-x-1.5 px-4 py-1.5 text-xs font-semibold rounded-lg bg-sentinel-600 hover:bg-sentinel-700 text-white shadow-sm transition-all disabled:opacity-50"
           >
             <Play className={`w-3.5 h-3.5 fill-current ${executing ? 'animate-spin' : ''}`} />
@@ -125,6 +147,9 @@ export const SqlRunnerView: React.FC<SqlRunnerViewProps> = ({ apiUrl }) => {
           spellCheck={false}
           className="w-full p-4 font-mono text-xs bg-slate-50/50 dark:bg-slate-950 text-slate-800 dark:text-slate-200 focus:outline-none resize-y selection:bg-sentinel-500 selection:text-white"
         />
+        <div className="px-4 py-2 border-t border-slate-200 dark:border-slate-800 text-[11px] text-slate-500 dark:text-slate-400">
+          Each submission runs in a managed transaction. Do not include BEGIN, COMMIT, or ROLLBACK statements. Use transaction-safe SQL; commands such as VACUUM and CREATE INDEX CONCURRENTLY require a separate controlled DBA session.
+        </div>
       </div>
 
       {/* Execution Results View */}

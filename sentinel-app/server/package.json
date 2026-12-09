@@ -1,0 +1,31 @@
+{
+  "name": "@sentinel/server",
+  "version": "1.0.0",
+  "private": true,
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "test": "tsx ../tests/schema_integrity.test.ts",
+    "test:rbac": "tsx ../tests/rbac_isolation.test.ts",
+    "test:auth": "tsx ../tests/auth_rbac_security.test.ts",
+    "test:audit": "tsx ../tests/audit_logging_verification.test.ts",
+    "test:audit-triggers": "tsx ../tests/audit_triggers_masking.test.ts"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.119.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "pg": "^8.13.3"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^4.17.25",
+    "@types/node": "^22.13.9",
+    "@types/pg": "^8.11.11",
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.3"
+  }
+}

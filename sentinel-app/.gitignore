@@ -1,0 +1,55 @@
+# Node dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Production build artifacts
+dist/
+build/
+out/
+.next/
+
+# Environment and secrets (CRITICAL: NEVER COMMIT SECRETS)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+*.pem
+*.key
+credentials*
+*.credentials
+INITIAL_CREDENTIALS*
+*.bak
+
+# Database dumps and local recovery drills
+backups/*.dump
+backups/*.tar
+backups/*.sql
+backups/*.sha256
+!sql/*.sql
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+*.log
+
+# OS and Editor files
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.swp
+*.swo
+
+# Coverage and testing output
+coverage/
+.nyc_output/
+.vercel
+.env*
+
+# Local evidence and deployment screenshots
+evidence/

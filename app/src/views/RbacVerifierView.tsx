@@ -1,12 +1,14 @@
 import React, { useState } from 'react';
 import { ShieldCheck, ShieldAlert, CheckCircle2, XCircle, AlertTriangle, Play, Lock, Info } from 'lucide-react';
 import { RbacVerificationReport } from '../types';
+import { useAuth } from '../context/AuthContext';
 
 interface RbacVerifierViewProps {
   apiUrl: string;
 }
 
 export const RbacVerifierView: React.FC<RbacVerifierViewProps> = ({ apiUrl }) => {
+  const { authFetch } = useAuth();
   const [running, setRunning] = useState(false);
   const [report, setReport] = useState<RbacVerificationReport | null>(null);
   const [error, setError] = useState<string | null>(null);
@@ -15,12 +17,16 @@ export const RbacVerifierView: React.FC<RbacVerifierViewProps> = ({ apiUrl }) =>
     setRunning(true);
     setError(null);
     try {
-      const res = await fetch(`${apiUrl}/api/rbac/verify`, {
+      const res = await authFetch(`${apiUrl}/api/rbac/verify`, {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' }
       });
       const data = await res.json();
-      setReport(data);
+      if (res.ok) {
+        setReport(data);
+      } else {
+        setError(data.error || 'Failed to execute RBAC verification');
+      }
     } catch (err: any) {
       setError('Failed to reach verification endpoint: ' + err.message);
     } finally {
@@ -36,7 +42,7 @@ export const RbacVerifierView: React.FC<RbacVerifierViewProps> = ({ apiUrl }) =>
           <div>
             <div className="flex items-center space-x-2">
               <span className="px-2 py-0.5 rounded text-[10px] font-bold uppercase tracking-wider bg-sentinel-100 dark:bg-sentinel-950 text-sentinel-700 dark:text-sentinel-300 border border-sentinel-200 dark:border-sentinel-800">
-                Phase 1 Live Defense Checkpoint
+                Phase 2 Live Defense Checkpoint
               </span>
               <span className="text-xs text-slate-400">Instructor: Ryan P. Villalon</span>
             </div>
@@ -44,7 +50,7 @@ export const RbacVerifierView: React.FC<RbacVerifierViewProps> = ({ apiUrl }) =>
               Database-Level Role-Based Access Control (RBAC) Verification
             </h3>
             <p className="mt-1 text-xs text-slate-500 dark:text-slate-400 max-w-2xl">
-              Demonstrates actual PostgreSQL engine privilege enforcement. Unlike client-side UI simulation, these tests execute against real PostgreSQL roles (<code className="font-mono">dba_admin</code>, <code className="font-mono">app_readwrite</code>, <code className="font-mono">audit_readonly</code>) to assert genuine <code className="font-mono">42501 permission denied</code> rejections.
+              Inspects actual PostgreSQL role privileges using read-only catalog queries. These checks verify table, view, and schema permissions without attempting INSERT, DROP, TRUNCATE, or other destructive statements.
             </p>
           </div>
 
@@ -54,7 +60,7 @@ export const RbacVerifierView: React.FC<RbacVerifierViewProps> = ({ apiUrl }) =>
             className="flex items-center justify-center space-x-2 px-5 py-2.5 rounded-lg bg-emerald-600 hover:bg-emerald-700 text-white font-semibold text-xs shadow-sm transition-all disabled:opacity-50 whitespace-nowrap"
           >
             <Play className={`w-4 h-4 fill-current ${running ? 'animate-spin' : ''}`} />
-            <span>{running ? 'Executing Live Assertion...' : 'Execute RBAC Isolation Tests'}</span>
+            <span>{running ? 'Checking PostgreSQL Privileges...' : 'Run Safe RBAC Checks'}</span>
           </button>
         </div>
       </div>
@@ -135,9 +141,7 @@ export const RbacVerifierView: React.FC<RbacVerifierViewProps> = ({ apiUrl }) =>
                 </div>
 
                 <div className="mt-4 pt-3 border-t border-slate-100 dark:border-slate-800 text-[11px] text-slate-500">
-                  {idx === 0 && 'Verifies read-only account cannot insert citizen data.'}
-                  {idx === 1 && 'Verifies application account cannot drop municipal tables.'}
-                  {idx === 2 && 'Verifies DBA administrator retains authorized schema access.'}
+                  <span className="text-slate-500">Read-only privilege inspection. No database rows or schema objects are modified.</span>
                 </div>
               </div>
             ))}

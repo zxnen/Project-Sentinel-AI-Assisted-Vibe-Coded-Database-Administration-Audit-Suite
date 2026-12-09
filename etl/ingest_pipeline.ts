@@ -11,13 +11,26 @@ dotenv.config({ path: path.join(__dirname, '../.env') });
 
 const DATA_DIR = path.join(__dirname, 'data');
 
+const etlDbUser = process.env.ETL_DB_USER;
+const etlDbPassword = process.env.ETL_DB_PASSWORD;
+
+if (!etlDbUser || !etlDbPassword) {
+  throw new Error(
+    'ETL database credentials are required. Set ETL_DB_USER and ETL_DB_PASSWORD in the private environment.'
+  );
+}
+
+if (etlDbUser.split('.')[0] !== 'dba_admin') {
+  throw new Error('ETL ingestion must connect through the dba_admin database role.');
+}
+
 const pool = new Pool({
   host: process.env.DB_HOST || 'localhost',
   port: Number(process.env.DB_PORT) || 5432,
   database: process.env.DB_NAME || 'postgres',
-  user: process.env.DB_USER || 'postgres',
-  password: process.env.DB_PASSWORD || 'postgres',
-  ssl: process.env.DB_SSL === 'true' ? { rejectUnauthorized: false } : false
+  user: etlDbUser,
+  password: etlDbPassword,
+  ssl: process.env.DB_SSL === 'true' ? { rejectUnauthorized: true } : false
 });
 
 // Data Cleansing Helpers
@@ -83,6 +96,9 @@ async function runETLPipeline() {
   try {
     console.log('\nBeginning ACID Transaction (BEGIN)...');
     await client.query('BEGIN;');
+    await client.query(
+      `SELECT pg_catalog.set_config('app.current_user', 'ETL_PIPELINE', TRUE);`
+    );
 
     // 1. Departments
     const depts = JSON.parse(fs.readFileSync(path.join(DATA_DIR, 'departments.json'), 'utf-8'));
@@ -146,11 +162,16 @@ async function runETLPipeline() {
 
     // Record Ingestion Audit Entry
     await client.query(`
-      INSERT INTO public.system_audit_logs (table_name, action_type, new_values, query_text, status)
+      INSERT INTO public.system_audit_logs (
+        table_name, action_type, new_values, database_user,
+        application_user, query_text, status
+      )
       VALUES (
         'ALL_TABLES',
         'INSERT',
         $1::jsonb,
+        session_user,
+        'ETL_PIPELINE',
         'Transactional ETL Batch Ingestion Completed',
         'SUCCESS'
       );

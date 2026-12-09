@@ -303,7 +303,7 @@ CREATE TABLE IF NOT EXISTS public.system_audit_logs (
     audit_id BIGSERIAL PRIMARY KEY,
     table_name VARCHAR(50) NOT NULL,
     record_id VARCHAR(100),
-    action_type VARCHAR(20) NOT NULL,
+    action_type VARCHAR(100) NOT NULL,
     old_values JSONB,
     new_values JSONB,
     database_user VARCHAR(50) NOT NULL DEFAULT CURRENT_USER,
@@ -312,7 +312,12 @@ CREATE TABLE IF NOT EXISTS public.system_audit_logs (
     query_text TEXT,
     timestamp TIMESTAMPTZ NOT NULL DEFAULT CURRENT_TIMESTAMP,
     status VARCHAR(20) NOT NULL DEFAULT 'SUCCESS',
-    CONSTRAINT chk_audit_action CHECK (action_type IN ('INSERT', 'UPDATE', 'DELETE', 'DDL', 'AUTH', 'SECURITY', 'ACCESS_DENIED'))
+    CONSTRAINT chk_audit_action CHECK (action_type IN (
+        'INSERT', 'UPDATE', 'DELETE', 'DDL', 'AUTH', 'SECURITY', 'ACCESS_DENIED',
+        'LOGIN_SUCCESS', 'LOGIN_FAILURE', 'LOGOUT', 'ACCOUNT_CREATED',
+        'ACCOUNT_STATUS_CHANGED', 'PASSWORD_RESET', 'ROLE_CHANGED',
+        'SQL_EXECUTION', 'SQL_EXECUTION_FAILED'
+    ))
 );
 
 -- ------------------------------------------------------------------------------
@@ -425,3 +430,4 @@ GRANT SELECT ON public.system_audit_logs TO audit_readonly;
 
 -- Neither account can create objects in the project schema.
 REVOKE CREATE ON SCHEMA public FROM app_readwrite, audit_readonly;
+REVOKE CREATE ON SCHEMA public FROM PUBLIC;

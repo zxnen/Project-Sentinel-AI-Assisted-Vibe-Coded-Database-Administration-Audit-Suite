@@ -1,27 +1,33 @@
 import React, { useState, useEffect } from 'react';
-import { FileText, Search, RefreshCw, Eye, ShieldAlert } from 'lucide-react';
+import { FileText, Search, RefreshCw, Eye, ShieldAlert, AlertTriangle } from 'lucide-react';
 import { AuditLogEntry } from '../types';
+import { useAuth } from '../context/AuthContext';
 
 interface AuditLogsViewProps {
   apiUrl: string;
 }
 
 export const AuditLogsView: React.FC<AuditLogsViewProps> = ({ apiUrl }) => {
+  const { user, authFetch } = useAuth();
   const [logs, setLogs] = useState<AuditLogEntry[]>([]);
-  const [loading, setLoading] = useState(false);
+  const [loading, setLoading] = useState(true);
   const [search, setSearch] = useState('');
   const [expandedId, setExpandedId] = useState<number | null>(null);
+  const [error, setError] = useState<string | null>(null);
 
   const fetchLogs = async () => {
     setLoading(true);
+    setError(null);
     try {
-      const res = await fetch(`${apiUrl}/api/audit/logs?limit=50`);
+      const res = await authFetch(`${apiUrl}/api/audit/logs?limit=50`);
       const json = await res.json();
-      if (json.logs) {
+      if (res.ok && json.logs) {
         setLogs(json.logs);
+      } else {
+        setError(json.error || 'Failed to fetch audit logs');
       }
-    } catch (err) {
-      console.error('Failed to fetch audit logs', err);
+    } catch (err: any) {
+      setError('Connection failed: ' + err.message);
     } finally {
       setLoading(false);
     }
@@ -74,6 +80,16 @@ export const AuditLogsView: React.FC<AuditLogsViewProps> = ({ apiUrl }) => {
         </div>
       </div>
 
+      {error && (
+        <div className="p-4 rounded-xl bg-rose-50 dark:bg-rose-950/60 border border-rose-300 dark:border-rose-800 text-xs text-rose-800 dark:text-rose-200 font-mono">
+          <p className="font-bold flex items-center space-x-1.5">
+            <AlertTriangle className="w-4 h-4 text-rose-600" />
+            <span>Audit Query Failed:</span>
+          </p>
+          <p className="mt-1">{error}</p>
+        </div>
+      )}
+
       {/* Logs Table */}
       <div className="bg-white dark:bg-slate-900 rounded-xl border border-slate-200 dark:border-slate-800 overflow-hidden shadow-sm">
         <div className="overflow-x-auto max-h-[600px]">
@@ -91,7 +107,14 @@ export const AuditLogsView: React.FC<AuditLogsViewProps> = ({ apiUrl }) => {
               </tr>
             </thead>
             <tbody className="divide-y divide-slate-100 dark:divide-slate-800 font-mono text-[11px]">
-              {filteredLogs.length === 0 ? (
+              {loading && logs.length === 0 ? (
+                <tr>
+                  <td colSpan={8} className="py-12 text-center text-slate-400 font-sans text-xs">
+                    <div className="inline-block animate-spin w-5 h-5 border-2 border-sentinel-600 border-t-transparent rounded-full mb-2"></div>
+                    <p>Loading audit records...</p>
+                  </td>
+                </tr>
+              ) : filteredLogs.length === 0 ? (
                 <tr>
                   <td colSpan={8} className="py-12 text-center text-slate-400 italic font-sans text-xs">
                     No audit records match the current filter.
