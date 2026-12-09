@@ -7,14 +7,14 @@ Status key: FIXED-LIVE / FIXED-CODE / OPEN-NEEDS-SOURCE / DOCUMENTED
 2. **SQL Runner trusts client-supplied role** (repo server/src/index.ts:182, default dba_admin; frontend sends role from dropdown). Deployed version has auth — must verify server derives role from session and ignores body role. OPEN-NEEDS-SOURCE.
 3. **"Dangerous SQL" regex is dead code** (computed, never used); read-only regex bypassable (CTE/comment/multi-statement). Fix at DB layer: read-only transaction + statement_timeout + single-statement enforcement. OPEN-NEEDS-SOURCE.
 4. **Repo code has no auth at all**; deployed code (login/UserManagement) is NOT in GitHub — source drift. Repo != production is itself a flaw: commit deployed source. OPEN-NEEDS-SOURCE (requested from Ian).
-5. **sysdev account exists in UI but not in app_users** (7 DB rows: admin/auditor/auditor1/clerk1/clerk2/officer1/officer2; UI showed 9 incl. sysdev + disabled test accounts) — suggests hardcoded/env credentials in server. Verify + move to app_users with hashed password. OPEN-NEEDS-SOURCE.
+5. ~~sysdev not in app_users~~ CORRECTED 2026-12-09: sysdev IS in app_users (9 rows matching UI exactly); earlier 7-row reading was erroneous. No hardcoded-credential evidence.
 
 ## High
 6. **Data Viewer search does nothing** — server parses `search` (index.ts:152) and never uses it. Fix: ILIKE across allowlisted text columns in count+data queries, ORDER BY PK, escape wildcards. OPEN-NEEDS-SOURCE (exact patch in this register's appendix).
 7. **Auth token in localStorage** (deployed) — XSS-readable. Fix: httpOnly Secure SameSite cookie or short-lived in-memory token + CSP.
 8. **RBAC verifier (repo version) runs real INSERT/DROP attempts** unauthenticated, no rollback. Deployed version uses has_table_privilege — correct; ensure repo updated to match.
 9. **Telemetry/schema/audit endpoints disclose internals** (query text, client IPs, column defaults) — admin-only + redaction in deployed version to verify.
-10. **Expired sessions never cleaned** (8 of 9 expired). Deleted expired; add periodic cleanup / delete-on-login.
+10. **Expired sessions never cleaned** (8 of 9 expired). FIXED-LIVE: deleted; add periodic cleanup / delete-on-login in code. Leftover test accounts (test_audit active + 3 test_staff disabled) FIXED-LIVE 2026-12-09: all 4 disabled in app_users (UI disable toggle silently failed — confirm() issue, itself a flaw).
 11. **dba_admin has CREATEROLE + CREATEDB + BYPASSRLS** — excessive. BYPASSRLS needed for raw reads under RLS; CREATEROLE/CREATEDB should be revoked unless demo needs them. DOCUMENTED (not revoked pre-defense to avoid breaking a live demo step).
 
 ## Medium
@@ -28,7 +28,7 @@ Status key: FIXED-LIVE / FIXED-CODE / OPEN-NEEDS-SOURCE / DOCUMENTED
 19. TLS rejectUnauthorized:false; hardcoded Supabase project ref in db.ts.
 20. Pagination unvalidated (negative limit -> 500); no ORDER BY -> unstable pages.
 21. Silent frontend failures: missing res.ok checks, stale data shown as current, RBAC view can crash on error JSON.
-22. Staff role_level all ADMIN in first 20 rows (seed data quality) — verify distribution; ETL mapping may default everyone to ADMIN.
+22. ~~Staff all ADMIN~~ CORRECTED: CLERK 500 / INSPECTOR 300 / OFFICER 180 / ADMIN 20; first page sorted ADMIN first. Not a flaw.
 23. Active Sessions shows <insufficient privilege> for 9/11 rows (pg_stat_activity visibility) — label as privilege-masked or query via dba pool.
 24. No performance/index page in UI despite Phase 2 Function 2 — evidence lives in docs/PPT only.
 
